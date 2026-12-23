@@ -1,0 +1,17 @@
+name: Report a mistake
+description: A wrong speed, score, licence or memory size, or a source that doesn't say what we say.
+title: "Mistake: "
+labels: ["mistake"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Name the model and the computer, or paste the row.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we check it?
+      placeholder: A link, if you have one

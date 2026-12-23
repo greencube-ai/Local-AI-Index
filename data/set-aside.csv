@@ -1,0 +1,589 @@
+why,model,file_type,computer,writes_tokens_per_second,app,source,link
+about three times away from everything else known,Sage A1.5,Q4_K_M,RTX 2080 Ti,71.4,llama.cpp,Elvatis,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+about three times away from everything else known,Sage A1.5,Q4_K_M,RTX 2080 Ti,71.0,llama.cpp,Elvatis,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+about three times away from everything else known,Sage A1.5,Q4_K_M,RTX 2080 Ti,73.0,llama.cpp,Elvatis,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+about three times away from everything else known,Sage A1.5,Q4_K_M,RTX 2080 Ti,70.8,llama.cpp,Elvatis,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+about three times away from everything else known,Sage A1.5,Q4_K_M,RTX 2080 Ti,74.2,llama.cpp,Elvatis,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+about three times away from everything else known,Sage A1.5,Q4_K_M,RTX 2080 Ti,70.5,llama.cpp,Elvatis,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+about three times away from everything else known,Qwen2.5 3B,Q4_K_M,Apple M1 Pro,see link,Ollama,GitHub: devYRPauli/turboquant-m1pro-evaluation,https://github.com/devYRPauli/turboquant-m1pro-evaluation/blob/main/README.md
+about three times away from everything else known,Qwen2.5 3B,4-bit (MLX),Apple M1 Pro,see link,MLX,GitHub: devYRPauli/turboquant-m1pro-evaluation,https://github.com/devYRPauli/turboquant-m1pro-evaluation/blob/main/README.md
+about three times away from everything else known,Qwen2.5 3B,4-bit (MLX),Apple M1 Pro,see link,MLX,GitHub: devYRPauli/turboquant-m1pro-evaluation,https://github.com/devYRPauli/turboquant-m1pro-evaluation/blob/main/README.md
+about three times away from everything else known,Qwen2.5 3B,int4,Apple M5 Max,209.0,MLX,GitHub: weklund/mlx-coding-bench,https://github.com/weklund/mlx-coding-bench
+about three times away from everything else known,Qwen3.5 35B A3B,Q4_K - Medium,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
+about three times away from everything else known,Llama 3.2 1B,Q4_K_M,RTX 5080 Laptop,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3558
+about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,llama.cpp (ROCm),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-14807647
+about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,llama.cpp (ROCm),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-14807647
+about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,ROCm,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021
+about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,ROCm,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021
+about three times away from everything else known,DeepSeek R1 0528 Qwen3 8B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nv42y8vk
+about three times away from everything else known,DeepSeek R1 Distill Qwen 7B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u8630pfx
+about three times away from everything else known,DeepSeek R1 Distill Qwen 7B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nyhmacvb
+about three times away from everything else known,DeepSeek R1 Distill Qwen 7B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6lh6kg11
+about three times away from everything else known,Gemma 3 12B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/f08sabt4
+about three times away from everything else known,MiniCPM5 2B,4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dqv8j3yb
+about three times away from everything else known,MiniCPM5 2B,4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dqv8j3yb
+about three times away from everything else known,Qwen2.5 Coder 14B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vy7677eo
+about three times away from everything else known,Qwen2.5 Coder 14B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vy7677eo
+about three times away from everything else known,Qwen3 14B,4bit,Apple M4,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/62jal4gp
+about three times away from everything else known,Qwen3 14B,4bit,Apple M4,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/62jal4gp
+app not using the card properly,CodeLlama 34B,EXL2 4.0bpw H6,Tesla P40,see link,ExLlamaV2,GitHub: turboderp-org/exllamav2,https://github.com/turboderp-org/exllamav2/issues/40
+app not using the card properly,Llama 2 7B,EXL2 4bpw,RTX 3090,see link,ExLlamaV2,GitHub: turboderp-org/exllamav2,https://github.com/turboderp-org/exllamav2/discussions/119
+app not using the card properly,Gemma 4 12B,q4km,RTX PRO 6000,132.85,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,Q4_K_M,RTX PRO 6000,132.85,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,109.57,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,58.2,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,55.87,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,49.69,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,57.56,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,47.26,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,207.24,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,150.49,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,98.65,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,91.84,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,89.64,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,82.87,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,82.98,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,76.3,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,76.38,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,70.74,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,99.85,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,90.32,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,89.97,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,90.23,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,82.41,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,82.5,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,82.49,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,75.96,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,75.4,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,awq-4bit,RTX PRO 6000,76.03,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,70.87,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 26B A4B,NVFP4,RTX PRO 6000,70.76,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,awq-4bit,RTX PRO 6000,61.9,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,awq-4bit,RTX PRO 6000,45.04,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,Q4_K_M,RTX PRO 6000,62.86,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,awq-4bit,RTX PRO 6000,41.54,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,awq-4bit,RTX PRO 6000,43.26,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,awq-4bit,RTX PRO 6000,40.25,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 31B,awq-4bit,RTX PRO 6000,43.49,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 E2B,UD-Q4_K_XL,RTX PRO 6000,304.04,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 E2B,UD-Q4_K_XL,RTX PRO 6000,255.59,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 E4B,Q4_K_M,RTX PRO 6000,209.93,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Gemma 4 E4B,Q4_K_M,RTX PRO 6000,165.25,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,LFM2.5 8B A1B,Q4_K_M,RTX PRO 6000,571.21,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,LFM2.5 8B A1B,Q4_K_M,RTX PRO 6000,456.43,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,LFM2.5 8B A1B,Q4_K_M,RTX PRO 6000,612.67,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Laguna XS 2.1,nvfp4,RTX PRO 6000,201.51,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Nemotron 3 Nano 30B A3B,NVFP4,RTX PRO 6000,776.85,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Nemotron 3 Super 120B A12B,NVFP4,RTX PRO 6000,104.52,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Nex N2 mini,Q4_K_M,RTX PRO 6000,225.21,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Ornith 1.0 35B,Q4_K_M,RTX PRO 6000,246.73,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Ornith 1.0 35B,nvfp4,RTX PRO 6000,236.38,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,72.66,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,65.18,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,31.4,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,49.68,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,44.1,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,38.92,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,42.04,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,37.35,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,38.95,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,42.46,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,31.08,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,29.9,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 27B,nvfp4,RTX PRO 6000,34.6,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,262.3,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,nvfp4,RTX PRO 6000,253.34,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,UD-Q4_K_M,RTX PRO 6000,240.09,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,iq4xs,RTX PRO 6000,220.72,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,nvfp4,RTX PRO 6000,88.11,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,nvfp4,RTX PRO 6000,82.94,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,nvfp4,RTX PRO 6000,75.87,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,nvfp4,RTX PRO 6000,71.65,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,q4kxl,RTX PRO 6000,231.34,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,194.16,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,252.9,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,224.16,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,96.51,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,85.8,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,151.85,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,90.63,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,49.16,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,81.4,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,79.16,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,74.18,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,58.64,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,83.62,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,57.13,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,73.93,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,55.68,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,78.04,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,70.96,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,96.36,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,93.12,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,92.7,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,88.73,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,82.98,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,97.25,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,90.61,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,89.49,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,100.1,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,80.53,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,56.06,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,79.98,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,84.86,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,82.22,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,77.45,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,76.73,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,55.54,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,78.22,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,72.19,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,NVFP4,RTX PRO 6000,52.5,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,93.04,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,90.54,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,89.14,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,82.92,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.6 35B A3B,awq-4bit,RTX PRO 6000,76.14,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,66.46,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,41.23,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,35.82,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,35.02,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,34.02,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,32.34,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,31.49,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,29.38,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,NVFP4,RTX PRO 6000,28.94,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,59.71,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,58.86,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,45.55,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,39.48,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,37.29,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,35.5,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,32.53,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,30.25,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,28.31,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,26.54,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/937
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX 5090,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/155
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1344
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX 5080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/489
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX 5070 Ti,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/160
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX 5080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1119
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX 5070 Ti,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1847
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 6900 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/319
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 7900 XTX,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/880
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 7900 XTX,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/491
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 6800,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/494
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 7800 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1003
+app not using the card properly,Llama 3.1 8B,Q4_K_M,GTX 1080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/110
+app not using the card properly,Llama 3.1 8B,Q4_K_M,Tesla P100,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/100
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 6950 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1664
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 7800 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/607
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 6700 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/605
+app not using the card properly,Llama 3.1 8B,Q4_K_M,Tesla P100,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3387
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 5700 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/804
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 6600,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1078
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 7600,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1556
+app not using the card properly,Llama 3.1 8B,Q4_K_M,GTX 1660 Super,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1595
+app not using the card properly,Llama 3.1 8B,Q4_K_M,GTX 1660,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/727
+app not using the card properly,Llama 3.1 8B,Q4_K_M,RX 7600,see link,llamafile 0.9.3,LocalScore,https://www.localscore.ai/result/4514
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX 5090,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/155
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/937
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1524
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1344
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX 5070 Ti,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/160
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX 5080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1119
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX 5080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/489
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX 5070 Ti,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1847
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RTX 5090,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1125
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 7900 XTX,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/491
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 7900 XTX,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/880
+app not using the card properly,Llama 3.2 1B,Q4_K_M,Tesla P100,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/100
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 7800 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1003
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 6900 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/319
+app not using the card properly,Llama 3.2 1B,Q4_K_M,GTX 1080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/110
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 7800 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/607
+app not using the card properly,Llama 3.2 1B,Q4_K_M,Tesla P100,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3387
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 6800,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/494
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 6700 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/605
+app not using the card properly,Llama 3.2 1B,Q4_K_M,GTX 1060,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1289
+app not using the card properly,Llama 3.2 1B,Q4_K_M,RX 6600,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1078
+app not using the card properly,Llama 3.2 1B,Q4_K_M,GTX 1660 Super,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1595
+app not using the card properly,Llama 3.2 1B,Q4_K_M,GTX 1660,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/727
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/937
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX 5090,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/155
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX 5090,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1125
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX 5080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1119
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX 5070 Ti,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/160
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1344
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1524
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX 5080,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/489
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX 5070 Ti,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1847
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RTX PRO 4500,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3698
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 7900 XTX,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/880
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 7900 XTX,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/491
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 6900 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/319
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 7800 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1003
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 6800,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/494
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 7800 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/607
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 6700 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/605
+app not using the card properly,Qwen2.5 14B,Q4_K_M,Tesla P100,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/100
+app not using the card properly,Qwen2.5 14B,Q4_K_M,RX 6950 XT,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1664
+app not using the card properly,Qwen2.5 14B,Q4_K_M,Tesla P100,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3387
+app not using the card properly,Qwen2.5 14B,Q4_K_M,Radeon AI PRO R9700,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3856
+app not using the card properly,Qwen2.5 14B,Q4_K_M,Instinct MI50,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1285
+app not using the card properly,Qwen3 4B Thinking (2507),Q4_K_M,GTX 1060,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1289
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-11778792
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (SYCL),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-11778792
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14904580
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14904580
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (SYCL),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14904580
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (SYCL),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14904580
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (OpenCL),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14904580
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (OpenCL),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14904580
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14135790
+app not using the card properly,Llama 2 7B,Q4_0,Arc A750,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14135790
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-14196835
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-14196835
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-15088555
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-15088555
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-15095402
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-15095402
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-15095402
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,Vulkan,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879
+app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,Vulkan,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879
+faster than memory allows,qwen3.8:27b,Q4_K_M,RTX 3090,74.58,ollama,GitHub: maluramichael/llm-benchmarks,https://github.com/maluramichael/llm-benchmarks
+faster than memory allows,Qwen3.5 9B,Q8_0,RTX 4060 Ti,30.39,llama.cpp,LocalLLMAdvisor,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
+faster than memory allows,Qwen3.5 9B,Q8_0,RTX 4060 Ti,29.94,llama.cpp,LocalLLMAdvisor,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
+faster than memory allows,Qwen3.8 27B,"MXFP8 (Ollama qwen3.8:27b-mxfp8, 31 GB)",Apple M5 Ultra,47.2,Ollama 0.40.13 (MLX runner),Reddit posts,https://www.reddit.com/r/LocalLLM/comments/1xlatgd/m5_ultra_96gb_64core_gpu_numbers_ollama_mlx/
+faster than memory allows,Qwen3.8-27B,Q6_K,RTX 5090,see link,llama.cpp (focus-llama),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/29531
+faster than memory allows,Qwen3.8-27B,Q4_K_M,RTX 5090,see link,llama.cpp,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/pull/29769
+faster than memory allows,Qwen3.8-27B,Q4_K_M,RTX 5090,see link,llama.cpp,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/pull/29769
+faster than memory allows,llama-2-7b,Q8_0,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7664186
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7664186
+faster than memory allows,llama-2-7b,F16,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7670696
+faster than memory allows,llama-2-7b,Q8_0,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7670696
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7670696
+faster than memory allows,llama-2-7b,F16,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7667693
+faster than memory allows,llama-2-7b,Q8_0,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7667693
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7667693
+faster than memory allows,llama-2-7b,Q8_0,Apple M3,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7727765
+faster than memory allows,llama-2-7b,Q4_0,Apple M3,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7727765
+faster than memory allows,llama-2-7b,F16,Apple M4,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-13208048
+faster than memory allows,llama-2-7b,Q8_0,Apple M4,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-13208048
+faster than memory allows,llama-2-7b,Q4_0,Apple M4,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-13208048
+faster than memory allows,llama-2-7b,F16,Apple M4,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-13208048
+faster than memory allows,llama-2-7b,Q8_0,Apple M4,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-13208048
+faster than memory allows,llama-2-7b,Q4_0,Apple M4,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-13208048
+faster than memory allows,llama-2-7b,F16,Apple M1,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7921945
+faster than memory allows,llama-2-7b,Q8_0,Apple M1,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7921945
+faster than memory allows,llama-2-7b,Q4_0,Apple M1,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-7921945
+faster than memory allows,llama-2-7b,F16,Apple M3 Max,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8089048
+faster than memory allows,llama-2-7b,Q8_0,Apple M3 Max,see link,llama.cpp (Metal),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8089048
+faster than memory allows,llama-2-7b,F16,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8089048
+faster than memory allows,llama-2-7b,Q8_0,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8089048
+faster than memory allows,llama-2-7b,Q4_0,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8089048
+faster than memory allows,llama-2-7b,F16,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8196421
+faster than memory allows,llama-2-7b,Q8_0,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8196421
+faster than memory allows,llama-2-7b,Q4_0,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8196421
+faster than memory allows,llama-2-7b,F16,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8196421
+faster than memory allows,llama-2-7b,Q8_0,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8196421
+faster than memory allows,llama-2-7b,Q4_0,Apple M3,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-8196421
+faster than memory allows,llama-2-7b,Q4_0,AMD Ryzen AI Max+ (Radeon 8060S),see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-16795994
+faster than memory allows,llama-2-7b,Q4_0,AMD Ryzen AI Max+ (Radeon 8060S),see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-16795994
+faster than memory allows,llama-2-7b,Q4_0,AMD Ryzen AI Max+ (Radeon 8060S),see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-16706548
+faster than memory allows,llama-2-7b,Q4_0,RX 9060 XT,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15686767
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15089707
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15089707
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15089707
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15089707
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15107399
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15107399
+faster than memory allows,llama-2-7b,Q4_0,Apple M4,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15278221
+faster than memory allows,llama-2-7b,Q4_0,Apple M4,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15278221
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15017064
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-15017064
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14716853
+faster than memory allows,llama-2-7b,Q4_0,Apple M2,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-14716853
+faster than memory allows,llama-2-7b,Q4_0,RX 7900 XTX,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-16191303
+faster than memory allows,llama-2-7b,Q4_0,RX 7900 XTX,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-16191303
+faster than memory allows,llama-2-7b,Q4_0,RX 7900 XTX,see link,llama.cpp (Vulkan),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-16218055
+faster than memory allows,llama-2-7b,Q4_0,AMD Ryzen AI Max+ (Radeon 8060S),see link,llama.cpp (ROCm),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-15089622
+faster than memory allows,llama-2-7b,Q4_0,AMD Ryzen AI Max+ (Radeon 8060S),see link,llama.cpp (ROCm),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-15089622
+faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,AREX-2,5bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8fj5rabv
+faster than memory allows,AREX-2,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lwcc79cg
+faster than memory allows,AREX-2,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lwcc79cg
+faster than memory allows,AREX-2,5bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/08eik32y
+faster than memory allows,AREX-2,5bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/08eik32y
+faster than memory allows,AREX-2,5bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/jllj6d5b
+faster than memory allows,AREX-2,5bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/jllj6d5b
+faster than memory allows,AREX-2,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/4a9jkktt
+faster than memory allows,AREX-2,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/4a9jkktt
+faster than memory allows,AREX-2,5bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6wz9rim5
+faster than memory allows,AREX-2,5bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6wz9rim5
+faster than memory allows,AREX-2,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nqv6u26t
+faster than memory allows,AREX-2,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nqv6u26t
+faster than memory allows,AREX-2,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/iz5jj11k
+faster than memory allows,AREX-2,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/iz5jj11k
+faster than memory allows,Ornith-1.5-9B,6bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/7mcldnpq
+faster than memory allows,Ornith-1.5-9B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/390cfq4u
+faster than memory allows,Ornith-1.5-9B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/390cfq4u
+faster than memory allows,Ornith-1.5-9B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/390cfq4u
+faster than memory allows,Ornith-1.5-9B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/390cfq4u
+faster than memory allows,Ornith-1.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/hn0o1l74
+faster than memory allows,Ornith-1.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/srwx9rza
+faster than memory allows,Qwen3.5-9B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/b4qxkc8d
+faster than memory allows,Qwen3.5-9B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/b4qxkc8d
+faster than memory allows,Qwen3.5-9B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/kdb90pp8
+faster than memory allows,Qwen3.5-9B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/kdb90pp8
+faster than memory allows,Qwen3.5-9B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/svfog910
+faster than memory allows,Qwen3.5-9B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/jwcgrqv2
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/485zk3p1
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8i2z7uu0
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8it1tm6t
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8it1tm6t
+faster than memory allows,Qwen3.5-9B,4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/j91tzubo
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ryfsrecc
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ryfsrecc
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/whxm9xzi
+faster than memory allows,Qwen3.5-9B,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/whxm9xzi
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/b0x76m13
+faster than memory allows,Qwen3.8-27B,6bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/bh6bktpy
+faster than memory allows,Qwen3.8-27B,6bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/bh6bktpy
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/xm9l9v6o
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/uzfxsoh2
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/uzfxsoh2
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/do5kqbzu
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qmg5emp9
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/j72p0hzv
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/j72p0hzv
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/hk40dtz5
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/hk40dtz5
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/98wmv06x
+faster than memory allows,Qwen3.8-27B,oQ4,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/98wmv06x
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9hfllj3j
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9hfllj3j
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rkwwyg99
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/d6jtrw34
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/d6jtrw34
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/h7877x3q
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/h7877x3q
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/n51g8jt9
+faster than memory allows,Qwen3.8-27B,oQ6e,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/weeovtx3
+faster than memory allows,Qwen3.8-27B,oQ6e,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/zmxn61rz
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/1cnou7r2
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gmzhtwmv
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gmzhtwmv
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/49kpoak1
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lsuzretv
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fdr4e48z
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fdr4e48z
+faster than memory allows,Qwen3.8-27B,6bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/56dzw6vr
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fwx74mdj
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fwx74mdj
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fwx74mdj
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fwx74mdj
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/q2g83y37
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/jfeejti8
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ydc55cy9
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dattq175
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dattq175
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pyypdpw7
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/7s2oa45s
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/7s2oa45s
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/zlkmcspy
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/zlkmcspy
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/cz6im0l6
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/cz6im0l6
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/cz6im0l6
+faster than memory allows,Qwen3.8-27B,3bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/diqkk5of
+faster than memory allows,Qwen3.8-27B,3bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/glh1qyw5
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/5fbuwlfq
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/5fbuwlfq
+faster than memory allows,Qwen3.8-27B,3bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/caz9ssl5
+faster than memory allows,Qwen3.8-27B,3bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/onhw5v27
+faster than memory allows,Qwen3.8-27B,3bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/h2tv53wr
+faster than memory allows,Qwen3.8-27B,2bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/v0vjwn23
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/mgcscn9t
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/mgcscn9t
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/snx6ay10
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/snx6ay10
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/0ywvkk9t
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/52wp5i7f
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/hi90h7lg
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nc7dju5p
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ugdh24yd
+faster than memory allows,Qwen3.8-27B,6bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lcuxvgsm
+faster than memory allows,Qwen3.8-27B,6bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lcuxvgsm
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gtvuv5vq
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gtvuv5vq
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gtvuv5vq
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gtvuv5vq
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/g8jkzgb8
+faster than memory allows,Qwen3.8-27B,oQ6,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/d9yh8drp
+faster than memory allows,Qwen3.8-27B,oQ6,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/psf64itg
+faster than memory allows,Qwen3.8-27B,oQ4e,Apple M5,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/v4lxnpjv
+faster than memory allows,Qwen3.8-27B,oQ4e,Apple M5,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/icv6a2r3
+faster than memory allows,Qwen3.8-27B,oQ4e,Apple M5,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/12nb2npf
+faster than memory allows,Qwen3.8-27B,oQ4e,Apple M5,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/12nb2npf
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/yqe65seb
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/a0ehukq5
+faster than memory allows,Qwen3.8-27B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ftii7j1l
+faster than memory allows,Qwen3.8-27B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ftii7j1l
+faster than memory allows,Qwen3.8-27B,mxfp4,Apple M4,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/7ml6p0t5
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/4rnoyw4d
+faster than memory allows,Qwen3.8-27B,mxfp4,Apple M4,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8pyc66bg
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gdzqtsco
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/gdzqtsco
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6b9qjq0b
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/n48lvxef
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/uiuln8y2
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/iabihpok
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/iabihpok
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/t04ed527
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/1k24p6b7
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/yszhd8zc
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nb30are7
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/fhuc3ywv
+faster than memory allows,Qwen3.8-27B,OptiQ 4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/2xx1bq3v
+faster than memory allows,Qwen3.8-27B,OptiQ 4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/2xx1bq3v
+faster than memory allows,Qwen3.8-27B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/55prg9w9
+faster than memory allows,Qwen3.8-27B,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/55prg9w9
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/2w100iu0
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/2w100iu0
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/2w100iu0
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/5vhyt94q
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/97hbtmf9
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/wh4kfj9a
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/cecdcjmu
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9s8lky01
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rt2grqdg
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rt2grqdg
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6zlv2j11
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6zlv2j11
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/mf0lvmli
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/mf0lvmli
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/mf0lvmli
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/li48mqvx
+faster than memory allows,Qwen3.8-27B,6bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/li48mqvx
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/sne7bh0q
+faster than memory allows,Qwen3.8-27B,oQ4e,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/h6n3r0u1
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/prx9lh7s
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/prx9lh7s
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/g1951h8c
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/g1951h8c
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/g1951h8c
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/42ljj3so
+faster than memory allows,Qwen3.8-27B,nvfp4,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vqn338pa
+faster than memory allows,Qwen3.8-27B,nvfp4,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vqn338pa
+faster than memory allows,Qwen3.8-27B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/p0r5vi7q
+faster than memory allows,Qwen3.8-27B,8bit,Apple M2 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/mqm99kba
+faster than memory allows,Qwen3.8-27B,nvfp4,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/w1wkfiri
+faster than memory allows,Qwen3.8-27B,8bit,Apple M2 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/zbepa46y
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ivio2rhz
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ftvae224
+faster than memory allows,Qwen3.8-27B,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ftvae224
+faster than memory allows,Qwen3.8-27B,bf16,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/g1fwtaex
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/0unyb2q6
+faster than memory allows,Qwen3.8-27B,5bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/yu0jo7ie
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dkkh8sv5
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/k7v95s65
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/k7v95s65
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ru513e29
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ru513e29
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/l3lziymb
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/l3lziymb
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/l3lziymb
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/l3lziymb
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9ex9bb9a
+faster than memory allows,Qwen3.8-27B,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9ex9bb9a
+faster than memory allows,Qwen3.8-27B,8bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nkw2ca2z
+faster than memory allows,Qwen3.8-27B,bf16,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/22zmjl9v
+faster than memory allows,Qwen3.8-27B,bf16,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/22zmjl9v
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rbz025iu
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rbz025iu
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pfmsjrez
+faster than memory allows,Qwen3.8-27B,8bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pfmsjrez
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/stt0mjoc
+faster than memory allows,Qwen3.8-27B,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/stt0mjoc
+faster than memory allows,Qwen3.8-27B-CRACK,DWQ-4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/a41ns6ci
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dhenqwgy
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/dhenqwgy
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ni3sigtg
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/wwq9teiq
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/hdu31k47
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/r9jyatqd
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M6,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/021zf3cc
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lif246no
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/tg935tn6
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/tg935tn6
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/h585vyhh
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/02nrh2na
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ew4fkg22
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vun3p57x
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/83xxe6iv
+faster than memory allows,Qwen3.8-27B-Uncensored,8bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/jjhes2u0
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/3blw5lpk
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vu91te09
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/t7s0bo0s
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/vrqxtadk
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9s0fsjq9
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/l6ahin3e
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9y3jbhxi
+faster than memory allows,Qwen3.8-27B-Uncensored,OptiQ-4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/9f5hh6ri
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/2uaxzz76
+faster than memory allows,Qwen3.8-27B-Uncensored,6bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/78fl5jlq
+faster than memory allows,Qwen3.8-27B-Uncensored,6bit,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/78fl5jlq
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/g1ph2f6c
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/6lo464g3
+faster than memory allows,Qwen3.8-27B-Uncensored,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/l1thayfk
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8jqnvbhp
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pcmblx5f
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pcmblx5f
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pcmblx5f
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/pcmblx5f
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/heyrhrkv
+faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/heyrhrkv
+faster than memory allows,Swift-1.5-Qwen3.8-27b,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ctuk7shx
+faster than memory allows,Swift-1.5-Qwen3.8-27b,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ctuk7shx
+faster than memory allows,Swift-Qwen3.8-27B,4bit,Apple M2 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qijimft9
+faster than memory allows,Swift-Qwen3.8-27B,4bit,Apple M2 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qijimft9
+faster than memory allows,muse-glimmer 30B,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/i67mwmd2
+faster than memory allows,muse-glimmer 30B,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/i67mwmd2
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ybqwarua
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ybqwarua
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ybqwarua
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/oo4onq4s
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/oo4onq4s
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/oo4onq4s
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qyi5nech
+faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qyi5nech
+ran from the disk,Devstral Small 2 24B (2512),Q4_1,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
+ran from the disk,Devstral Small 2 24B (2512),Q4_K - Medium,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
+ran from the disk,Hy4 Flash,"Q4_K_M (AngelSlim, 156.79 GiB incl. Engram table)",Apple M5 Max,37.2,"llama.cpp 2cbca389f + Tencent hy4-flash-mac-minimal.patch (Metal), plain decode",Hugging Face posts,https://huggingface.co/AngelSlim/Hy4-flash-GGUF/blob/main/README_MAC-Metal.md
+ran from the disk,Qwen3.5 27B,Q4_K - Medium,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
+ran from the disk,Qwen3.5 397B A17B,4bit,Apple M5 Max,see link,flash-moe,Reddit posts,https://www.reddit.com/r/LocalLLaMA/comments/1s30vs2/took_the_48gb_flashmoe_benchmark_and_ran_it_on/
+ran from the disk,Qwen3 235B A22B,Q4_K - Medium,Apple M4 Max,see link,LM Studio,gist.github.com,https://gist.github.com/estsauver/a70c929398479f3166f3d69bcededac3
+ran from the disk,GLM 5.3 Flash,oQ4e,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8yl6c0en
+ran from the disk,GLM 5.3 Flash,oQ4e,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8yl6c0en
+ran from the disk,GLM 5.3 Flash,oQ4e,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8yl6c0en
+ran from the disk,GLM 5.3 Flash,oQ4e,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8yl6c0en
+ran from the disk,Kimi K3,mxfp4,Apple M3 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/p2g4bf10
+ran from the disk,Laguna S 2.1,oQ4e,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/khfwtyjz
+ran from the disk,Laguna S 2.1,oQ4e,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/khfwtyjz
+ran from the disk,Laguna S 2.1,oQ4e,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rlse5s4o
+ran from the disk,Laguna S 2.1,oQ4e,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/rrwypibn
+ran from the disk,Laguna S 2.1,oQ4e,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/01fjfeho
+ran from the disk,Qwen3.8 Flash Next,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/erdr1jko
+ran from the disk,Qwen3.8 Flash Next,4bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/erdr1jko

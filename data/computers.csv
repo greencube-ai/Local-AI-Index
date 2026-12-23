@@ -1,0 +1,201 @@
+computer,group,kind,card_memory_gb,memory_bandwidth_gb_per_s
+RTX 5090,Desktop graphics cards,PC card,32,1792
+RTX 5080,Desktop graphics cards,PC card,16,960
+RTX 5070 Ti,Desktop graphics cards,PC card,16,896
+RTX 5070,Desktop graphics cards,PC card,12,672
+RTX 5060 Ti,Desktop graphics cards,PC card,16,448
+RTX 5060,Desktop graphics cards,PC card,8,448
+RTX 5050,Desktop graphics cards,PC card,8,320
+RTX 4090,Desktop graphics cards,PC card,24,1008
+RTX 4090 D,Desktop graphics cards,PC card,24,1008
+RTX 4080 Super,Desktop graphics cards,PC card,16,736
+RTX 4080,Desktop graphics cards,PC card,16,717
+RTX 4070 Ti Super,Desktop graphics cards,PC card,16,672
+RTX 4070 Ti,Desktop graphics cards,PC card,12,504
+RTX 4070 Super,Desktop graphics cards,PC card,12,504
+RTX 4070,Desktop graphics cards,PC card,12,504
+RTX 4060 Ti,Desktop graphics cards,PC card,16,288
+RTX 4060,Desktop graphics cards,PC card,8,272
+RTX 3090 Ti,Desktop graphics cards,PC card,24,1008
+RTX 3090,Desktop graphics cards,PC card,24,936
+RTX 3080 Ti,Desktop graphics cards,PC card,12,912
+RTX 3080,Desktop graphics cards,PC card,10,760
+RTX 3070 Ti,Desktop graphics cards,PC card,8,608
+RTX 3070,Desktop graphics cards,PC card,8,448
+RTX 3060 Ti,Desktop graphics cards,PC card,8,448
+RTX 3060,Desktop graphics cards,PC card,12,360
+RTX 3050,Desktop graphics cards,PC card,8,224
+RTX 2080 Ti,Desktop graphics cards,PC card,11,616
+RTX 2080 Super,Desktop graphics cards,PC card,8,496
+RTX 2080,Desktop graphics cards,PC card,8,448
+RTX 2070 Super,Desktop graphics cards,PC card,8,448
+RTX 2070,Desktop graphics cards,PC card,8,448
+RTX 2060 Super,Desktop graphics cards,PC card,8,448
+RTX 2060,Desktop graphics cards,PC card,6,336
+GTX 1660 Ti,Desktop graphics cards,PC card,6,288
+GTX 1660 Super,Desktop graphics cards,PC card,6,336
+GTX 1660,Desktop graphics cards,PC card,6,192
+GTX 1650 Super,Desktop graphics cards,PC card,4,192
+GTX 1650,Desktop graphics cards,PC card,4,128
+GTX 1080 Ti,Desktop graphics cards,PC card,11,484
+GTX 1080,Desktop graphics cards,PC card,8,320
+GTX 1070 Ti,Desktop graphics cards,PC card,8,256
+GTX 1070,Desktop graphics cards,PC card,8,256
+GTX 1060,Desktop graphics cards,PC card,6,192
+GTX 1050 Ti,Desktop graphics cards,PC card,4,112
+RX 9070 XT,Desktop graphics cards,PC card,16,640
+RX 9070,Desktop graphics cards,PC card,16,640
+RX 9060 XT,Desktop graphics cards,PC card,16,320
+RX 7900 XTX,Desktop graphics cards,PC card,24,960
+RX 7900 XT,Desktop graphics cards,PC card,20,800
+RX 7900 GRE,Desktop graphics cards,PC card,16,576
+RX 7800 XT,Desktop graphics cards,PC card,16,624
+RX 7700 XT,Desktop graphics cards,PC card,12,432
+RX 7600 XT,Desktop graphics cards,PC card,16,288
+RX 7600,Desktop graphics cards,PC card,8,288
+RX 6950 XT,Desktop graphics cards,PC card,16,576
+RX 6900 XT,Desktop graphics cards,PC card,16,512
+RX 6800 XT,Desktop graphics cards,PC card,16,512
+RX 6800,Desktop graphics cards,PC card,16,512
+RX 6750 XT,Desktop graphics cards,PC card,12,432
+RX 6700 XT,Desktop graphics cards,PC card,12,384
+RX 6650 XT,Desktop graphics cards,PC card,8,280
+RX 6600 XT,Desktop graphics cards,PC card,8,256
+RX 6600,Desktop graphics cards,PC card,8,224
+RX 6500 XT,Desktop graphics cards,PC card,4,144
+RX 5700 XT,Desktop graphics cards,PC card,8,448
+RX 5700,Desktop graphics cards,PC card,8,448
+RX 5600 XT,Desktop graphics cards,PC card,6,288
+RX Vega 64,Desktop graphics cards,PC card,8,484
+RX 590,Desktop graphics cards,PC card,8,256
+RX 580,Desktop graphics cards,PC card,8,256
+RX 570,Desktop graphics cards,PC card,4,224
+RX 480,Desktop graphics cards,PC card,8,256
+RX 470,Desktop graphics cards,PC card,4,211
+RX 550,Desktop graphics cards,PC card,4,112
+Arc B580,Desktop graphics cards,PC card,12,456
+Arc B570,Desktop graphics cards,PC card,10,380
+Arc A770,Desktop graphics cards,PC card,16,560
+Arc A750,Desktop graphics cards,PC card,8,512
+Arc A580,Desktop graphics cards,PC card,8,512
+Arc A380,Desktop graphics cards,PC card,6,186
+RTX 5090 Laptop,Laptop graphics cards,laptop,24,896
+RTX 5080 Laptop,Laptop graphics cards,laptop,16,896
+RTX 5070 Ti Laptop,Laptop graphics cards,laptop,12,672
+RTX 5070 Laptop,Laptop graphics cards,laptop,8,448
+RTX 5060 Laptop,Laptop graphics cards,laptop,8,448
+RTX 5050 Laptop,Laptop graphics cards,laptop,8,448
+RTX 4090 Laptop,Laptop graphics cards,laptop,16,576
+RTX 4080 Laptop,Laptop graphics cards,laptop,12,432
+RTX 4070 Laptop,Laptop graphics cards,laptop,8,256
+RTX 4060 Laptop,Laptop graphics cards,laptop,8,256
+RTX 4050 Laptop,Laptop graphics cards,laptop,6,192
+RTX 3080 Ti Laptop,Laptop graphics cards,laptop,16,512
+RTX 3080 Laptop,Laptop graphics cards,laptop,8,448
+RTX 3070 Ti Laptop,Laptop graphics cards,laptop,8,448
+RTX 3070 Laptop,Laptop graphics cards,laptop,8,448
+RTX 3060 Laptop,Laptop graphics cards,laptop,6,336
+RTX 3050 Ti Laptop,Laptop graphics cards,laptop,4,192
+RTX 3050 Laptop,Laptop graphics cards,laptop,4,192
+RTX 2070 Laptop,Laptop graphics cards,laptop,8,448
+RTX 2060 Laptop,Laptop graphics cards,laptop,6,336
+GTX 1660 Ti Laptop,Laptop graphics cards,laptop,6,288
+GTX 1650 Laptop,Laptop graphics cards,laptop,4,128
+RX 7600M,Laptop graphics cards,laptop,8,256
+RX 6800M,Laptop graphics cards,laptop,12,384
+RX 6600M,Laptop graphics cards,laptop,8,224
+Apple M1,Macs,Mac,,68
+Apple M1 Pro,Macs,Mac,,200
+Apple M1 Max,Macs,Mac,,400
+Apple M1 Ultra,Macs,Mac,,800
+Apple M2,Macs,Mac,,100
+Apple M2 Pro,Macs,Mac,,200
+Apple M2 Max,Macs,Mac,,400
+Apple M2 Ultra,Macs,Mac,,800
+Apple M3,Macs,Mac,,100
+Apple M3 Pro,Macs,Mac,,150
+Apple M3 Max,Macs,Mac,,400
+Apple M3 Ultra,Macs,Mac,,819
+Apple M4,Macs,Mac,,120
+Apple M4 Pro,Macs,Mac,,273
+Apple M4 Max,Macs,Mac,,546
+Apple M5,Macs,Mac,,154
+Apple M5 Pro,Macs,Mac,,307
+Apple M5 Max,Macs,Mac,,614
+Apple M5 Ultra,Macs,Mac,,1228
+Apple M6,Macs,Mac,,170
+NVIDIA DGX Spark,Mini PCs with big memory,mini PC,,273
+AMD Ryzen AI Max+ (Radeon 8060S),Mini PCs with big memory,mini PC,,256
+AMD Ryzen AI Max+ 495 (Radeon 8065S),Mini PCs with big memory,mini PC,,273
+NVIDIA RTX Spark N1X,Mini PCs with big memory,mini PC,,300
+Intel Arc B390 (built in),No separate graphics card,built-in graphics,,153
+Intel Arc 140V (built in),No separate graphics card,built-in graphics,,136
+Intel Arc 140T (built in),No separate graphics card,built-in graphics,,120
+Radeon 890M (built in),No separate graphics card,built-in graphics,,120
+Radeon 880M (built in),No separate graphics card,built-in graphics,,120
+Radeon 860M (built in),No separate graphics card,built-in graphics,,120
+Radeon 840M (built in),No separate graphics card,built-in graphics,,102
+Radeon 780M (built in),No separate graphics card,built-in graphics,,102
+Radeon 760M (built in),No separate graphics card,built-in graphics,,90
+Radeon 680M (built in),No separate graphics card,built-in graphics,,90
+Radeon 660M (built in),No separate graphics card,built-in graphics,,77
+Intel Core Ultra laptop,No separate graphics card,no graphics card,,100
+AMD Ryzen laptop,No separate graphics card,no graphics card,,90
+"Intel laptop, Iris Xe",No separate graphics card,no graphics card,,51
+"Ryzen 9 9950X, no card",No separate graphics card,no graphics card,,90
+"Old PC, Core i5-6500T",No separate graphics card,no graphics card,,34
+"Mini PC, Intel N150",No separate graphics card,no graphics card,,38
+Snapdragon X2 laptop,No separate graphics card,no graphics card,,228
+iPhone 17 Pro,Phones,phone,,77
+Galaxy S26,Phones,phone,,85
+RTX PRO 6000,Workstation and server cards,workstation card,96,1792
+RTX PRO 5000,Workstation and server cards,workstation card,48,1344
+RTX PRO 4500,Workstation and server cards,workstation card,32,896
+RTX PRO 4000,Workstation and server cards,workstation card,24,672
+RTX 6000 Ada,Workstation and server cards,workstation card,48,960
+RTX A6000,Workstation and server cards,workstation card,48,768
+RTX A5000,Workstation and server cards,workstation card,24,768
+RTX A4500,Workstation and server cards,workstation card,20,640
+RTX A4000,Workstation and server cards,workstation card,16,448
+Quadro RTX 8000,Workstation and server cards,workstation card,48,672
+TITAN RTX,Workstation and server cards,workstation card,24,672
+Tesla V100 32 GB,Workstation and server cards,workstation card,32,900
+Tesla P100,Workstation and server cards,workstation card,16,732
+Tesla P40,Workstation and server cards,workstation card,24,347
+Tesla T4,Workstation and server cards,workstation card,16,320
+NVIDIA L4,Workstation and server cards,workstation card,24,300
+Arc Pro B70,Workstation and server cards,workstation card,32,608
+Arc Pro B60,Workstation and server cards,workstation card,24,456
+Arc Pro B50,Workstation and server cards,workstation card,16,224
+Radeon AI PRO R9700,Workstation and server cards,workstation card,32,640
+Instinct MI50,Workstation and server cards,workstation card,32,1024
+2x RTX 3090,Several cards in one PC,several cards,48,936
+4x RTX 3090,Several cards in one PC,several cards,96,936
+6x RTX 3090,Several cards in one PC,several cards,144,936
+8x RTX 3090,Several cards in one PC,several cards,192,936
+2x RTX 4090,Several cards in one PC,several cards,48,1008
+4x RTX 4090,Several cards in one PC,several cards,96,1008
+2x RTX 5090,Several cards in one PC,several cards,64,1792
+4x RTX 5090,Several cards in one PC,several cards,128,1792
+2x RTX 5080,Several cards in one PC,several cards,32,960
+2x RTX 5070 Ti,Several cards in one PC,several cards,32,896
+2x RTX 5060 Ti,Several cards in one PC,several cards,32,448
+2x RTX 4060 Ti,Several cards in one PC,several cards,32,288
+2x RTX 3060,Several cards in one PC,several cards,24,360
+2x RX 7900 XTX,Several cards in one PC,several cards,48,960
+2x RX 9070 XT,Several cards in one PC,several cards,32,640
+2x RTX PRO 6000,Several cards in one PC,several cards,192,1792
+4x RTX PRO 6000,Several cards in one PC,several cards,384,1792
+2x Arc Pro B70,Several cards in one PC,several cards,64,608
+4x Arc Pro B70,Several cards in one PC,several cards,128,608
+2x Radeon AI PRO R9700,Several cards in one PC,several cards,64,640
+4x Tesla P40,Several cards in one PC,several cards,96,347
+2x Tesla V100 32 GB,Several cards in one PC,several cards,64,900
+2x NVIDIA DGX Spark,Computers linked together,linked computers,,273
+4x NVIDIA DGX Spark,Computers linked together,linked computers,,273
+2x Apple M5 Ultra,Computers linked together,linked computers,,1228
+4x Apple M5 Ultra,Computers linked together,linked computers,,1228
+2x Apple M3 Ultra,Computers linked together,linked computers,,819
+4x Apple M3 Ultra,Computers linked together,linked computers,,819
+4x Apple M4 Pro,Computers linked together,linked computers,,273
+2x AMD Ryzen AI Max+ (Radeon 8060S),Computers linked together,linked computers,,256

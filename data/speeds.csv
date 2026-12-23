@@ -1,0 +1,1452 @@
+model,model_id,computer,writes_tokens_per_second,slowest,fastest,tests,reads_tokens_per_second
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,RTX 3090,189.5,189.5,189.5,1,159
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Apple M5 Pro,105.4,89.2,122.3,4,1946
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Apple M4 Max,105.1,15.5,148.7,8,2006
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Apple M5 Max,105.0,105.0,105.0,1,3011
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Apple M1 Max,80.1,70.4,89.7,2,917
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Apple M1 Pro,54.9,46.7,63.0,2,561
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Apple M4,54.5,54.5,54.5,1,588
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,Tesla P40,28.3,28.3,28.3,1,233
+DeepSeek R1,deepseek-ai/DeepSeek-R1,Apple M3 Ultra,18.4,18.4,18.4,1,
+DeepSeek R1 0528 Qwen3 8B,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,RTX 4090,155.0,155.0,155.0,1,2107
+DeepSeek R1 0528 Qwen3 8B,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,Apple M5 Max,104.0,104.0,104.0,1,
+DeepSeek R1 0528 Qwen3 8B,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,Apple M4 Pro,51.0,51.0,51.0,1,
+DeepSeek R1 0528 Qwen3 8B,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,Apple M6,29.1,27.2,30.7,4,1113
+DeepSeek R1 Distill Llama 70B,deepseek-ai/DeepSeek-R1-Distill-Llama-70B,Apple M5 Max,13.2,12.3,13.5,4,355
+DeepSeek R1 Distill Qwen 1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,Apple M5 Max,336.5,336.5,336.5,1,3222
+DeepSeek R1 Distill Qwen 1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,Apple M4 Max,332.2,330.3,335.4,6,
+DeepSeek R1 Distill Qwen 1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,iPhone 17 Pro,73.3,72.6,74.5,4,
+DeepSeek R1 Distill Qwen 1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,Galaxy S26,31.0,9.1,50.6,6,
+DeepSeek R1 Distill Qwen 14B,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,Apple M5 Pro,30.5,30.5,30.5,1,930
+DeepSeek R1 Distill Qwen 14B,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,Apple M4 Pro,26.6,25.4,27.8,2,189
+DeepSeek R1 Distill Qwen 7B,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,RX 5700 XT,65.5,63.0,68.0,2,
+DeepSeek R1 Distill Qwen 7B,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,Apple M5 Pro,63.0,61.2,64.7,4,1608
+DeepSeek V4 Flash,deepseek-ai/DeepSeek-V4-Flash,Apple M5 Ultra,41.1,39.0,46.1,7,1204
+DeepSeek V4 Flash,deepseek-ai/DeepSeek-V4-Flash,Apple M3 Ultra,28.9,28.9,28.9,1,525
+DeepSeek V4 Flash (0731),deepseek-ai/DeepSeek-V4-Flash-0731,Apple M3 Ultra,42.1,5.1,47.8,7,466
+DeepSeek V4 Flash (0731),deepseek-ai/DeepSeek-V4-Flash-0731,Apple M5 Ultra,40.2,40.2,40.2,1,764
+DeepSeek V4.1 Flash,deepseek-ai/DeepSeek-V4.1-Flash,RTX 5090,8.9,5.1,21.3,5,
+DeepSeek V4.1 Flash (1017),deepseek-ai/DeepSeek-V4.1-Flash-1017,2x Apple M5 Ultra,62.5,62.5,62.5,1,
+Devstral Small (2505),mistralai/Devstral-Small-2505,Apple M4 Max,24.3,22.7,26.3,3,220
+Devstral Small (2505),mistralai/Devstral-Small-2505,Apple M6,8.9,8.9,8.9,1,298
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M3 Ultra,47.0,47.0,47.0,1,
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M5 Max,35.7,35.2,36.2,2,1080
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Arc Pro B70,30.0,30.0,30.0,1,987
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M1 Ultra,27.5,25.3,29.7,2,
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M1 Max,21.1,21.1,21.1,1,124
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M5 Pro,19.5,19.1,19.9,2,468
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M2 Max,18.6,14.1,19.6,3,147
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M4 Pro,18.1,18.1,18.1,1,120
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M4,3.4,3.4,3.4,1,
+EXAONE 4.0 32B,LGAI-EXAONE/EXAONE-4.0-32B,Arc Pro B60,15.1,11.1,19.4,4,465
+Flint v1.1,RecursiveSI/flint-v1.1,RTX 2080 Ti,55.8,52.2,57.8,4,
+FrogNano 4B (2609),microsoft/FrogNano-4B-2609,RTX 4090 Laptop,51.4,50.4,52.4,2,
+FrogNano 4B (2609),microsoft/FrogNano-4B-2609,Apple M1 Max,50.5,50.5,50.5,1,595
+GLM 4 9B (0414),zai-org/GLM-4-9B-0414,Apple M4 Max,9.3,9.3,9.3,1,
+GLM 4.5 Air,zai-org/GLM-4.5-Air,RTX PRO 6000,128.1,117.9,138.3,2,3470
+GLM 4.5 Air,zai-org/GLM-4.5-Air,Apple M5 Ultra,64.8,63.3,72.3,3,2131
+GLM 4.5 Air,zai-org/GLM-4.5-Air,Apple M3 Ultra,54.0,54.0,54.0,1,
+GLM 4.5 Air,zai-org/GLM-4.5-Air,Apple M4 Max,16.5,9.6,27.8,4,98
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,RTX 4090,164.9,164.9,164.9,2,1811
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,RTX 3090,134.6,134.6,134.6,2,1047
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M5 Max,94.6,93.2,96.0,2,694
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M4 Pro,62.0,62.0,62.0,1,
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M5 Pro,61.8,55.7,75.5,5,1494
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M1 Ultra,45.2,39.2,49.1,3,675
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M1 Max,36.8,36.8,36.8,1,99
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M1 Pro,31.1,27.9,33.7,4,276
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M4,29.9,29.9,29.9,1,287
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Apple M3 Ultra,29.4,21.3,37.5,2,404
+GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Radeon 780M (built in),10.9,8.8,12.9,2,
+GLM 5,zai-org/GLM-5,Apple M3 Ultra,13.7,13.1,16.7,9,180
+GLM 5.2,zai-org/GLM-5.2,4x RTX PRO 6000,60.0,60.0,60.0,1,
+GLM 5.2,zai-org/GLM-5.2,Apple M3 Ultra,15.0,15.0,15.0,1,
+GLM 5.3,zai-org/GLM-5.3,4x Apple M5 Ultra,38.8,38.8,38.8,1,
+GLM 5.3,zai-org/GLM-5.3,2x Apple M5 Ultra,33.0,33.0,33.0,1,
+GLM 5.3,zai-org/GLM-5.3,Apple M5 Ultra,25.9,25.9,25.9,1,
+GLM 5.3,zai-org/GLM-5.3,Apple M3 Ultra,18.6,17.8,19.6,4,237
+GLM 5.3 Flash,zai-org/GLM-5.3-Flash,4x NVIDIA DGX Spark,83.5,61.7,105.3,2,
+GLM 5.3 Flash,zai-org/GLM-5.3-Flash,Apple M5 Ultra,80.1,74.9,86.2,4,2200
+GLM 5.3 Flash,zai-org/GLM-5.3-Flash,Apple M3 Ultra,68.3,49.8,70.4,4,549
+GLM 5.3 Flash,zai-org/GLM-5.3-Flash,2x NVIDIA DGX Spark,44.8,33.0,56.5,2,
+Gemma 2 2B,google/gemma-2-2b-it,Arc A770,84.6,81.3,87.9,2,
+Gemma 3 12B,google/gemma-3-12b-it,RTX PRO 4500,87.2,86.0,88.4,2,4220
+Gemma 3 12B,google/gemma-3-12b-it,Apple M4 Max,55.3,55.3,55.3,1,544
+Gemma 3 12B,google/gemma-3-12b-it,Apple M5 Max,48.0,48.0,48.0,1,
+Gemma 3 12B,google/gemma-3-12b-it,Apple M4 Pro,32.0,32.0,32.0,1,
+Gemma 3 12B,google/gemma-3-12b-it,Apple M3 Pro,16.7,16.7,16.7,1,
+Gemma 3 1B,google/gemma-3-1b-it,Apple M5 Max,372.0,371.0,373.0,2,
+Gemma 3 1B,google/gemma-3-1b-it,Apple M4 Max,327.7,177.1,328.4,9,
+Gemma 3 1B,google/gemma-3-1b-it,Apple M4 Pro,251.0,250.0,252.0,2,
+Gemma 3 1B,google/gemma-3-1b-it,iPhone 17 Pro,103.1,71.8,106.1,7,
+Gemma 3 1B,google/gemma-3-1b-it,Apple M5,54.9,54.2,55.6,2,841
+Gemma 3 27B,google/gemma-3-27b-it,RTX PRO 4500,42.3,41.8,42.8,2,1937
+Gemma 3 27B,google/gemma-3-27b-it,RX 7900 XTX,34.0,32.7,35.2,2,755
+Gemma 3 27B,google/gemma-3-27b-it,Apple M4,5.7,5.7,5.7,1,48
+Gemma 3 4B,google/gemma-3-4b-it,RTX 5090,344.6,333.8,355.5,2,23596
+Gemma 3 4B,google/gemma-3-4b-it,Apple M5 Max,171.5,171.0,172.0,2,
+Gemma 3 4B,google/gemma-3-4b-it,Apple M2 Ultra,126.9,108.1,136.3,8,2924
+Gemma 3 4B,google/gemma-3-4b-it,Apple M4 Max,100.5,100.5,100.5,1,
+Gemma 3 4B,google/gemma-3-4b-it,RX 5700 XT,92.1,88.8,95.4,2,
+Gemma 3 4B,google/gemma-3-4b-it,Apple M4 Pro,80.2,34.9,88.0,3,896
+Gemma 3 4B,google/gemma-3-4b-it,NVIDIA DGX Spark,71.2,62.3,81.0,8,5949
+Gemma 3 4B,google/gemma-3-4b-it,RTX 4050 Laptop,60.9,58.5,62.9,3,3591
+Gemma 3 4B,google/gemma-3-4b-it,Apple M1 Pro,51.1,49.7,52.0,6,351
+Gemma 3 4B,google/gemma-3-4b-it,Intel Arc 140T (built in),23.0,22.0,24.1,2,163
+Gemma 3 4B,google/gemma-3-4b-it,Intel Core Ultra laptop,14.7,14.2,15.2,2,118
+Gemma 4 12B,google/gemma-4-12B-it,RTX PRO 6000,147.0,143.6,150.4,2,8848
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5090,140.4,137.3,152.4,7,2316
+Gemma 4 12B,google/gemma-4-12B-it,RTX 4090,97.7,89.8,102.0,6,4050
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5080,92.3,89.9,94.8,2,4396
+Gemma 4 12B,google/gemma-4-12B-it,RTX 6000 Ada,88.0,88.0,88.0,2,
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5070 Ti,86.6,84.1,89.2,2,3951
+Gemma 4 12B,google/gemma-4-12B-it,RTX 3090,84.6,82.7,86.5,2,3116
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5 Ultra,71.1,70.6,71.6,2,1527
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5070,70.1,66.3,71.9,3,3168
+Gemma 4 12B,google/gemma-4-12B-it,RTX 4070,57.0,55.4,58.5,2,2797
+Gemma 4 12B,google/gemma-4-12B-it,Apple M3 Ultra,53.3,52.0,65.9,7,676
+Gemma 4 12B,google/gemma-4-12B-it,RX 6800,50.5,48.9,52.1,2,768
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5 Max,47.9,19.0,63.8,8,1253
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5060 Ti,47.7,46.3,49.0,2,1884
+Gemma 4 12B,google/gemma-4-12B-it,Apple M4 Max,42.6,38.4,46.9,4,
+Gemma 4 12B,google/gemma-4-12B-it,RX 9060 XT,38.3,37.6,39.0,2,1488
+Gemma 4 12B,google/gemma-4-12B-it,RX 6700 XT,37.8,34.6,40.9,2,504
+Gemma 4 12B,google/gemma-4-12B-it,RTX 3060,37.7,33.3,39.7,3,1151
+Gemma 4 12B,google/gemma-4-12B-it,Apple M2 Max,35.4,35.4,35.4,1,246
+Gemma 4 12B,google/gemma-4-12B-it,Apple M3 Max,34.9,34.0,35.8,2,392
+Gemma 4 12B,google/gemma-4-12B-it,RTX 4060 Ti,34.5,33.5,35.4,2,2084
+Gemma 4 12B,google/gemma-4-12B-it,NVIDIA RTX Spark N1X,33.2,33.2,33.2,1,1513
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5 Pro,31.3,23.0,34.9,4,907
+Gemma 4 12B,google/gemma-4-12B-it,Apple M4 Pro,28.9,26.8,31.5,4,224
+Gemma 4 12B,google/gemma-4-12B-it,RX 5700 XT,28.0,28.0,28.0,1,110
+Gemma 4 12B,google/gemma-4-12B-it,RTX 2060 Super,27.7,27.7,27.7,1,
+Gemma 4 12B,google/gemma-4-12B-it,AMD Ryzen AI Max+ (Radeon 8060S),25.9,25.9,25.9,1,182
+Gemma 4 12B,google/gemma-4-12B-it,Apple M1 Max,25.1,24.5,28.6,4,230
+Gemma 4 12B,google/gemma-4-12B-it,NVIDIA DGX Spark,25.0,25.0,25.0,2,
+Gemma 4 12B,google/gemma-4-12B-it,Apple M4,24.3,13.1,24.6,5,141
+Gemma 4 12B,google/gemma-4-12B-it,Apple M6,18.9,18.1,19.8,4,581
+Gemma 4 12B,google/gemma-4-12B-it,Apple M3 Pro,17.9,17.3,18.1,3,217
+Gemma 4 12B,google/gemma-4-12B-it,Apple M2 Pro,17.9,17.7,18.0,2,135
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5,15.2,14.0,16.5,2,389
+Gemma 4 12B,google/gemma-4-12B-it,Snapdragon X2 laptop,13.8,13.8,13.9,2,
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5060 Laptop,12.2,9.6,12.6,11,
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5090,231.4,216.4,232.4,3,10289
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX PRO 6000,222.0,214.4,229.6,2,12031
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 4090,164.9,160.6,169.3,2,9040
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 3090 Ti,138.2,138.2,138.2,1,4184
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 3090,136.5,132.7,140.3,2,4475
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M5 Max,112.5,95.4,123.6,19,3873
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M4 Max,107.4,79.4,111.9,11,1390
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M3 Ultra,103.3,83.6,112.0,7,1806
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,TITAN RTX,96.6,96.6,96.6,1,2674
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M5 Pro,85.1,71.0,99.4,15,2380
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5070 Ti,80.9,45.4,137.7,5,859
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M2 Ultra,78.9,78.9,78.9,1,1064
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M3 Max,74.1,68.9,133.4,7,984
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,NVIDIA DGX Spark,69.9,69.9,69.9,1,2657
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M4 Pro,65.8,59.8,70.0,8,732
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 6000 Ada,65.6,56.5,78.7,21,
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M2 Max,63.5,14.0,71.4,13,672
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,NVIDIA RTX Spark N1X,60.7,60.7,60.7,1,2328
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M1 Ultra,59.1,58.3,59.9,2,659
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5080,53.9,32.6,65.8,4,1051
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Arc Pro B70,52.6,52.6,52.6,1,1129
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,AMD Ryzen AI Max+ (Radeon 8060S),51.8,51.8,51.8,1,
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M1 Max,50.2,46.9,53.4,7,491
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M6,49.2,46.3,50.7,12,1413
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 4070,48.5,37.5,49.9,3,925
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M5,46.5,43.5,58.0,6,1109
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Arc Pro B60,45.2,45.2,45.2,1,1071
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M3 Pro,40.9,40.9,40.9,1,572
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 3060,39.5,34.6,41.1,3,583
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 4060 Ti,37.6,26.7,44.7,4,850
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 4060,37.5,35.8,39.1,2,644
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5070,31.0,26.6,32.3,3,1207
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M4,30.8,20.9,38.4,5,365
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Radeon 780M (built in),21.9,20.6,23.1,2,
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M1 Pro,21.8,20.7,22.0,3,298
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5060 Ti,10.0,5.5,12.6,4,786
+Gemma 4 31B,google/gemma-4-31B-it,RTX 5090,66.7,61.1,71.3,4,3607
+Gemma 4 31B,google/gemma-4-31B-it,RTX PRO 6000,65.5,61.6,69.4,3,3774
+Gemma 4 31B,google/gemma-4-31B-it,RTX 4090,43.1,41.8,44.4,2,2344
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5 Ultra,40.8,39.3,42.3,2,929
+Gemma 4 31B,google/gemma-4-31B-it,RTX 6000 Ada,37.9,37.9,37.9,1,
+Gemma 4 31B,google/gemma-4-31B-it,RTX 3090,36.8,34.7,38.8,3,1182
+Gemma 4 31B,google/gemma-4-31B-it,Apple M3 Ultra,27.1,26.2,27.6,3,
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5 Max,21.8,19.8,24.8,11,626
+Gemma 4 31B,google/gemma-4-31B-it,Arc Pro B70,21.7,21.7,21.7,1,601
+Gemma 4 31B,google/gemma-4-31B-it,Apple M4 Max,20.6,16.9,31.9,9,190
+Gemma 4 31B,google/gemma-4-31B-it,Apple M2 Ultra,19.7,19.0,24.8,3,186
+Gemma 4 31B,google/gemma-4-31B-it,Arc Pro B60,19.3,18.9,19.6,2,342
+Gemma 4 31B,google/gemma-4-31B-it,Apple M3 Max,17.9,17.9,18.0,2,178
+Gemma 4 31B,google/gemma-4-31B-it,Apple M1 Ultra,15.0,15.0,15.0,1,167
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5 Pro,13.8,13.1,14.7,6,379
+Gemma 4 31B,google/gemma-4-31B-it,Apple M4 Pro,12.1,10.8,13.0,7,104
+Gemma 4 31B,google/gemma-4-31B-it,AMD Ryzen AI Max+ (Radeon 8060S),11.3,8.8,11.3,3,215
+Gemma 4 31B,google/gemma-4-31B-it,Apple M1 Max,11.2,11.1,11.4,2,67
+Gemma 4 31B,google/gemma-4-31B-it,NVIDIA DGX Spark,10.4,9.7,11.0,2,743
+Gemma 4 31B,google/gemma-4-31B-it,Apple M2 Max,9.6,9.0,10.5,3,81
+Gemma 4 31B,google/gemma-4-31B-it,Apple M6,7.8,7.8,7.9,2,234
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5,6.9,6.9,6.9,1,169
+Gemma 4 E2B,google/gemma-4-E2B-it,RTX 5090,312.8,284.8,340.9,2,
+Gemma 4 E2B,google/gemma-4-E2B-it,RTX 6000 Ada,216.9,191.2,242.6,2,
+Gemma 4 E2B,google/gemma-4-E2B-it,RTX 4090,199.6,178.1,221.1,2,
+Gemma 4 E2B,google/gemma-4-E2B-it,RTX 3090,191.8,191.8,191.8,1,
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M5 Max,155.3,123.8,205.0,4,
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M5 Pro,135.9,75.9,201.9,9,9519
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M4 Max,121.9,32.5,185.4,13,3400
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M3 Ultra,119.8,108.1,131.8,7,
+Gemma 4 E2B,google/gemma-4-E2B-it,NVIDIA DGX Spark,98.2,71.8,99.7,3,
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M4 Pro,91.5,66.3,121.0,4,
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M1 Max,84.9,80.0,89.2,5,2384
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M4,63.2,45.5,65.3,6,2294
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M3,59.8,58.1,61.5,2,1668
+Gemma 4 E2B,google/gemma-4-E2B-it,GTX 1660 Super,56.0,56.0,56.0,1,1023
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M1 Pro,55.0,53.8,57.7,4,1596
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M2,50.9,50.9,50.9,1,1260
+Gemma 4 E2B,google/gemma-4-E2B-it,iPhone 17 Pro,47.0,35.1,49.4,28,
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M1,37.9,35.8,38.6,3,988
+Gemma 4 E2B,google/gemma-4-E2B-it,Intel Core Ultra laptop,16.0,16.0,16.0,1,
+Gemma 4 E2B,google/gemma-4-E2B-it,"Intel laptop, Iris Xe",7.8,6.3,9.3,2,78
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 5090,203.6,177.3,229.9,2,
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 5070 Ti,178.6,178.6,178.6,1,10724
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 5090 Laptop,165.6,165.6,165.6,1,9556
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 6000 Ada,136.2,111.6,160.8,2,
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 4090,132.8,109.8,155.8,2,
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 3090,132.1,132.1,132.1,1,
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5 Ultra,126.4,126.4,126.4,1,4928
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5 Max,105.1,73.0,130.0,3,
+Gemma 4 E4B,google/gemma-4-E4B-it,Arc Pro B70,97.3,97.3,97.3,1,4610
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M4 Max,89.4,50.2,113.8,9,1991
+Gemma 4 E4B,google/gemma-4-E4B-it,Arc B580,86.6,81.1,90.8,6,3043
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M3 Ultra,86.5,66.9,89.3,6,2874
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 2080 Ti,71.8,68.0,75.6,2,1590
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M1 Ultra,69.7,69.7,69.7,1,1173
+Gemma 4 E4B,google/gemma-4-E4B-it,RX 5700 XT,67.5,67.5,67.5,1,602
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M2 Ultra,66.7,65.8,67.5,2,1920
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5 Pro,66.0,42.1,78.2,3,4118
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M3 Max,59.1,43.4,92.2,5,1692
+Gemma 4 E4B,google/gemma-4-E4B-it,RX 6600M,59.0,59.0,59.0,1,2140
+Gemma 4 E4B,google/gemma-4-E4B-it,NVIDIA DGX Spark,56.3,38.4,59.4,4,3634
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 5060,55.9,55.9,55.9,1,
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M4 Pro,54.7,36.6,69.3,9,1062
+Gemma 4 E4B,google/gemma-4-E4B-it,RTX 3060,53.2,52.5,54.0,2,1203
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M1 Max,52.2,49.5,57.5,5,806
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M2 Pro,48.9,47.8,50.0,2,577
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M3 Pro,43.2,43.2,43.2,1,996
+Gemma 4 E4B,google/gemma-4-E4B-it,RX 6600,42.1,40.9,43.3,2,578
+Gemma 4 E4B,google/gemma-4-E4B-it,GTX 1660 Super,41.9,37.7,46.1,2,307
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M6,34.5,28.2,40.7,2,2388
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M4,31.7,30.5,34.9,6,654
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M2,29.1,29.1,29.1,1,394
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5,26.9,25.8,39.6,4,1680
+Gemma 4 E4B,google/gemma-4-E4B-it,Radeon 890M (built in),21.2,21.2,21.2,1,569
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M3,19.9,19.5,20.2,2,537
+Gemma 4 E4B,google/gemma-4-E4B-it,GTX 1650,18.2,16.5,20.0,2,188
+Gemma 4 E4B,google/gemma-4-E4B-it,RX 580,10.3,10.1,10.6,2,156
+Gemma 4 E4B,google/gemma-4-E4B-it,Intel Core Ultra laptop,9.0,9.0,9.0,1,
+Gemma 4 E4B,google/gemma-4-E4B-it,Radeon 860M (built in),6.7,6.7,6.7,1,291
+Granite 4.0 H micro,ibm-granite/granite-4.0-h-micro,RX 550,21.6,21.6,21.6,1,115
+Granite 4.0 H tiny,ibm-granite/granite-4.0-h-tiny,RX 550,15.0,15.0,15.0,1,
+Granite 4.1 3B,ibm-granite/granite-4.1-3b,Apple M4 Max,168.5,168.5,168.5,1,1973
+Granite 4.1 3B,ibm-granite/granite-4.1-3b,Apple M5,61.2,60.9,62.8,3,1955
+Granite 4.2 30B,ibm-granite/granite-4.2-30b,Apple M1 Max,16.2,15.2,17.6,3,97
+Granite 4.2 3B,ibm-granite/granite-4.2-3b,Apple M5 Pro,99.0,78.1,110.6,3,3706
+Granite 4.2 3B,ibm-granite/granite-4.2-3b,Apple M2,10.8,9.8,11.8,2,67
+Granite 4.2 8B,ibm-granite/granite-4.2-8b,Apple M6,28.6,28.6,28.7,2,974
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5090,132.3,131.3,133.3,2,6847
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,2x RTX 3090,89.8,89.8,89.8,1,
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 4090,58.4,57.0,59.7,2,1146
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3090,48.4,48.4,48.4,1,655
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,Apple M5 Pro,29.2,28.4,29.9,2,424
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3060,22.5,22.5,22.5,1,
+Inkling 2 Small,thinkingmachines/Inkling-2-Small,4x NVIDIA DGX Spark,27.2,24.2,30.2,2,1885
+K2 Horizon 3.7B,IFM/K2-Horizon-3.7B,Apple M1 Ultra,88.3,72.7,105.3,3,937
+K2 Horizon 36B A4B,IFM/K2-Horizon-MoVA-36B-A4B,Apple M4 Max,73.5,73.5,73.5,1,
+K2 Horizon 36B A4B,IFM/K2-Horizon-MoVA-36B-A4B,Apple M1 Max,31.5,17.5,36.6,5,339
+K2 Horizon 36B A4B,IFM/K2-Horizon-MoVA-36B-A4B,Apple M4,22.5,20.3,24.7,2,177
+K2 Horizon 7B,IFM/K2-Horizon-7B,Apple M1 Ultra,66.9,57.0,74.9,3,564
+K2 Horizon 7B,IFM/K2-Horizon-7B,Apple M1 Max,50.0,43.8,55.5,3,286
+K2 Horizon 7B,IFM/K2-Horizon-7B,Apple M4,12.1,12.1,12.1,1,180
+KAT Coder V2.5 Dev,Kwaipilot/KAT-Coder-V2.5-Dev,Apple M5 Pro,77.1,67.7,79.5,5,2347
+KAT Coder V2.5 Dev,Kwaipilot/KAT-Coder-V2.5-Dev,Apple M2 Max,71.3,68.9,73.7,2,978
+KAT Coder V2.5 Dev,Kwaipilot/KAT-Coder-V2.5-Dev,Apple M4 Pro,67.1,65.7,68.4,2,822
+KAT Coder V2.5 Dev,Kwaipilot/KAT-Coder-V2.5-Dev,Apple M1 Max,55.7,54.2,57.1,2,584
+KAT Coder V2.5 Dev,Kwaipilot/KAT-Coder-V2.5-Dev,Apple M1 Pro,41.8,40.9,42.8,2,348
+Kimi K2 Thinking,moonshotai/Kimi-K2-Thinking,4x Apple M3 Ultra,28.3,28.3,28.3,1,
+Kimi K2 Thinking,moonshotai/Kimi-K2-Thinking,2x Apple M3 Ultra,21.6,21.6,21.6,1,
+Kimi Linear 48B A3B,moonshotai/Kimi-Linear-48B-A3B-Instruct,Apple M5 Pro,74.9,74.6,75.3,2,1844
+Kolibri 1,Aleph-Alpha/Kolibri-1,AMD Ryzen AI Max+ (Radeon 8060S),58.6,58.6,58.6,1,951
+LFM2 24B A2B,LiquidAI/LFM2-24B-A2B,Apple M5 Max,180.0,180.0,180.0,1,
+LFM2 24B A2B,LiquidAI/LFM2-24B-A2B,Apple M4 Pro,117.0,117.0,117.0,1,
+LFM2 24B A2B,LiquidAI/LFM2-24B-A2B,Apple M2 Max,86.1,80.5,91.7,2,924
+LFM2 24B A2B,LiquidAI/LFM2-24B-A2B,Apple M1 Max,84.8,81.7,87.8,3,913
+LFM2 350M,LiquidAI/LFM2-350M,Apple M4 Max,1024.2,1018.8,1031.4,3,
+LFM2.5 1.2B,LiquidAI/LFM2.5-1.2B-Instruct,Apple M2 Max,189.9,160.8,219.1,2,2815
+LFM2.5 1.2B,LiquidAI/LFM2.5-1.2B-Instruct,iPhone 17 Pro,68.9,68.1,69.9,12,
+LFM2.5 1.2B,LiquidAI/LFM2.5-1.2B-Instruct,Galaxy S26,50.7,41.7,52.5,6,
+LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,Apple M5 Max,220.0,220.0,220.0,2,
+LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,Apple M5 Pro,137.8,135.3,151.9,3,4461
+LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,Apple M4 Pro,124.8,122.4,128.8,4,1312
+LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,AMD Ryzen AI Max+ (Radeon 8060S),113.0,113.0,113.0,1,
+LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,Apple M4,46.6,44.9,48.0,3,673
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,RTX 5090,308.5,308.5,308.5,1,553
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,RTX 4090,231.9,231.9,231.9,1,640
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,TITAN RTX,190.7,190.7,190.7,1,3408
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M5 Max,165.7,159.4,172.0,2,5706
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M4 Max,152.3,139.5,161.4,6,2311
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,RTX A4000,140.0,140.0,140.0,1,454
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M5 Pro,123.2,91.6,128.3,16,3512
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M2 Ultra,119.6,114.1,120.5,3,1985
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M3 Max,113.2,103.4,136.3,5,1645
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M4 Pro,102.8,97.0,110.3,30,1006
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,AMD Ryzen AI Max+ (Radeon 8060S),100.2,100.2,100.2,1,2217
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M2 Max,99.9,88.1,111.7,2,1616
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M1 Ultra,96.0,93.1,98.0,5,1509
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M1 Max,86.3,79.3,90.3,14,979
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M6,84.1,82.3,85.5,4,2780
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M2 Pro,78.5,78.5,78.5,1,811
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M3 Pro,69.8,68.2,71.5,2,954
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M5,68.7,64.5,74.2,4,2057
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M4,58.5,54.6,60.8,8,623
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M3,50.8,48.1,52.3,5,511
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Apple M1 Pro,39.5,16.5,59.2,12,514
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,AMD Ryzen laptop,17.6,17.6,17.6,1,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,RTX 5090,606.4,509.6,646.2,3,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,RTX 4090,411.7,317.0,413.9,3,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,RTX 6000 Ada,371.5,310.3,428.3,3,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,RTX 3090,339.3,339.3,339.3,1,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M5 Max,223.6,203.4,270.7,3,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M4 Max,196.4,143.8,272.8,9,3968
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M3 Ultra,195.9,171.5,210.7,8,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M5 Pro,173.1,122.8,179.7,7,6260
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,RTX 4080 Super,172.4,172.4,172.4,1,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M2 Max,168.2,163.3,173.0,2,1992
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,NVIDIA DGX Spark,157.7,119.2,169.0,4,
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M4 Pro,144.0,107.3,165.0,8,1624
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M5,104.5,104.5,104.5,1,3428
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M1 Pro,75.9,69.7,93.7,4,684
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M4,71.5,66.9,76.0,2,986
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M3,68.7,68.7,68.7,1,806
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,RX 550,18.3,18.3,18.3,1,
+LFM3 1.7B,LiquidAI/LFM3-1.7B,RTX 5090,745.8,734.9,756.7,2,46262
+LFM3 1.7B,LiquidAI/LFM3-1.7B,RX 5700 XT,174.8,171.8,177.7,2,
+LFM3 1.7B,LiquidAI/LFM3-1.7B,RTX 4050 Laptop,136.4,132.3,142.9,3,7619
+LFM3 1.7B,LiquidAI/LFM3-1.7B,Intel Arc 140T (built in),45.7,44.8,46.6,2,280
+LFM3 1.7B,LiquidAI/LFM3-1.7B,Intel Core Ultra laptop,29.5,26.2,32.8,2,317
+Laguna S 2.1,poolside/Laguna-S-2.1,Apple M5 Max,58.2,39.2,63.4,5,1355
+Laguna S 2.1,poolside/Laguna-S-2.1,RTX 2080 Ti,18.3,17.7,18.9,2,
+Laguna S 2.1,poolside/Laguna-S-2.1,NVIDIA DGX Spark,9.4,7.0,14.1,15,
+Laguna XS 2.1,poolside/Laguna-XS-2.1,RTX 5090,207.2,207.2,207.2,1,
+Laguna XS 2.1,poolside/Laguna-XS-2.1,RTX 6000 Ada,144.5,144.5,144.5,1,
+Laguna XS 2.1,poolside/Laguna-XS-2.1,Apple M5 Max,107.3,80.8,127.3,4,2510
+Laguna XS 2.1,poolside/Laguna-XS-2.1,Apple M2 Ultra,94.2,91.3,97.1,2,1037
+Laguna XS 2.1,poolside/Laguna-XS-2.1,Apple M4 Pro,86.7,78.7,92.1,3,582
+Laguna XS 2.1,poolside/Laguna-XS-2.1,Apple M3 Max,71.0,71.0,71.0,1,1188
+Laguna XS 2.1,poolside/Laguna-XS-2.1,Apple M5,59.7,59.7,59.7,1,1013
+Laguna XS 2.1,poolside/Laguna-XS-2.1,NVIDIA DGX Spark,33.2,24.7,41.7,2,
+Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Apple M4 Pro,134.1,134.1,134.1,1,1819
+Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Apple M1 Max,109.5,106.4,113.0,4,1914
+Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Apple M4,95.3,88.1,101.3,3,957
+Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Apple M3 Max,95.2,95.2,95.2,1,1706
+Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Apple M5 Max,94.6,88.3,183.8,3,1024
+Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Apple M3,48.1,47.1,63.9,3,691
+Ling 3.2 Flash,inclusionAI/Ling-3.2-flash,4x NVIDIA DGX Spark,20.0,20.0,20.0,1,
+Ling mini 2.0,inclusionAI/Ling-mini-2.0,Apple M4 Pro,202.5,202.5,202.5,1,2404
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5090,284.0,156.5,312.3,29,14131
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX PRO 6000,272.7,264.7,289.3,10,14432
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX PRO 5000,219.9,213.5,226.3,2,10500
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4090 D,190.4,189.3,191.6,2,11400
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4090,186.2,167.5,190.1,15,10830
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5080,183.9,178.0,192.2,8,7750
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M5 Ultra,179.1,179.1,179.1,1,4945
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 6000 Ada,177.8,176.1,179.5,2,9903
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX PRO 4500,172.2,168.9,175.6,2,7701
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3090 Ti,171.7,171.2,172.3,2,6746
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5090 Laptop,156.5,149.4,159.7,7,7243
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5070 Ti,151.4,126.7,182.4,10,6911
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4080 Super,147.9,147.1,150.2,4,8066
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7900 XTX,145.3,118.7,170.4,134,3183
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4080,143.0,142.5,143.5,2,8619
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX A6000,141.8,138.7,144.9,2,5288
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX A5000,137.9,130.1,140.4,4,4050
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3090,135.2,5.5,168.8,46,4328
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4070 Ti Super,132.6,129.4,135.8,4,6863
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3080,132.2,62.2,143.9,15,4294
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Tesla V100 32 GB,132.2,129.1,142.1,4,2193
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5070,127.9,127.5,128.2,2,5484
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon AI PRO R9700,123.8,98.0,152.7,10,4903
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 9070 XT,117.5,86.1,137.3,66,4029
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7900 XT,117.3,71.5,137.8,20,2762
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7800 XT,115.6,96.8,123.9,28,1790
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 9070,115.2,97.1,119.7,8,2656
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX PRO 4000,112.1,89.7,136.4,4,4536
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4070 Ti,112.0,110.5,113.5,2,5248
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M5 Max,111.6,102.9,119.9,4,2105
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7900 GRE,110.5,96.5,116.1,15,2251
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4070 Super,110.4,108.7,112.0,2,4904
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Instinct MI50,107.2,99.0,117.9,4,1123
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 2080 Ti,104.2,97.6,109.2,4,2413
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Quadro RTX 8000,103.2,102.7,103.6,2,2881
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5060,98.7,96.7,100.6,2,3534
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX A4500,97.9,95.9,103.0,4,3171
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Arc Pro B70,97.5,80.4,113.6,4,3551
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M3 Ultra,97.2,88.4,115.5,6,1294
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6800,95.6,83.9,101.5,11,1594
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M2 Ultra,94.8,34.3,125.2,8,1240
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4070,91.9,91.5,92.3,2,3736
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 5060 Ti,91.6,49.4,101.3,35,3526
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3060 Ti,91.3,86.7,96.5,4,2660
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 2070 Super,87.7,64.6,88.1,3,2088
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6800 XT,86.5,59.4,100.3,15,626
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6900 XT,85.2,72.3,101.4,22,1437
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6950 XT,84.1,75.8,93.0,4,1800
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6700 XT,84.0,81.9,88.4,4,1149
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M1 Ultra,83.7,74.9,113.8,3,1030
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M4 Max,82.4,70.0,96.6,8,785
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6750 XT,80.1,61.1,82.3,4,959
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX A4000,77.1,23.6,85.2,8,2503
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Arc B580,71.1,70.1,72.0,2,520
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 5700 XT,70.4,62.0,74.4,8,484
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3060,68.4,9.5,75.9,33,1816
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 9060 XT,67.3,38.4,73.9,21,1841
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M3 Max,65.8,56.6,83.7,5,691
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Arc Pro B60,65.2,13.0,77.7,9,727
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1080 Ti,65.1,61.4,71.6,4,866
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M5 Pro,63.9,60.0,67.6,5,1340
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4060 Ti,63.9,63.9,64.0,2,3599
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3070 Laptop,63.3,62.9,63.6,2,1761
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3070,62.5,57.4,84.6,8,1868
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6650 XT,62.1,59.2,64.5,3,1030
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 2060 Super,60.6,60.0,61.1,2,1492
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4060 Laptop,59.8,59.5,60.0,2,2247
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M1 Max,59.4,54.6,61.4,6,530
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4060,58.2,52.6,60.0,7,2358
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Tesla P40,57.0,53.7,59.4,4,748
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1660 Ti Laptop,57.0,56.6,57.3,2,513
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX Vega 64,55.9,42.5,67.7,4,408
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7600,55.8,9.7,60.9,6,1122
+Llama 2 7B,meta-llama/Llama-2-7b-hf,NVIDIA DGX Spark,54.6,46.7,59.6,22,3231
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7600 XT,52.8,47.6,65.4,17,718
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6600 XT,50.9,47.9,53.9,2,502
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Arc A770,50.7,39.4,74.2,36,960
+Llama 2 7B,meta-llama/Llama-2-7b-hf,AMD Ryzen AI Max+ (Radeon 8060S),50.5,43.8,53.4,42,1112
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M4 Pro,50.2,49.6,50.7,2,402
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3060 Laptop,49.0,49.0,49.0,1,1060
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6800M,48.9,24.6,51.4,6,572
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6600,48.4,12.2,52.5,12,407
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6600M,48.2,48.2,48.2,1,606
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 7600M,45.3,45.0,49.6,3,783
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Arc B570,43.0,30.9,50.5,6,406
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 4050 Laptop,42.8,41.9,43.7,2,1440
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M2 Max,42.5,22.9,66.0,4,309
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1070,42.4,41.5,43.3,2,326
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Arc Pro B50,41.4,40.0,47.7,6,586
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1660,41.4,41.4,41.4,1,149
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1070 Ti,40.4,37.8,43.4,4,506
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 480,40.1,34.7,48.6,10,243
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Tesla T4,39.3,33.4,46.4,4,977
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 570,38.8,37.4,40.2,2,228
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RTX 3050,38.0,37.4,38.5,2,1203
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M2 Pro,37.9,20.9,39.7,5,294
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 470,37.2,29.5,40.1,18,197
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M1 Pro,35.9,30.6,36.4,4,233
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M6,35.7,35.7,35.7,1,989
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M5,30.8,29.6,31.9,4,644
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M3 Pro,30.6,26.2,31.5,5,269
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1060,28.0,27.8,28.2,2,432
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 6500 XT,27.8,27.8,27.8,1,255
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Intel Arc 140V (built in),24.4,24.2,25.1,3,865
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M4,23.7,23.3,24.1,2,217
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 580,23.2,12.7,38.2,12,167
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M3,21.5,21.3,26.4,3,264
+Llama 2 7B,meta-llama/Llama-2-7b-hf,GTX 1050 Ti,20.5,20.1,21.0,2,132
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon 780M (built in),20.0,18.2,21.3,8,274
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon 890M (built in),19.1,14.9,22.0,21,293
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon 760M (built in),18.3,17.7,18.9,2,203
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon 660M (built in),16.2,12.7,16.6,4,138
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon 840M (built in),15.2,12.9,19.0,6,133
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Radeon 680M (built in),15.1,13.9,21.3,6,302
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M2,13.5,11.1,21.9,5,51
+Llama 2 7B,meta-llama/Llama-2-7b-hf,Apple M1,13.4,12.4,14.2,6,73
+Llama 2 7B,meta-llama/Llama-2-7b-hf,RX 550,10.2,10.2,10.2,1,53
+Llama 2 7B,meta-llama/Llama-2-7b-hf,"Mini PC, Intel N150",2.9,2.9,2.9,1,29
+Llama 3 70B,meta-llama/Meta-Llama-3-70B-Instruct,2x RTX 3090,16.9,16.9,16.9,1,
+Llama 3 8B,meta-llama/Meta-Llama-3-8B-Instruct,Apple M3 Max,50.7,50.7,50.7,1,505
+Llama 3 8B,meta-llama/Meta-Llama-3-8B-Instruct,Apple M1 Max,34.5,34.5,34.5,1,303
+Llama 3.1 70B,meta-llama/Llama-3.1-70B-Instruct,AMD Ryzen AI Max+ (Radeon 8060S),5.0,5.0,5.0,1,33
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5090,162.4,134.1,244.2,12,12379
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4090,135.6,122.7,150.6,20,10405
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3090 Ti,109.8,109.8,109.8,1,4024
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5090 Laptop,97.8,90.6,105.1,2,4146
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3090,96.6,96.6,96.6,1,3538
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M5 Ultra,94.3,94.3,94.3,1,1230
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3080 Ti,90.5,90.5,90.5,1,3515
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX A6000,90.5,90.5,90.5,1,3447
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX A5000,89.0,89.0,89.0,1,2891
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4080,88.3,88.3,88.3,1,4792
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Tesla V100 32 GB,88.2,88.2,88.2,1,2177
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 6000 Ada,86.1,51.3,121.0,2,6148
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3070 Ti,83.2,83.2,83.2,1,2509
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Arc Pro B70,82.6,82.6,82.6,1,2452
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3080,80.1,36.8,81.7,3,3028
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX A4500,77.9,77.9,77.9,1,2498
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4070,75.3,75.0,75.7,2,3048
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Quadro RTX 8000,74.0,74.0,74.0,1,1677
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2080 Ti,72.9,72.9,72.9,1,2027
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,TITAN RTX,71.2,71.2,71.2,1,2226
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M5 Max,67.4,61.6,87.1,4,688
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4080 Super,66.6,54.4,78.7,2,4720
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5070 Ti Laptop,65.4,65.4,65.4,1,2874
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5060 Laptop,65.2,63.8,66.7,19,
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4070 Ti,64.2,64.2,64.2,1,3769
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M3 Ultra,63.0,62.7,63.3,2,1086
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3070 Ti Laptop,62.4,62.4,62.4,1,1910
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RX 5700 XT,60.4,57.2,63.5,2,
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3060 Ti,60.2,60.2,60.2,1,1839
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3070,60.1,60.1,60.1,1,2020
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2080 Super,59.8,59.8,59.8,1,1693
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M2 Ultra,59.4,59.4,59.5,2,704
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2080,58.4,58.4,58.4,1,1546
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5070 Laptop,57.7,57.7,57.7,1,2030
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2070 Super,57.6,57.6,57.6,1,1444
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX A4000,56.5,56.5,56.5,1,1931
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5070,55.9,55.9,55.9,1,2927
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 5060 Ti,55.1,51.2,59.0,2,2339
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4070 Ti Super,53.9,53.9,53.9,1,3561
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4070 Super,53.4,53.4,53.4,1,3336
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3080 Laptop,53.1,52.3,53.9,2,1969
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2070,52.4,52.4,52.4,1,1252
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M4 Max,49.9,45.8,55.1,8,594
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Tesla P40,49.3,46.5,53.7,12,
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4090 Laptop,49.2,49.2,49.2,1,2458
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M1 Ultra,48.9,15.2,54.3,3,534
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2060 Super,48.4,47.6,49.1,2,1187
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M2 Max,45.5,31.2,70.3,6,479
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M5 Pro,43.9,43.2,44.9,5,405
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3060,43.5,37.0,50.1,2,1409
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4060 Ti,43.3,38.3,48.3,2,2160
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,NVIDIA L4,42.9,42.9,42.9,1,2056
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3070 Laptop,41.9,41.9,41.9,1,1176
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4070 Laptop,40.9,40.9,40.9,1,2131
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3060 Laptop,40.8,40.8,40.8,1,1253
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4060,38.4,38.4,38.4,1,1560
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 2060,38.1,38.1,38.1,1,960
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M3 Max,37.6,25.4,45.8,4,450
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RX 6800 XT,37.6,37.6,37.6,1,951
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4060 Laptop,36.0,36.0,36.0,1,1365
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M1 Max,35.9,32.1,37.8,5,366
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3050,34.5,25.9,35.0,3,965
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,NVIDIA DGX Spark,34.2,33.6,34.7,2,1998
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M4 Pro,32.6,30.2,53.3,13,360
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 4050 Laptop,27.8,18.3,38.5,8,1105
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M6,26.9,25.2,30.9,4,1022
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RX 6650 XT,25.2,25.2,25.2,1,536
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M2 Pro,24.2,23.8,26.3,4,220
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M5,21.6,20.0,22.3,5,189
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RX 6600 XT,21.5,21.5,21.5,1,604
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M3 Pro,21.3,19.1,27.2,6,223
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M1 Pro,20.9,20.0,21.9,4,189
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M2,16.0,12.9,19.4,6,143
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M4,16.0,15.3,16.9,6,158
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3050 Laptop,14.5,4.8,24.2,2,535
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M1,13.4,9.4,14.6,5,109
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Intel Arc 140T (built in),12.9,11.7,14.1,2,66
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M3,12.7,10.2,13.7,4,117
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,"Ryzen 9 9950X, no card",11.0,10.6,11.3,5,
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RX 6600,10.2,10.2,10.2,1,419
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Intel Core Ultra laptop,8.9,7.7,10.2,2,53
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,AMD Ryzen laptop,8.8,7.0,10.6,2,54
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,RTX 3050 Ti Laptop,4.3,4.3,4.3,1,290
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Radeon 780M (built in),3.6,3.3,5.6,4,111
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4090 D,359.2,359.2,359.2,1,24549
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3090 Ti,353.9,353.9,353.9,1,15120
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3080 Ti,320.9,320.9,320.9,1,14287
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX A5000,310.2,310.2,310.2,1,12138
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX A6000,301.6,287.9,315.3,2,12696
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3070 Ti,297.3,297.3,297.3,1,10074
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4070,296.4,296.4,296.4,1,12324
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4090,291.0,200.3,381.7,2,22510
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX A4500,286.5,286.5,286.5,1,10422
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3090,276.1,276.1,276.1,1,13471
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 6000 Ada,270.8,130.9,410.8,2,23450
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Tesla V100 32 GB,264.9,264.9,264.9,1,9833
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M5 Max,246.0,229.0,262.8,4,3983
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4080,241.0,241.0,241.0,1,14496
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Quadro RTX 8000,234.2,218.1,250.4,2,8780
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3080,222.8,126.3,254.6,3,11536
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2080 Ti,222.3,222.3,222.3,1,8722
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3070,219.0,219.0,219.0,1,8098
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,TITAN RTX,217.4,217.4,217.4,1,9273
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2080,210.4,210.4,210.4,1,6747
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4090 Laptop,207.5,207.5,207.5,1,11965
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2060 Super,199.4,199.4,199.4,1,5616
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2070,196.8,194.6,199.0,2,5721
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4080 Super,193.9,140.7,247.2,2,17108
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3060 Ti,193.0,193.0,193.0,1,7644
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,NVIDIA L4,187.9,187.9,187.9,1,9268
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3060,187.8,187.8,187.8,1,6070
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2080 Super,186.4,186.4,186.4,1,7096
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 5060,184.8,184.8,184.8,1,7818
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4070 Super,183.0,183.0,183.0,1,13280
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX A4000,179.9,179.9,179.9,1,7751
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M4 Max,179.5,156.3,183.3,8,3784
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M3 Ultra,177.9,172.9,178.8,3,4999
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 5070 Ti Laptop,175.0,175.0,175.0,1,11612
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M5 Pro,174.9,174.6,175.3,2,2409
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M2 Ultra,171.9,120.4,176.4,4,3281
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 5060 Ti,170.0,125.9,214.1,2,8814
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2070 Super,169.9,150.6,189.1,2,5537
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4060 Ti,166.8,123.0,210.6,2,8581
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4070 Ti,165.4,165.4,165.4,1,12818
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 9070 XT,162.5,162.5,162.5,1,2708
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4070 Ti Super,160.9,160.9,160.9,1,13268
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 5090 Laptop,160.2,138.0,182.3,2,11638
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3080 Laptop,157.3,157.3,157.3,1,7533
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3060 Laptop,151.2,151.2,151.2,1,5430
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1080 Ti,146.8,146.8,146.8,1,4098
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Tesla T4,143.0,143.0,143.0,1,4364
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4070 Laptop,142.8,142.8,142.8,1,7398
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M2 Max,140.6,127.6,153.0,5,2410
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M1 Ultra,138.0,57.1,151.1,3,2582
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4060 Laptop,136.8,136.8,136.8,1,6340
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 2060,136.6,136.6,136.6,1,4479
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4060,134.4,134.4,134.4,1,5771
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M3 Max,133.0,107.0,150.3,7,2751
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,NVIDIA DGX Spark,132.3,116.1,148.5,2,7127
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3050 Ti Laptop,130.0,130.0,130.0,1,4087
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 7900 GRE,124.8,124.8,124.8,1,3610
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3070 Laptop,124.2,124.2,124.2,1,4930
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M1 Max,118.8,93.9,125.8,6,1957
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3050 Laptop,118.3,99.5,137.0,2,3517
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 4050 Laptop,118.1,118.1,118.1,1,4917
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1070 Ti,115.8,115.8,115.8,1,2980
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M4 Pro,112.3,110.8,119.2,11,2043
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Tesla P40,104.6,104.6,104.6,1,2662
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 3050,103.6,103.6,103.6,1,3347
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1070,102.3,102.3,102.3,1,2547
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RTX 5070,100.7,100.7,100.7,1,8328
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 7900 XT,99.2,99.2,99.2,1,4957
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M5,98.3,96.8,99.8,6,1262
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M6,95.1,95.1,95.1,1,1401
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 6800 XT,91.6,91.6,91.6,1,4377
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M2 Pro,91.5,91.0,100.3,5,1328
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M3 Pro,88.2,85.6,89.8,7,1344
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 6650 XT,88.2,88.2,88.2,1,2641
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,NVIDIA RTX Spark N1X,80.1,80.1,80.1,1,6379
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M4,74.9,65.9,76.2,8,1040
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M1 Pro,74.7,71.0,78.2,6,1111
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M3,64.7,60.3,67.2,6,916
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 550,61.9,61.9,61.9,1,
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Intel Core Ultra laptop,59.5,51.2,70.1,3,182
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 7600 XT,57.1,57.1,57.1,1,1502
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M2,54.8,34.5,58.5,7,796
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,RX 6600,52.9,52.9,52.9,1,2029
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,AMD Ryzen laptop,45.7,45.7,45.7,1,322
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1050 Ti,45.2,45.2,45.2,1,1014
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Apple M1,38.5,37.9,40.4,7,574
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1660 Ti,36.0,36.0,36.0,1,844
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1650 Super,31.2,31.2,31.2,1,667
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,GTX 1650,22.1,22.1,22.1,1,526
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Radeon 860M (built in),11.3,11.3,11.3,1,490
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Radeon 780M (built in),11.0,5.9,12.1,9,592
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Radeon 760M (built in),10.4,10.4,10.4,1,480
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,RTX 5090,464.3,430.2,498.4,2,25470
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,RTX 5080,305.3,298.2,312.9,4,18041
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Apple M4 Max,135.4,93.0,208.3,11,1615
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,RTX 5060 Laptop,134.5,131.1,136.3,28,
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Apple M5 Pro,109.6,109.6,109.6,1,4203
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,AMD Ryzen AI Max+ (Radeon 8060S),88.1,88.1,88.1,1,1060
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,RTX 4050 Laptop,80.3,68.5,83.4,3,4166
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Apple M3 Pro,55.6,55.6,55.6,1,
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Apple M4,41.1,37.0,45.2,2,500
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,iPhone 17 Pro,26.3,17.8,34.4,8,
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,RX 550,25.6,24.9,26.4,2,134
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Intel Arc 140T (built in),24.8,21.1,28.4,2,148
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Intel Core Ultra laptop,17.9,13.4,22.5,2,124
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M5 Ultra,25.2,25.2,25.2,1,682
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,RTX PRO 5000,24.0,24.0,24.0,1,1023
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,2x RTX 3090,19.1,19.1,19.1,1,939
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,RTX 6000 Ada,18.1,18.1,18.1,1,678
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M3 Ultra,15.5,15.5,15.5,1,150
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M2 Ultra,14.9,14.6,15.3,4,114
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,RTX A6000,12.6,12.6,12.6,1,423
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M1 Ultra,12.6,12.6,12.6,1,
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M4 Max,11.8,11.8,11.8,1,
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M2 Max,8.8,8.8,8.8,1,
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M3 Max,7.8,7.5,8.2,2,67
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M4 Pro,5.0,5.0,5.0,1,
+Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,Apple M3 Max,134.4,124.5,135.8,3,1857
+Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,Apple M5 Pro,125.0,118.8,128.8,5,3677
+Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,Apple M4 Pro,116.5,116.5,116.5,1,1037
+Mellum2 12B A2.5B Thinking,JetBrains/Mellum2-12B-A2.5B-Thinking,Apple M2 Max,118.5,113.2,128.5,4,1202
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M5 Pro,130.7,125.1,134.5,4,4098
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M2 Max,117.2,114.9,119.5,2,1218
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M4 Pro,109.0,109.0,109.0,1,1211
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M1 Max,88.0,86.7,89.7,4,898
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M4,61.6,59.0,64.2,2,582
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M1 Pro,59.0,42.8,61.8,4,466
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M3,57.3,57.3,57.3,1,555
+Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,Apple M1,34.1,34.1,34.1,1,243
+MiMo V2.6 Flash,XiaomiMiMo/MiMo-V2.6-Flash-RL,Apple M5 Ultra,71.4,71.4,71.4,1,552
+MiMo V2.6 Flash,XiaomiMiMo/MiMo-V2.6-Flash-RL,Apple M3 Ultra,50.1,43.5,53.3,3,618
+MiMo V2.6 Flash,XiaomiMiMo/MiMo-V2.6-Flash-RL,AMD Ryzen AI Max+ 495 (Radeon 8065S),22.1,22.1,22.1,1,
+MiniCPM V 4.7 1B,openbmb/MiniCPM-V-4.7-1B,Apple M5 Max,344.3,344.3,344.3,1,2914
+MiniCPM V 4.7 1B,openbmb/MiniCPM-V-4.7-1B,Apple M1 Ultra,239.2,239.2,239.2,1,4997
+MiniCPM V 4.7 1B,openbmb/MiniCPM-V-4.7-1B,Apple M4,79.1,78.9,79.3,2,2210
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M5 Max,101.0,99.4,141.8,6,2440
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M4 Max,85.3,82.5,86.5,3,1770
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M3 Max,77.1,73.1,82.4,6,1286
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M5 Pro,61.2,60.7,61.6,2,1644
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M1 Pro,48.7,47.6,49.8,2,355
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M1 Max,48.1,45.0,48.2,3,580
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M5,47.2,29.1,51.8,5,1360
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M6,44.5,43.9,45.1,2,974
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M4 Pro,38.4,38.4,38.4,1,807
+MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M4,33.2,32.7,33.3,3,508
+MiniCPM5 15B A2.5B,openbmb/MiniCPM5-15B-A2.5B,RTX 5090,387.6,363.6,411.7,2,16768
+MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M4 Max,382.5,231.6,527.1,6,
+MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M3 Ultra,143.9,122.9,164.8,2,2838
+MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M4,111.9,102.0,123.9,4,2000
+MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M5,72.2,32.5,105.9,4,2330
+MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M1,69.6,69.6,69.6,1,767
+MiniCPM5 1B,openbmb/MiniCPM5-1B,RX 550,64.9,64.9,64.9,1,
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M5 Pro,136.3,136.3,136.3,1,3830
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M4 Pro,116.2,105.2,132.4,3,1423
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M1 Max,88.4,88.3,93.4,3,877
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M1 Pro,64.3,64.0,74.2,3,610
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M5,63.6,33.8,70.3,3,1848
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M4,59.9,19.8,68.9,3,715
+MiniCPM5 2B,openbmb/MiniCPM5-2B,Apple M1,32.1,19.4,37.3,5,292
+MiniMax M2.7,MiniMaxAI/MiniMax-M2.7,2x NVIDIA DGX Spark,42.5,42.5,42.5,1,
+MiniMax M2.7,MiniMaxAI/MiniMax-M2.7,AMD Ryzen AI Max+ 495 (Radeon 8065S),23.4,17.3,29.5,2,
+MiniMax M3,MiniMaxAI/MiniMax-M3,2x NVIDIA DGX Spark,31.8,31.8,31.8,1,
+MiniMax M3,MiniMaxAI/MiniMax-M3,Apple M3 Ultra,24.3,19.7,28.9,2,368
+Ministral 3 3B (2512),mistralai/Ministral-3-3B-Instruct-2512,Apple M4 Max,91.7,90.7,93.7,5,
+Ministral 3 3B (2512),mistralai/Ministral-3-3B-Instruct-2512,iPhone 17 Pro,18.4,16.1,19.1,11,
+Ministral 3 3B Reasoning (2512),mistralai/Ministral-3-3B-Reasoning-2512,Apple M1 Pro,41.4,41.4,41.4,1,306
+Ministral 3 8B (2512),mistralai/Ministral-3-8B-Instruct-2512,Apple M1 Pro,31.1,29.0,33.1,2,185
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Apple M5 Ultra,85,63,100,9,2170
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Apple M5 Max,71.0,69.2,72.8,2,106
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,2x Arc Pro B70,59.1,59.1,59.1,1,1279
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Apple M4 Max,58.4,58.4,58.4,1,913
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Apple M3 Max,28.5,28.4,28.7,2,824
+Mistral 7B v0.3,mistralai/Mistral-7B-Instruct-v0.3,RX 5700 XT,64.3,60.8,67.8,2,
+Mistral 7B v0.3,mistralai/Mistral-7B-Instruct-v0.3,Apple M3 Pro,26.7,26.7,26.7,1,350
+Mistral Medium 3.5 128B,mistralai/Mistral-Medium-3.5-128B,Apple M5 Ultra,13.7,13.7,13.7,1,381
+Mistral Small 24B (2501),mistralai/Mistral-Small-24B-Instruct-2501,Apple M5 Max,30.0,30.0,30.0,1,879
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 5090,98.7,96.2,101.1,2,5119
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX PRO 6000,95.6,93.3,97.8,2,5353
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 4090,60.2,58.7,61.6,2,3353
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 5080,57.3,56.0,58.6,2,2503
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 3090,52.1,51.1,53.1,2,1845
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 5070 Ti,51.6,50.3,52.9,2,2253
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,Apple M5 Max,31.5,31.5,31.5,1,823
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,Arc Pro B70,30.1,30.1,30.1,1,994
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 5060 Ti,27.2,26.5,27.9,2,1069
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 4060 Ti,18.6,18.2,19.1,2,1169
+Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,NVIDIA RTX Spark N1X,18.5,18.5,18.5,1,1183
+Mistral Small 4 119B (2603),mistralai/Mistral-Small-4-119B-2603,Apple M5 Max,82.8,78.7,86.8,2,2032
+Mistral Small 4 119B (2603),mistralai/Mistral-Small-4-119B-2603,RTX 3060,12.0,4.8,19.4,4,
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,NVIDIA L4,15.4,15.4,15.4,1,
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 3050,2.4,2.3,2.4,3,
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,RTX 4090,53.7,53.7,53.7,1,2664
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M5 Max,27.0,9.2,32.6,7,812
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M1 Ultra,26.6,26.6,26.6,1,203
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Arc Pro B60,24.1,23.9,24.3,2,668
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M4 Max,22.3,21.4,24.0,11,205
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M2 Max,20.4,20.2,20.8,3,189
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M1 Max,18.2,18.0,18.4,2,107
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M5 Pro,17.5,14.6,17.9,7,480
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M4 Pro,14.8,10.0,15.4,4,128
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Arc A770,12.6,8.7,18.7,7,545
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M5,7.9,7.8,8.6,3,196
+Muse Spark Open 816B,meta-models/Muse-Spark-Open-816B-A42B,4x Apple M5 Ultra,36.7,36.7,36.7,1,
+Muse Spark Open 816B,meta-models/Muse-Spark-Open-816B-A42B,2x Apple M5 Ultra,20.7,15.7,25.0,3,
+Nanbeige4.2 3B,Nanbeige/Nanbeige4.2-3B,Apple M3 Ultra,50.5,46.6,54.3,2,1314
+Nanbeige4.2 3B,Nanbeige/Nanbeige4.2-3B,Apple M3 Pro,23.1,21.8,24.3,2,370
+Nanbeige4.2 3B,Nanbeige/Nanbeige4.2-3B,Apple M4,19.1,17.1,21.0,2,233
+Nanbeige4.3 33B,Nanbeige/Nanbeige4.3-33B,Apple M2 Pro,8.7,7.9,9.5,2,77
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RTX 5090,534.7,534.7,534.7,1,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RTX PRO 6000,332.6,332.0,333.2,2,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RTX 6000 Ada,248.5,248.5,248.5,1,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Apple M5 Max,110.4,110.4,110.4,1,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Apple M3 Ultra,100.8,98.3,103.4,2,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Apple M5 Pro,99.3,67.6,102.6,4,1901
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Apple M4 Max,88.7,79.2,98.2,2,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA DGX Spark,67.6,67.5,67.7,2,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Apple M4 Pro,58.2,58.2,58.2,1,
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Apple M1 Max,43.7,43.7,43.7,1,137
+Nemotron 3 Nano 4B,nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,Apple M4 Pro,102.0,102.0,102.0,1,
+Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,Apple M5 Max,51.5,51.5,51.5,1,
+Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,Apple M3 Ultra,49.3,47.7,50.9,2,
+Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,Apple M2 Ultra,48.1,47.5,48.8,3,363
+Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,NVIDIA DGX Spark,19.8,19.4,19.9,4,769
+Nemotron 3.5 Bolt 74B A9B,nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,RTX PRO 6000,121.7,121.7,121.7,1,
+Nemotron 3.5 Bolt 74B A9B,nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,Apple M1 Max,27.3,26.2,27.9,5,248
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,TITAN RTX,132.7,132.7,132.7,1,2422
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Apple M5 Max,131.1,126.7,175.5,10,2905
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Apple M3 Ultra,130.2,128.4,132.1,2,1978
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Apple M4 Max,109.6,91.5,149.4,5,1407
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,RTX 3090,101.0,101.0,101.0,1,1039
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Apple M4 Pro,93.2,86.5,94.2,3,677
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,RTX 2080 Ti,61.6,58.3,64.9,2,
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Apple M6,45.1,45.1,45.1,1,
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Apple M4,37.0,37.0,37.0,1,261
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,NVIDIA DGX Spark,35.6,30.3,78.0,25,
+Nemotron 3.5 Super VL 120B A12B,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,Apple M5 Ultra,71.8,71.5,72.0,2,1264
+Nemotron 3.5 Super VL 120B A12B,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,Apple M4 Max,50.5,50.2,50.8,2,414
+Nemotron 3.5 Super VL 120B A12B,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,Apple M1 Ultra,41.7,41.7,41.7,1,328
+Nemotron Cascade 2 30B A3B,nvidia/Nemotron-Cascade-2-30B-A3B,Apple M4 Pro,90.9,88.2,93.6,2,632
+Nemotron Cascade 2 30B A3B,nvidia/Nemotron-Cascade-2-30B-A3B,Apple M1 Max,65.0,62.5,66.6,3,534
+Nemotron Cascade 2 30B A3B,nvidia/Nemotron-Cascade-2-30B-A3B,Apple M6,59.5,59.4,59.5,2,1174
+Nemotron Cascade 3 30B A3B,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,Apple M5 Max,161.8,140.1,183.6,2,
+Nemotron Cascade 3 30B A3B,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,Snapdragon X2 laptop,44.8,44.6,46.5,3,106
+Nemotron Nano 9B v2,nvidia/NVIDIA-Nemotron-Nano-9B-v2,Apple M5 Max,67.0,67.0,67.0,1,
+Nemotron Nano 9B v2,nvidia/NVIDIA-Nemotron-Nano-9B-v2,Apple M4 Pro,47.0,47.0,47.0,1,
+Nex N2 mini,nex-agi/Nex-N2-mini,RTX 6000 Ada,177.1,173.8,180.5,2,
+Nex N2 mini,nex-agi/Nex-N2-mini,Apple M5 Max,107.5,107.5,107.5,1,
+Nex N2 mini,nex-agi/Nex-N2-mini,Apple M3 Ultra,90.4,86.8,94.0,2,
+Nex N2 mini,nex-agi/Nex-N2-mini,Apple M4 Max,85.1,85.1,85.1,1,
+Nex N2 mini,nex-agi/Nex-N2-mini,Apple M5 Pro,67.2,67.2,67.2,1,
+Nex N2 mini,nex-agi/Nex-N2-mini,NVIDIA DGX Spark,56.4,56.4,56.4,1,
+Nex N2 mini,nex-agi/Nex-N2-mini,Apple M4 Pro,52.0,51.5,52.4,2,
+Nex N2.5 mini,nex-agi/Nex-N2.5-mini,2x RTX 3090,186.5,186.0,187.0,2,
+Nex N2.5 mini,nex-agi/Nex-N2.5-mini,Apple M3 Ultra,76.7,76.7,76.7,1,1402
+Nex N2.5 mini,nex-agi/Nex-N2.5-mini,Apple M1 Max,60.4,57.1,63.6,2,730
+OLMo 2 1B,allenai/OLMo-2-0425-1B-Instruct,Apple M4 Max,136.0,134.2,137.7,5,
+OLMo 2 1B,allenai/OLMo-2-0425-1B-Instruct,iPhone 17 Pro,25.7,20.6,26.4,3,
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,RTX 5090,239.5,239.5,239.5,1,
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,RTX 6000 Ada,188.6,188.6,188.6,1,
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M5 Max,111.8,111.8,111.8,1,
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M3 Max,100.8,98.8,102.9,2,1489
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M5 Ultra,93.6,93.6,93.6,1,3936
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M3 Ultra,90.6,85.7,92.4,6,2654
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M4 Max,87.3,87.3,87.3,1,
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M5 Pro,84.5,71.1,92.3,4,2715
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M4 Pro,77.2,57.1,79.9,8,990
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,NVIDIA DGX Spark,60.9,60.9,60.9,1,
+Ornith 1.0 9B,ornith-ai/Ornith-1.0-9B,Apple M4 Pro,50.0,50.0,50.0,1,
+Ornith 1.5 122B,ornith-ai/Ornith-1.5-122B,RTX 2080 Ti,18.8,18.4,19.2,3,
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M4 Max,119.0,107.2,141.5,17,1885
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M5 Max,113.2,101.1,148.4,22,4418
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M3 Ultra,103.9,96.6,116.8,10,2793
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M5 Pro,102.8,79.7,106.5,12,2496
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M3 Max,96.8,82.8,105.4,7,1609
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M2 Ultra,91.6,39.8,98.1,6,2166
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M2 Max,89.3,62.4,93.2,6,764
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M4 Pro,87.4,78.9,92.8,55,929
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M6,69.7,66.7,71.6,16,2023
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M1 Ultra,65.4,57.4,73.4,2,1228
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M1 Max,62.6,54.7,69.5,11,604
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M2 Pro,57.5,56.7,58.3,2,420
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,RTX 2080 Ti,56.8,47.4,77.6,10,
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M5,54.2,51.9,56.2,8,1288
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M4,47.7,38.2,49.4,9,502
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M1 Pro,41.9,40.3,43.2,6,408
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M3 Pro,41.6,40.7,55.1,5,666
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M5 Max,102.0,100.5,102.3,3,3137
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M4 Max,84.9,84.9,84.9,1,949
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M2 Max,57.8,57.4,59.5,3,450
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M5 Pro,55.8,54.8,56.8,2,1396
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M4 Pro,49.5,48.7,50.5,5,468
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M1 Max,42.4,33.5,46.3,5,289
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M1 Pro,34.5,34.4,34.5,2,241
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M6,31.1,31.0,31.1,2,1042
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M5,26.6,26.3,27.0,2,736
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M4,20.5,19.1,21.3,4,237
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M3,18.7,18.1,18.8,3,195
+Phi 3.5 mini,microsoft/Phi-3.5-mini-instruct,Apple M5 Max,117.3,117.3,117.3,1,3319
+Phi 4,microsoft/phi-4,Arc Pro B70,43.6,43.6,43.6,1,1424
+Phi 4,microsoft/phi-4,Apple M4 Pro,28.0,28.0,28.0,1,
+Phi 4 mini,microsoft/Phi-4-mini-instruct,Apple M4 Max,169.1,168.9,169.5,5,
+Phi 4 mini,microsoft/Phi-4-mini-instruct,RTX 5060 Laptop,113.6,111.4,117.6,22,
+Phi 4 mini,microsoft/Phi-4-mini-instruct,RX 5700 XT,97.5,90.9,104.1,2,
+Phi 4 mini,microsoft/Phi-4-mini-instruct,Apple M4 Pro,94.0,94.0,94.0,1,
+Phi 4 mini,microsoft/Phi-4-mini-instruct,iPhone 17 Pro,29.3,29.0,29.5,3,
+Phi 4 reasoning plus,microsoft/Phi-4-reasoning-plus,Apple M4 Pro,26.0,25.8,27.5,3,190
+Qwen AgentWorld 35B A3B,Qwen/Qwen-AgentWorld-35B-A3B,Apple M3 Ultra,86.4,74.7,90.0,3,1868
+Qwen AgentWorld 35B A3B,Qwen/Qwen-AgentWorld-35B-A3B,Apple M5 Pro,77.3,74.6,80.0,2,2718
+Qwen AgentWorld 35B A3B,Qwen/Qwen-AgentWorld-35B-A3B,Apple M3 Max,71.8,70.7,73.0,2,1140
+Qwen AgentWorld 35B A3B,Qwen/Qwen-AgentWorld-35B-A3B,Apple M5 Max,64.0,56.5,71.6,2,2220
+Qwen2 7B,Qwen/Qwen2-7B-Instruct,Apple M4,22.6,22.6,22.6,1,240
+Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Apple M5 Max,542.0,542.0,542.0,1,
+Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Apple M4 Max,531.1,528.4,532.8,3,
+Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Apple M4 Pro,380.0,380.0,380.0,1,
+Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Apple M3 Pro,284.6,282.6,286.5,2,662
+Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Apple M1 Max,199.7,198.3,201.1,2,3594
+Qwen2.5 1.5B,Qwen/Qwen2.5-1.5B-Instruct,Arc Pro B70,216.4,216.4,216.4,1,8048
+Qwen2.5 1.5B,Qwen/Qwen2.5-1.5B-Instruct,Apple M1 Pro,110.9,101.1,120.7,2,892
+Qwen2.5 1.5B,Qwen/Qwen2.5-1.5B-Instruct,Radeon 860M (built in),50.0,50.0,50.0,1,
+Qwen2.5 1.5B,Qwen/Qwen2.5-1.5B-Instruct,Apple M1,38.2,36.0,40.5,2,507
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 5080,95.6,94.5,97.0,4,5039
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4090 D,70.5,70.5,70.5,1,3905
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3090 Ti,64.2,64.2,64.2,1,2202
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3090,56.4,56.4,56.4,1,1947
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX A6000,52.0,52.0,52.0,1,1883
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX A5000,50.4,50.4,50.4,1,1532
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4090,50.0,31.6,68.8,3,3561
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 6000 Ada,49.1,28.1,70.0,2,3244
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3080 Ti,46.1,46.1,46.1,1,1793
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4080 Super,44.9,43.6,46.1,2,2742
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX A4500,44.0,44.0,44.0,1,1331
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3080,42.0,37.3,46.6,2,1498
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,TITAN RTX,41.5,40.2,42.8,2,1215
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 5090 Laptop,40.5,40.5,40.5,1,1550
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4070 Ti,40.2,40.2,40.2,1,2176
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Quadro RTX 8000,39.8,36.7,42.9,2,1132
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 2080 Ti,39.5,39.5,39.5,1,1140
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Tesla V100 32 GB,39.2,28.9,49.5,2,1032
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4070,38.7,38.7,38.7,1,1652
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4070 Ti Super,36.8,36.8,36.8,1,2147
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M3 Ultra,36.3,34.4,70.9,4,506
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 5070 Ti Laptop,36.3,36.3,36.3,1,1474
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M5 Max,35.6,34.1,42.2,4,351
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M2 Ultra,35.4,33.9,36.6,4,425
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4080,35.2,35.2,35.2,1,2339
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 5070,33.3,20.8,45.7,2,1511
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX A4000,32.0,32.0,32.0,1,1042
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3080 Laptop,28.2,28.2,28.2,1,858
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M1 Ultra,27.8,8.0,32.4,3,290
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 5060 Ti,27.7,22.6,32.9,2,1306
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M4 Max,27.3,24.6,30.2,8,307
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3060,25.1,25.1,25.1,1,761
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4070 Super,24.9,24.9,24.9,1,1701
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,NVIDIA L4,23.6,23.6,23.6,1,1095
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M5 Pro,23.0,21.6,24.0,4,197
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 2060,22.8,22.8,22.8,1,595
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RX 6800 XT,21.5,21.5,21.5,1,509
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M2 Max,21.3,14.5,25.2,4,224
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,GTX 1080 Ti,20.2,20.2,20.2,1,419
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M3 Max,19.8,13.8,25.5,7,233
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M1 Max,19.0,15.1,20.2,7,186
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RX 6750 XT,18.9,18.9,18.9,1,351
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4090 Laptop,18.8,18.8,18.8,1,1039
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,NVIDIA DGX Spark,18.3,18.3,18.4,2,1094
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,NVIDIA RTX Spark N1X,18.3,18.3,18.3,1,922
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M4 Pro,16.7,15.2,18.0,7,157
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Tesla T4,16.0,16.0,16.0,1,470
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Tesla P40,15.4,15.4,15.4,1,329
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4060 Ti,14.6,3.5,25.6,2,783
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M2 Pro,13.4,13.3,14.1,3,119
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M3 Pro,11.9,11.6,14.4,8,132
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M1 Pro,11.2,8.9,11.9,6,98
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M5,10.2,8.8,11.5,2,96
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M4,9.0,7.2,12.2,9,87
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M2,7.5,7.0,8.1,4,71
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3060 Ti,7.5,7.5,7.5,1,430
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Intel Core Ultra laptop,6.2,5.5,6.7,3,14
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M3,6.1,6.1,6.1,1,66
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3070,5.6,5.6,5.6,1,398
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 2080,5.3,5.3,5.3,1,324
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M1,5.1,4.8,5.4,2,47
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 2080 Super,4.5,4.5,4.5,1,294
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,AMD Ryzen laptop,4.4,4.4,4.4,1,25
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 2060 Super,4.3,4.3,4.3,1,227
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4070 Laptop,3.8,3.8,3.8,1,289
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Radeon 780M (built in),2.5,1.9,3.0,2,78
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 4060,1.4,1.4,1.4,1,129
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,GTX 1050 Ti,1.2,1.2,1.2,1,37
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,RTX 3060 Laptop,1.1,1.1,1.1,1,83
+Qwen2.5 32B,Qwen/Qwen2.5-32B-Instruct,Apple M3 Ultra,34.6,34.6,34.6,1,142
+Qwen2.5 32B,Qwen/Qwen2.5-32B-Instruct,Apple M5 Max,27.4,26.7,28.1,4,791
+Qwen2.5 3B,Qwen/Qwen2.5-3B-Instruct,RTX 5060 Laptop,136.9,135.0,138.0,24,
+Qwen2.5 3B,Qwen/Qwen2.5-3B-Instruct,Apple M4 Pro,111.0,111.0,111.0,1,
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,RTX 5080,178.2,176.6,180.0,4,10059
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,RTX 4090,149.4,135.0,163.5,3,
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M3 Ultra,139.6,139.6,139.6,1,190
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,RTX 3090,95.0,95.0,95.0,1,
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M5 Max,87.2,86.8,87.7,2,2981
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M2 Max,70.8,68.0,73.5,2,608
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M5 Pro,62.2,57.5,65.5,3,1891
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M4 Pro,50.4,44.1,53.4,3,459
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Arc Pro B70,42.6,9.6,59.7,4,4190
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M3 Max,40.0,40.0,40.0,1,
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M3 Pro,23.1,15.7,30.5,2,108
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Apple M4,18.7,18.7,18.7,1,207
+Qwen2.5 Coder 0.5B,Qwen/Qwen2.5-Coder-0.5B-Instruct,Apple M5 Max,611.0,611.0,611.0,1,
+Qwen2.5 Coder 0.5B,Qwen/Qwen2.5-Coder-0.5B-Instruct,Apple M4 Pro,420.0,420.0,420.0,1,
+Qwen2.5 Coder 1.5B,Qwen/Qwen2.5-Coder-1.5B-Instruct,Apple M3 Ultra,261.3,261.3,261.3,1,4912
+Qwen2.5 Coder 1.5B,Qwen/Qwen2.5-Coder-1.5B-Instruct,"Old PC, Core i5-6500T",15.3,15.3,15.3,1,65
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,RTX 5090,137.3,137.3,137.3,1,2017
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,RTX 5080,94.1,93.4,94.9,4,4926
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,RTX 4090,89.9,89.9,89.9,1,2293
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,RTX 3090,78.2,78.2,78.2,1,1693
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,Apple M1 Max,32.2,30.1,34.4,2,267
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,Apple M5 Pro,30.4,27.2,32.5,5,781
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,Apple M1 Pro,18.4,17.6,19.5,4,134
+Qwen2.5 Coder 32B,Qwen/Qwen2.5-Coder-32B-Instruct,Apple M5 Max,27.1,26.3,27.8,2,785
+Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Apple M5 Max,226.0,226.0,226.0,1,
+Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Apple M3 Max,112.0,107.3,116.7,2,1398
+Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Apple M4 Pro,108.4,99.8,117.0,2,868
+Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Apple M5,58.3,56.4,60.3,2,2056
+Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Apple M2,14.4,13.5,15.8,4,107
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M5 Ultra,185.9,185.9,185.9,1,4203
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,RTX 5080,172.7,171.4,174.6,4,9579
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M5 Pro,62.2,62.2,62.2,1,1823
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M1 Max,59.4,51.1,67.3,5,428
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M4 Pro,54.2,52.7,55.8,2,488
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M2 Pro,38.4,38.1,38.9,3,320
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M1 Pro,35.6,29.9,38.9,5,251
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M6,32.9,30.9,34.7,6,1138
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M5,28.0,26.6,29.5,4,910
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Apple M1,14.2,13.9,14.6,2,146
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,"Old PC, Core i5-6500T",3.7,3.7,3.7,1,14
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Apple M4 Max,543.8,269.7,561.6,17,
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Apple M5 Max,527.0,527.0,527.0,1,
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Arc Pro B70,462.4,452.7,475.8,4,20727
+Qwen3 0.6B,Qwen/Qwen3-0.6B,RTX 4060 Ti,384.4,376.9,396.1,4,20861
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Apple M3 Ultra,370.0,370.0,370.0,1,
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Apple M4 Pro,334.0,334.0,334.0,1,
+Qwen3 0.6B,Qwen/Qwen3-0.6B,iPhone 17 Pro,166.5,119.6,177.1,67,
+Qwen3 0.6B,Qwen/Qwen3-0.6B,RX 550,93.6,93.6,93.6,1,238
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Galaxy S26,40.2,15.7,103.5,12,
+Qwen3 0.6B,Qwen/Qwen3-0.6B,"Old PC, Core i5-6500T",27.4,27.4,27.4,1,167
+Qwen3 1.7B,Qwen/Qwen3-1.7B,Apple M4 Max,324.2,169.8,325.1,11,
+Qwen3 1.7B,Qwen/Qwen3-1.7B,Apple M2 Pro,104.0,104.0,104.0,1,956
+Qwen3 1.7B,Qwen/Qwen3-1.7B,Apple M4,55.3,41.3,71.3,3,910
+Qwen3 1.7B,Qwen/Qwen3-1.7B,iPhone 17 Pro,49.9,47.0,65.4,24,
+Qwen3 1.7B,Qwen/Qwen3-1.7B,RX 550,40.1,36.4,43.9,2,218
+Qwen3 1.7B,Qwen/Qwen3-1.7B,"Old PC, Core i5-6500T",8.6,8.6,8.6,1,60
+Qwen3 14B,Qwen/Qwen3-14B,RTX 5090,123.8,123.8,123.8,1,6498
+Qwen3 14B,Qwen/Qwen3-14B,RTX PRO 5000,98.9,98.9,98.9,1,4516
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4090,83.6,82.8,84.4,2,5265
+Qwen3 14B,Qwen/Qwen3-14B,RTX 6000 Ada,81.2,81.2,81.2,1,2912
+Qwen3 14B,Qwen/Qwen3-14B,RTX PRO 4500,80.8,79.4,82.3,2,3723
+Qwen3 14B,Qwen/Qwen3-14B,RTX 5080,80.6,80.6,80.6,1,3820
+Qwen3 14B,Qwen/Qwen3-14B,RTX 3090 Ti,76.2,76.2,76.2,1,2817
+Qwen3 14B,Qwen/Qwen3-14B,RTX 5070 Ti,74.3,74.3,74.3,1,3265
+Qwen3 14B,Qwen/Qwen3-14B,RTX 3090,71.8,71.2,72.5,2,
+Qwen3 14B,Qwen/Qwen3-14B,RTX 3080 Ti,69.9,69.9,69.9,1,2600
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4080 Super,64.2,64.2,64.2,1,3745
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4080,62.0,62.0,62.0,1,3575
+Qwen3 14B,Qwen/Qwen3-14B,Apple M5 Max,60.0,60.0,60.0,1,
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4070 Ti Super,58.1,58.1,58.1,1,3048
+Qwen3 14B,Qwen/Qwen3-14B,RTX 5070,54.2,54.2,54.2,1,2144
+Qwen3 14B,Qwen/Qwen3-14B,RTX A6000,53.8,53.8,53.8,1,1713
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4070 Ti,45.8,45.8,45.8,1,2867
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4070 Super,45.5,45.5,45.5,1,2522
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4070,42.5,42.5,42.5,1,2100
+Qwen3 14B,Qwen/Qwen3-14B,RTX 5060 Ti,41.1,41.1,41.1,1,1743
+Qwen3 14B,Qwen/Qwen3-14B,Apple M5 Pro,31.5,28.6,33.0,3,941
+Qwen3 14B,Qwen/Qwen3-14B,RTX 3060,31.2,31.2,31.2,1,973
+Qwen3 14B,Qwen/Qwen3-14B,Apple M4 Pro,27.6,24.3,29.0,4,241
+Qwen3 14B,Qwen/Qwen3-14B,RTX 4060 Ti,27.4,27.4,27.4,1,1646
+Qwen3 14B,Qwen/Qwen3-14B,Apple M3 Pro,14.5,14.5,14.5,1,
+Qwen3 14B,Qwen/Qwen3-14B,Apple M2,9.6,9.2,10.1,2,69
+Qwen3 14B,Qwen/Qwen3-14B,"Old PC, Core i5-6500T",2.3,2.3,2.3,1,7
+Qwen3 235B A22B,Qwen/Qwen3-235B-A22B,Apple M3 Ultra,27.2,27.0,27.4,2,
+Qwen3 235B A22B,Qwen/Qwen3-235B-A22B,Apple M2 Ultra,26.4,26.4,26.4,1,
+Qwen3 235B A22B,Qwen/Qwen3-235B-A22B,4x RTX 3090,18.0,18.0,18.0,1,
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,RTX 4090,211.0,195.8,225.9,5,1132
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,RTX 6000 Ada,199.6,199.6,199.6,1,3888
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,RTX PRO 5000,188.8,188.8,188.8,1,5266
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,RTX 3090 Ti,166.9,166.9,166.9,1,3441
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,Apple M5 Ultra,162.2,162.2,162.2,1,7646
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,RTX A6000,131.2,131.2,131.2,1,2142
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,Apple M4 Max,101.5,92.1,110.0,4,1276
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,Apple M4,31.3,31.3,31.3,1,426
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,RTX 5060 Ti,27.5,19.7,35.4,2,107
+Qwen3 30B A3B (2507),Qwen/Qwen3-30B-A3B-Instruct-2507,Apple M4 Max,113.3,113.3,113.3,1,1754
+Qwen3 30B A3B (2507),Qwen/Qwen3-30B-A3B-Instruct-2507,Apple M5 Max,107.4,100.3,114.6,2,2282
+Qwen3 30B A3B (2507),Qwen/Qwen3-30B-A3B-Instruct-2507,Apple M1 Pro,38.0,32.9,43.2,2,295
+Qwen3 32B,Qwen/Qwen3-32B,RTX 5090,65.6,61.4,69.8,2,1989
+Qwen3 32B,Qwen/Qwen3-32B,RTX PRO 5000,46.6,46.6,46.6,1,2030
+Qwen3 32B,Qwen/Qwen3-32B,RTX 4090,41.5,39.6,43.5,2,1613
+Qwen3 32B,Qwen/Qwen3-32B,RTX 3090,38.5,38.5,38.5,1,590
+Qwen3 32B,Qwen/Qwen3-32B,RTX 3090 Ti,38.0,38.0,38.0,1,1239
+Qwen3 32B,Qwen/Qwen3-32B,RTX 6000 Ada,37.4,37.4,37.4,1,1204
+Qwen3 32B,Qwen/Qwen3-32B,RTX PRO 4500,37.2,36.4,37.9,2,1595
+Qwen3 32B,Qwen/Qwen3-32B,RTX A6000,24.6,24.6,24.6,1,736
+Qwen3 32B,Qwen/Qwen3-32B,Apple M5 Pro,13.5,12.7,14.6,3,323
+Qwen3 32B,Qwen/Qwen3-32B,Apple M4 Max,11.7,11.7,11.7,1,
+Qwen3 4B,Qwen/Qwen3-4B,Apple M4 Max,148.6,110.6,162.4,12,2908
+Qwen3 4B,Qwen/Qwen3-4B,RTX 5060 Laptop,103.4,102.5,106.6,20,
+Qwen3 4B,Qwen/Qwen3-4B,Apple M3 Pro,30.8,30.8,30.8,1,
+Qwen3 4B,Qwen/Qwen3-4B,Apple M4,29.4,29.4,29.4,1,306
+Qwen3 4B,Qwen/Qwen3-4B,iPhone 17 Pro,22.8,14.6,27.9,38,
+Qwen3 4B,Qwen/Qwen3-4B,"Old PC, Core i5-6500T",4.2,4.2,4.3,2,23
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Apple M5 Max,132.7,123.8,141.5,2,4880
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Apple M4 Max,130.3,119.8,136.2,4,1582
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Apple M1 Max,81.2,76.5,94.8,3,670
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Apple M5,43.9,39.6,48.2,4,1520
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,RTX 4070 Laptop,41.7,11.4,72.0,2,
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Apple M4,31.8,31.7,37.9,3,391
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Apple M1,21.2,19.4,23.0,4,176
+Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,"Ryzen 9 9950X, no card",20.0,19.1,20.3,6,
+Qwen3 8B,Qwen/Qwen3-8B,RTX 5090,212.7,164.4,235.0,7,
+Qwen3 8B,Qwen/Qwen3-8B,RTX PRO 5000,159.8,159.8,159.8,1,8175
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4090,141.3,141.3,155.0,3,5703
+Qwen3 8B,Qwen/Qwen3-8B,RTX 6000 Ada,133.9,133.9,133.9,1,4932
+Qwen3 8B,Qwen/Qwen3-8B,RTX 5080,129.1,129.1,129.1,1,6410
+Qwen3 8B,Qwen/Qwen3-8B,RTX 3090 Ti,123.7,123.7,123.7,1,4468
+Qwen3 8B,Qwen/Qwen3-8B,RTX 5070 Ti,120.5,120.5,120.5,1,5557
+Qwen3 8B,Qwen/Qwen3-8B,RTX 3080 Ti,115.2,115.2,115.2,1,4212
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4080 Super,104.2,104.2,104.2,1,6137
+Qwen3 8B,Qwen/Qwen3-8B,Apple M5 Max,103.0,98.3,104.7,3,3427
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4080,102.7,102.7,102.7,1,6178
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4070 Ti Super,96.3,96.3,96.3,1,5220
+Qwen3 8B,Qwen/Qwen3-8B,RTX A6000,90.5,90.5,90.5,1,2756
+Qwen3 8B,Qwen/Qwen3-8B,RTX 5070,85.8,85.8,85.8,1,3488
+Qwen3 8B,Qwen/Qwen3-8B,Apple M4 Max,82.3,62.4,98.5,6,
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4070 Ti,75.8,75.8,75.8,1,4878
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4070 Super,75.4,75.4,75.4,1,4322
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4070,71.2,71.2,71.2,1,3564
+Qwen3 8B,Qwen/Qwen3-8B,RTX 5060 Ti,69.2,69.2,69.2,1,2965
+Qwen3 8B,Qwen/Qwen3-8B,Apple M5 Pro,57.7,55.1,60.2,2,1462
+Qwen3 8B,Qwen/Qwen3-8B,RTX 3060,55.2,55.2,55.2,1,1697
+Qwen3 8B,Qwen/Qwen3-8B,Apple M1 Max,54.5,54.0,60.5,4,378
+Qwen3 8B,Qwen/Qwen3-8B,Apple M4 Pro,46.0,45.6,52.0,5,449
+Qwen3 8B,Qwen/Qwen3-8B,RTX 4060 Ti,45.8,45.8,45.8,1,2675
+Qwen3 8B,Qwen/Qwen3-8B,Apple M1 Pro,31.7,31.7,31.7,1,168
+Qwen3 8B,Qwen/Qwen3-8B,Apple M6,27.9,26.2,29.6,2,1063
+Qwen3 8B,Qwen/Qwen3-8B,Apple M5,26.4,24.7,28.0,4,800
+Qwen3 8B,Qwen/Qwen3-8B,Apple M3 Pro,25.3,25.3,25.3,1,
+Qwen3 8B,Qwen/Qwen3-8B,Apple M4,19.4,18.3,20.3,5,220
+Qwen3 8B,Qwen/Qwen3-8B,Apple M2,16.7,16.7,16.7,1,129
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX PRO 6000,319.7,293.1,346.2,2,10915
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 5090,304.9,287.5,346.3,3,9270
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 4090,232.5,223.5,266.0,3,7825
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 3090,199.7,188.6,206.3,3,3710
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M4 Max,98.5,75.8,111.5,5,1397
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M3 Ultra,96.0,92.0,100.1,2,2070
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M5 Pro,87.3,79.6,95.0,6,2360
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M4 Pro,80.0,80.0,80.0,1,
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M3 Max,69.2,57.5,80.9,2,1014
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 5070 Ti,66.9,39.6,81.2,4,550
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 5080,61.5,28.4,66.9,7,1109
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M6,61.0,60.1,68.8,4,1675
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M5 Max,55.2,52.7,129.0,3,1912
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M1 Max,49.6,46.5,58.5,5,462
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M5,47.5,41.9,53.4,4,1114
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 4070,44.4,36.5,49.5,3,741
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 4060,42.8,40.1,45.4,2,510
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 4060 Ti,42.7,27.0,54.2,4,688
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 3060,42.5,35.3,45.7,3,472
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M1 Pro,39.5,26.7,39.8,3,297
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M4,38.4,38.4,38.4,1,420
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 5070,26.5,21.9,27.7,3,904
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,RTX 5060 Ti,7.7,4.2,10.3,4,635
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M5 Ultra,101.3,101.3,101.3,1,4492
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M5 Max,96.3,90.9,99.9,4,2450
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M5 Pro,74.4,66.1,77.4,7,2278
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,2x RTX 5090,74.0,74.0,74.0,1,
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M3 Ultra,72.5,66.4,74.0,4,1552
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M4 Max,71.9,54.4,89.4,2,1272
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,NVIDIA DGX Spark,63.0,63.0,63.0,1,
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M4 Pro,62.5,60.6,64.4,2,618
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M2 Ultra,60.5,60.5,60.5,1,1042
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M2 Max,59.9,56.1,60.6,6,442
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,RTX 2080 Ti,41.3,40.8,41.4,3,
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,RTX 5080,28.5,17.0,50.0,4,
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M4 Max,421.0,420.9,425.6,3,
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M5 Max,409.0,409.0,409.0,1,
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M4 Pro,275.0,275.0,275.0,1,
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M5,213.5,213.5,213.5,1,4321
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M4,173.8,166.3,181.3,2,2138
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M1 Pro,152.9,152.9,152.9,1,1958
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Apple M1,91.3,82.2,100.8,3,734
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Apple M5 Max,68.6,65.0,70.4,11,1762
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Apple M4 Max,58.2,57.4,59.1,2,597
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Apple M3 Ultra,51.2,47.4,54.4,14,729
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Apple M2 Ultra,48.5,41.3,52.4,7,466
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Apple M1 Max,28.9,28.0,29.6,3,231
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Apple M2 Max,27.8,6.6,34.8,5,192
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,AMD Ryzen AI Max+ (Radeon 8060S),23.6,23.6,23.6,1,
+Qwen3.5 27B,Qwen/Qwen3.5-27B,RTX PRO 6000,60.9,60.9,60.9,1,3338
+Qwen3.5 27B,Qwen/Qwen3.5-27B,RTX 5090,44.4,30.1,58.8,2,2260
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M3 Ultra,35.3,33.6,38.0,3,323
+Qwen3.5 27B,Qwen/Qwen3.5-27B,RTX 3090,33.5,33.5,33.5,1,1104
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M2 Ultra,31.4,28.4,33.5,8,226
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M5 Max,29.7,23.7,32.0,6,695
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Arc Pro B70,22.9,16.3,27.5,17,757
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M4 Max,20.3,16.1,27.6,5,209
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Arc A770,17.4,8.6,17.6,3,517
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M5 Pro,16.9,10.0,17.4,4,492
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M1 Max,14.9,11.5,15.4,6,68
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M4 Pro,14.8,12.0,15.4,5,126
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Arc Pro B60,13.3,13.2,14.9,3,460
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M4 Max,295.1,288.7,295.3,3,
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M5 Max,235.0,235.0,235.0,1,
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M4 Pro,142.0,142.0,142.0,1,
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M6,119.8,113.3,126.3,2,4332
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M5,99.3,97.8,100.8,2,3741
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M2 Pro,96.9,95.0,98.8,2,983
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Apple M4,81.8,43.4,85.5,8,1066
+Qwen3.5 2B,Qwen/Qwen3.5-2B,iPhone 17 Pro,61.2,60.7,61.6,3,
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,RTX 5090,165.2,165.2,165.2,1,6605
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M5 Max,135.2,44.0,154.2,6,3235
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,RTX 3090,111.2,111.2,111.2,1,2622
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M3 Ultra,96.7,95.0,98.4,2,2441
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M4 Max,92.0,88.6,95.8,6,1424
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M5 Pro,85.8,41.9,98.6,4,2566
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M4 Pro,79.1,26.0,92.7,7,880
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M6,68.4,68.4,68.4,1,2132
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M1 Max,57.6,29.0,63.7,5,540
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Arc Pro B70,54.5,54.5,54.5,1,618
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Intel Arc 140V (built in),25.6,25.6,25.6,1,379
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Radeon 890M (built in),22.6,20.3,24.8,2,272
+Qwen3.5 397B A17B,Qwen/Qwen3.5-397B-A17B,Apple M5 Ultra,61.6,61.6,61.6,1,1265
+Qwen3.5 397B A17B,Qwen/Qwen3.5-397B-A17B,Apple M3 Ultra,35.3,31.3,37.0,3,401
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX PRO 6000,307.0,299.1,314.9,2,17720
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 5090,306.6,299.6,313.6,2,15872
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 4090,216.8,213.3,220.2,2,14798
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 5080,196.1,191.7,200.5,2,9904
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 5070 Ti,183.7,179.8,187.6,2,8577
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 3090,177.5,175.9,179.1,2,7264
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M3 Ultra,163.6,158.4,170.1,5,2159
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 5070,154.5,147.4,156.3,3,7449
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M2 Ultra,134.9,117.4,143.9,8,1363
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M5 Max,131.0,131.0,131.0,1,
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 4070,126.9,124.4,129.5,2,6541
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M4 Max,112.8,108.5,117.3,3,1082
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 5060 Ti,105.5,103.3,107.6,2,4638
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M2 Max,102.2,87.0,107.3,7,843
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M5 Pro,92.6,83.7,98.7,7,2449
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 3060,84.2,83.2,85.3,2,2920
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RX 5700 XT,83.8,82.4,85.2,2,
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 2060 Super,83.7,83.7,83.7,1,
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 4060 Ti,80.8,79.2,82.3,2,5168
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M4 Pro,77.4,67.0,83.3,8,798
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 4060,75.8,74.3,77.4,2,3658
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M1 Pro,52.2,46.5,55.8,8,306
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M3 Max,51.3,48.6,54.0,2,606
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M6,47.4,47.4,47.4,1,1832
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M5,44.7,21.3,46.7,7,1345
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M1 Max,39.0,39.0,39.0,1,397
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M4,36.8,34.1,38.8,26,408
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M3 Pro,35.9,35.9,35.9,1,526
+Qwen3.5 4B,Qwen/Qwen3.5-4B,RTX 2060,31.2,3.1,56.1,4,3
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M3,31.1,29.5,32.7,4,318
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M1,19.6,13.2,22.8,10,158
+Qwen3.5 4B,Qwen/Qwen3.5-4B,"Old PC, Core i5-6500T",5.6,5.6,5.6,1,25
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX PRO 6000,215.5,211.5,219.6,2,12968
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 5090,213.8,130.0,220.5,3,11659
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 4090,140.2,138.8,141.6,2,9906
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 5080,134.0,131.9,136.1,2,6473
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 5070 Ti,124.3,122.7,126.0,2,5708
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 3090,121.1,120.2,122.1,2,4588
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M3 Ultra,110.4,106.0,112.1,4,1530
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M5 Max,100.9,78.0,103.2,9,3553
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 5070,99.6,97.8,101.3,4,4652
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M2 Ultra,95.5,87.6,98.9,11,758
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M4 Max,86.6,67.9,90.1,11,890
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 2080 Ti,81.7,78.6,127.3,9,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 4070,78.8,77.8,79.8,2,4173
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M3 Max,71.0,70.0,72.1,2,822
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 5060 Ti,69.0,68.0,70.0,2,2906
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Arc Pro B70,60.2,60.2,60.2,1,2302
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M2 Max,58.5,39.1,62.3,8,395
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 5060 Laptop,57.1,42.1,57.9,15,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M5 Pro,55.0,29.5,57.0,13,1488
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 3060,54.8,54.2,55.3,2,1825
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 2060 Super,54.4,54.4,54.4,1,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RX 5700 XT,52.6,51.9,53.4,2,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M1 Max,49.5,41.7,58.5,16,315
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M4 Pro,48.8,45.7,50.5,24,379
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 4060 Ti,47.7,47.2,48.3,2,3141
+Qwen3.5 9B,Qwen/Qwen3.5-9B,RTX 4060,45.1,44.5,45.6,2,2248
+Qwen3.5 9B,Qwen/Qwen3.5-9B,NVIDIA RTX Spark N1X,44.6,44.6,44.6,1,2684
+Qwen3.5 9B,Qwen/Qwen3.5-9B,AMD Ryzen AI Max+ (Radeon 8060S),38.1,38.1,38.1,1,775
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M2 Pro,35.3,34.1,36.6,5,240
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Arc Pro B50,33.0,33.0,33.0,1,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,NVIDIA DGX Spark,33.0,33.0,33.0,1,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M1 Pro,32.3,28.7,34.0,11,180
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M3 Pro,27.9,26.6,28.3,5,363
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M5,25.8,24.5,27.0,19,764
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Arc A770,23.6,21.2,26.0,2,
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M6,21.5,14.0,28.5,8,822
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M4,20.7,15.9,21.7,34,225
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M3,18.5,17.0,19.1,9,196
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M2,18.3,17.4,18.8,7,105
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M1,12.3,12.1,12.6,2,78
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX 5090,75.1,72.0,77.6,5,4066
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX PRO 6000,75.1,74.0,76.1,2,4393
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX 4090,47.7,47.1,48.4,3,2752
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX 3090,42.2,41.7,42.7,3,1463
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M2 Ultra,32.1,32.1,32.1,1,202
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX 6000 Ada,29.5,25.6,38.0,12,
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M3 Ultra,28.8,22.5,32.9,7,346
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M5 Max,28.1,19.6,32.0,6,962
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Radeon AI PRO R9700,26.9,26.7,27.1,2,570
+Qwen3.6 27B,Qwen/Qwen3.6-27B,2x Radeon AI PRO R9700,23.4,23.4,23.4,1,
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M4 Max,20.5,13.4,29.2,9,233
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M2 Max,15.6,14.9,18.9,3,124
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M5 Pro,14.0,10.6,18.0,7,471
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M4 Pro,12.9,9.1,16.0,5,132
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M1 Max,12.1,12.1,12.1,1,81
+Qwen3.6 27B,Qwen/Qwen3.6-27B,AMD Ryzen AI Max+ (Radeon 8060S),11.4,11.4,11.4,1,
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M6,9.5,9.3,9.7,2,294
+Qwen3.6 27B,Qwen/Qwen3.6-27B,NVIDIA DGX Spark,8.9,7.6,12.1,19,
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M3 Pro,8.6,8.3,8.8,3,102
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,2x RTX 5090,274.0,274.0,274.0,1,10494
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX PRO 6000,251.3,242.6,260.1,2,10442
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5090,250.0,226.0,281.0,9,8566
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 4090,187.1,160.6,190.5,3,7962
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 6000 Ada,158.1,152.8,165.7,4,
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Ultra,142.0,134.0,157.0,3,8700
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Max,136.5,94.2,153.4,35,4682
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 3090,130.0,73.6,162.2,15,3372
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,4x RTX 3090,124.0,124.0,124.0,1,
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Radeon AI PRO R9700,117.7,117.7,117.7,1,
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Arc Pro B70,106.3,54.6,106.8,5,1586
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Pro,100.7,64.4,108.2,53,2544
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M3 Ultra,95.1,77.2,108.9,27,1830
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M4 Max,94.8,68.7,130.6,26,1685
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M2 Max,94.7,87.0,102.2,33,846
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M2 Ultra,94.6,81.0,104.5,15,1468
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M3 Max,92.4,81.5,106.5,17,1287
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M4 Pro,89.7,50.1,93.7,41,924
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RX 7900 XTX,87.2,87.2,87.2,1,2724
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M1 Ultra,77.0,72.8,77.5,3,1106
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,NVIDIA RTX Spark N1X,75.7,75.7,75.7,1,3092
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 2080 Ti,70.2,57.2,72.3,14,
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5070 Ti,69.5,53.0,101.0,5,406
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M6,69.2,64.2,72.0,28,1691
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M1 Max,68.5,63.8,73.4,31,591
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5,62.2,56.8,68.7,10,1546
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,AMD Ryzen AI Max+ (Radeon 8060S),60.6,51.0,81.3,6,1244
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M3 Pro,57.7,57.0,58.9,10,694
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5080,56.1,41.9,56.5,3,681
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,NVIDIA DGX Spark,53.2,51.6,59.0,7,
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M2 Pro,50.0,47.7,65.0,4,444
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Tesla P40,49.0,49.0,49.0,1,661
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 4060,48.3,47.9,48.8,2,480
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M1 Pro,47.7,47.7,47.7,1,379
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M4,47.2,21.6,50.6,7,447
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 4070,46.2,46.0,46.4,2,524
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 4060 Ti,41.4,34.0,42.2,3,520
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 3060,40.7,32.0,41.1,3,342
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5070,27.4,26.5,28.3,2,678
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5060 Ti,14.2,5.2,31.5,7,369
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5090,81.2,65.7,87.5,17,4466
+Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RTX 5090,73.0,73.0,73.0,1,4470
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5 Ultra,54.0,53.0,77.5,13,1578
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3 Ultra,49.6,39.0,54.9,10,340
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 4090,47.7,42.6,50.1,11,1965
+Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RX 7900 XTX,46.5,23.4,47.1,7,1631
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 3090,40.0,37.6,42.9,12,1209
+Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RTX 3090,39.2,31.3,40.6,3,1235
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 6000 Ada,38.0,37.9,38.1,2,
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RX 7900 XTX,36.0,35.5,39.1,3,1042
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M2 Ultra,31.1,29.8,32.0,15,220
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5 Max,30.6,25.6,39.1,14,784
+Qwen3.8 27B,Qwen/Qwen3.8-27B,TITAN RTX,30.2,30.2,30.2,1,768
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Radeon AI PRO R9700,29.8,26.7,30.0,3,1151
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M1 Ultra,29.1,27.7,30.7,5,231
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RX 6800,27.2,26.1,28.4,2,376
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M4 Max,27.2,16.9,33.4,14,210
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5080,25.8,16.0,35.6,2,
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5060 Ti,25.0,24.0,27.6,3,984
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M2 Max,20.7,19.8,21.4,11,143
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RX 9060 XT,19.8,19.5,20.1,2,724
+Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RTX 3060,18.1,18.1,18.1,1,949
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M1 Max,17.8,14.2,19.5,12,110
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3 Max,17.4,8.9,23.6,4,168
+Qwen3.8 27B,Qwen/Qwen3.8-27B,NVIDIA RTX Spark N1X,16.5,16.5,16.5,1,942
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M4 Pro,15.3,14.2,17.8,6,102
+Qwen3.8 27B,Qwen/Qwen3.8-27B,NVIDIA L4,14.9,14.9,14.9,1,729
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5 Pro,14.4,13.9,17.3,11,431
+Qwen3.8 27B,Qwen/Qwen3.8-27B,AMD Ryzen AI Max+ (Radeon 8060S),12.7,12.6,12.8,2,414
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Tesla P40,12.1,12.1,12.1,1,256
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M6,11.2,11.2,11.2,1,
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M1 Pro,9.7,9.3,10.3,4,53
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M2 Pro,9.1,8.8,9.4,2,69
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5,8.0,3.7,8.5,6,210
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M4,6.7,6.4,6.9,4,66
+Qwen3.8 27B,Qwen/Qwen3.8-27B,NVIDIA DGX Spark,6.7,4.2,9.5,16,
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3,5.3,5.2,5.4,2,51
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3 Pro,4.8,4.6,5.1,2,53
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 4050 Laptop,2.8,1.5,4.2,4,126
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 5070 Ti,155.0,155.0,155.0,1,2422
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 5080,142.9,141.3,144.4,2,5541
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x Tesla V100 32 GB,114.0,114.0,114.0,1,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M5 Max,67.0,51.8,70.4,3,1223
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 4090,60.4,34.8,64.4,3,402
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Radeon AI PRO R9700,60.3,47.7,82.0,4,2000
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M4 Max,60.0,60.0,60.0,1,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x NVIDIA DGX Spark,54.4,54.4,54.4,1,2962
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M5 Ultra,48.8,47.0,49.2,6,2504
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 3090,47.0,27.7,49.3,4,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M2 Ultra,45.5,31.6,58.9,4,539
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,6x RTX 3090,42.2,38.5,45.9,2,982
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RX 9070 XT,37.0,37.0,37.0,1,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M3 Ultra,34.5,32.3,53.6,6,1058
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M3 Max,32.0,31.7,32.4,2,465
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,NVIDIA RTX Spark N1X,31.0,31.0,31.0,1,588
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RX 7900 XTX,30.0,28.8,31.2,2,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,NVIDIA DGX Spark,26.9,26.9,26.9,1,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 3090,19.0,19.0,19.0,1,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 4080 Super,18.9,18.3,19.5,2,
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M1 Ultra,16.8,12.9,20.6,2,402
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5070 Ti,14.9,14.9,14.9,1,
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,143.2,63.7,206.7,10,3181
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 3090,118.6,118.6,118.6,1,
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 2080 Ti,62.8,61.4,64.1,4,
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060 Ti,37.3,37.3,37.3,1,
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060,30.0,30.0,30.0,1,
+SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,Apple M4 Max,196.5,90.9,197.0,7,
+SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,iPhone 17 Pro,28.2,20.6,34.6,8,
+Spark X2.6 4B,XHToken/Spark-X2.6-4B,RTX 5090,340.9,328.0,353.8,2,20561
+Spark X2.6 4B,XHToken/Spark-X2.6-4B,RTX 4050 Laptop,53.0,52.7,56.9,3,2974
+Spark X2.6 4B,XHToken/Spark-X2.6-4B,Intel Arc 140T (built in),20.4,19.0,21.9,2,119
+Step 3.7 Flash,stepfun-ai/Step-3.7-Flash,Apple M5 Max,59.6,58.2,59.6,3,
+Step 3.7 Flash,stepfun-ai/Step-3.7-Flash,Apple M3 Ultra,58.4,57.7,59.0,2,
+Step 3.7 Flash,stepfun-ai/Step-3.7-Flash,Apple M4 Max,47.2,47.2,47.7,3,
+Step 3.7 Flash,stepfun-ai/Step-3.7-Flash,NVIDIA DGX Spark,22.3,20.5,22.5,3,
+gpt-oss 120B,openai/gpt-oss-120b,RTX PRO 6000,203.7,170.6,276.9,6,5860
+gpt-oss 120B,openai/gpt-oss-120b,Apple M5 Ultra,97.2,90.2,121.4,3,3148
+gpt-oss 120B,openai/gpt-oss-120b,Apple M5 Max,89.4,70.5,94.2,7,2041
+gpt-oss 120B,openai/gpt-oss-120b,Apple M2 Ultra,78.2,60.1,85.6,11,366
+gpt-oss 120B,openai/gpt-oss-120b,NVIDIA RTX Spark N1X,64.2,64.2,64.2,1,2116
+gpt-oss 120B,openai/gpt-oss-120b,Apple M3 Ultra,64.1,57.8,68.4,5,686
+gpt-oss 120B,openai/gpt-oss-120b,Apple M4 Max,61.8,61.8,61.8,1,
+gpt-oss 120B,openai/gpt-oss-120b,NVIDIA DGX Spark,55.4,49.5,62.4,10,2444
+gpt-oss 120B,openai/gpt-oss-120b,AMD Ryzen AI Max+ 495 (Radeon 8065S),50.5,45.1,55.8,2,
+gpt-oss 120B,openai/gpt-oss-120b,Arc Pro B70,50.2,33.3,67.1,2,
+gpt-oss 120B,openai/gpt-oss-120b,Apple M2 Max,44.7,37.1,54.9,3,184
+gpt-oss 120B,openai/gpt-oss-120b,AMD Ryzen AI Max+ (Radeon 8060S),44.7,44.7,44.7,1,
+gpt-oss 120B,openai/gpt-oss-120b,Radeon 780M (built in),19.4,19.4,19.4,1,219
+gpt-oss 120B,openai/gpt-oss-120b,RTX 4060,18.9,18.9,18.9,1,333
+gpt-oss 120B,openai/gpt-oss-120b,RTX 3090,18.1,18.1,18.1,1,96
+gpt-oss 20B,openai/gpt-oss-20b,RTX 5090,355.0,282.5,394.8,7,16548
+gpt-oss 20B,openai/gpt-oss-20b,RTX PRO 6000,323.4,250.0,396.0,4,14523
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4090,254.6,190.6,277.9,7,9368
+gpt-oss 20B,openai/gpt-oss-20b,RTX PRO 4500,237.4,234.0,240.8,2,6287
+gpt-oss 20B,openai/gpt-oss-20b,RTX 5070 Ti,217.6,156.0,236.9,5,8442
+gpt-oss 20B,openai/gpt-oss-20b,RTX PRO 5000,213.4,213.4,213.4,1,10340
+gpt-oss 20B,openai/gpt-oss-20b,RTX 3090,208.4,161.8,214.3,5,4772
+gpt-oss 20B,openai/gpt-oss-20b,RTX 5080,188.6,178.3,248.6,15,10180
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4080 Super,162.8,139.1,186.5,2,7267
+gpt-oss 20B,openai/gpt-oss-20b,RTX 6000 Ada,160.8,160.8,160.8,1,6496
+gpt-oss 20B,openai/gpt-oss-20b,RTX 3090 Ti,160.3,160.3,160.3,1,4805
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4080,136.5,136.5,136.5,1,6218
+gpt-oss 20B,openai/gpt-oss-20b,RX 6800,133.6,121.2,145.9,2,1952
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4070 Ti Super,128.9,128.9,128.9,1,5628
+gpt-oss 20B,openai/gpt-oss-20b,RTX 5060 Ti,118.2,92.1,134.1,4,4200
+gpt-oss 20B,openai/gpt-oss-20b,Apple M5 Max,118.2,104.6,137.6,10,4274
+gpt-oss 20B,openai/gpt-oss-20b,Apple M2 Ultra,116.5,95.7,130.4,9,2302
+gpt-oss 20B,openai/gpt-oss-20b,Apple M3 Ultra,115.5,103.0,130.2,5,2308
+gpt-oss 20B,openai/gpt-oss-20b,RTX A6000,108.4,108.4,108.4,1,3491
+gpt-oss 20B,openai/gpt-oss-20b,Arc Pro B70,106.6,55.8,134.2,3,1296
+gpt-oss 20B,openai/gpt-oss-20b,Apple M3 Max,102.7,96.1,107.3,13,1368
+gpt-oss 20B,openai/gpt-oss-20b,Apple M4 Max,101.2,86.1,122.3,5,1226
+gpt-oss 20B,openai/gpt-oss-20b,RX 9060 XT,99.3,92.8,105.8,2,3418
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4060 Ti,98.3,63.2,103.7,3,3849
+gpt-oss 20B,openai/gpt-oss-20b,Apple M5 Pro,83.4,75.3,94.8,19,2425
+gpt-oss 20B,openai/gpt-oss-20b,NVIDIA RTX Spark N1X,80.4,80.4,80.4,1,4415
+gpt-oss 20B,openai/gpt-oss-20b,NVIDIA DGX Spark,79.2,70.4,86.0,11,4453
+gpt-oss 20B,openai/gpt-oss-20b,Apple M4 Pro,70.3,60.9,73.8,20,783
+gpt-oss 20B,openai/gpt-oss-20b,Apple M2 Max,69.9,69.7,76.1,3,617
+gpt-oss 20B,openai/gpt-oss-20b,AMD Ryzen AI Max+ (Radeon 8060S),67.2,67.2,67.2,1,1220
+gpt-oss 20B,openai/gpt-oss-20b,Apple M1 Max,65.9,57.8,71.0,15,613
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4070,58.4,33.6,72.5,4,1520
+gpt-oss 20B,openai/gpt-oss-20b,Apple M2 Pro,58.0,56.3,59.7,2,554
+gpt-oss 20B,openai/gpt-oss-20b,Apple M3 Pro,50.8,41.2,52.8,3,642
+gpt-oss 20B,openai/gpt-oss-20b,RTX 3060,49.6,32.5,57.6,4,926
+gpt-oss 20B,openai/gpt-oss-20b,Apple M6,48.7,45.4,64.6,11,1654
+gpt-oss 20B,openai/gpt-oss-20b,Apple M1 Pro,45.7,45.7,45.7,1,516
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4060,45.5,39.4,49.8,4,1050
+gpt-oss 20B,openai/gpt-oss-20b,RTX 5070,36.4,22.4,48.4,4,2072
+gpt-oss 20B,openai/gpt-oss-20b,Apple M4,34.0,32.1,34.9,5,336
+gpt-oss 20B,openai/gpt-oss-20b,RTX 4050 Laptop,30.1,5.8,34.0,7,351

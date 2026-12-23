@@ -1,0 +1,91 @@
+name: Send your speed
+description: Tell us how fast a model runs on your computer. It takes about five minutes.
+title: "Speed: "
+labels: ["speed test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every result helps, slow ones too. This page is public, so please don't write anything private. Results are shared under CC BY 4.0.
+
+        **The easiest way** is `llama-bench`, which comes with [llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Close games and other heavy programs, then run:
+
+        ```
+        llama-bench -m your-model.gguf -ngl 99 -o json
+        ```
+
+        If the model is too big for your graphics card, add `-ncmoe 20` for a mixture-of-experts model, or use a smaller number after `-ngl`.
+
+        Using another app, such as Ollama or LM Studio? Skip the output box and type the speed it shows.
+  - type: input
+    id: computer
+    attributes:
+      label: Graphics card or chip
+      placeholder: RTX 3060, RX 9070 XT, Apple M4 Pro, or your processor if there is no graphics card
+    validations:
+      required: true
+  - type: input
+    id: ram
+    attributes:
+      label: RAM, in GB
+      placeholder: "32"
+    validations:
+      required: true
+  - type: input
+    id: ramspeed
+    attributes:
+      label: RAM type and speed
+      description: On Windows, open Task Manager, then Performance, then Memory. Leave it empty if you don't know.
+      placeholder: DDR5-6000
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, Linux, macOS, Other]
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model file
+      description: The full file name says which compressed version it is.
+      placeholder: Qwen3.5-9B-Q4_K_M.gguf
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App and version
+      placeholder: llama.cpp b13129 Vulkan, Ollama, LM Studio, GreenCube
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Test output
+      description: Paste everything llama-bench printed. Leave it empty if you used another app.
+      render: text
+  - type: input
+    id: writes
+    attributes:
+      label: Writing speed, tokens per second
+      description: Only if you left the box above empty.
+  - type: input
+    id: reads
+    attributes:
+      label: Reading speed, tokens per second
+      description: How fast it reads your message, if your app shows it.
+  - type: checkboxes
+    id: plain
+    attributes:
+      label: One check
+      options:
+        - label: This was a plain run, with no draft model, MTP or other speed-up that guesses ahead.
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Credit
+      description: The data file can show your GitHub name next to your result.
+      options: [Use my GitHub name, Leave my name out of the data file]
+    validations:
+      required: true

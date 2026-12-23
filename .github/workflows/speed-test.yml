@@ -1,0 +1,60 @@
+name: Check a speed test
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: read
+concurrency:
+  group: speed-${{ github.event.issue.number }}-${{ github.event.action }}
+jobs:
+  check:
+    if: contains(github.event.issue.labels.*.name, 'speed test') && github.event.action != 'labeled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check it and answer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.issue.body }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/issue.md"
+          python3 scripts/check.py "$RUNNER_TEMP/issue.md" > "$RUNNER_TEMP/out.txt"
+          status=$(sed -n '1s/^status=//p' "$RUNNER_TEMP/out.txt")
+          sed 1d "$RUNNER_TEMP/out.txt" > "$RUNNER_TEMP/answer.md"
+          gh issue comment "$NUMBER" --edit-last --create-if-none --body-file "$RUNNER_TEMP/answer.md"
+          for s in ok look fix; do
+            if [ "$s" = "$status" ]; then gh issue edit "$NUMBER" --add-label "check: $s"; else gh issue edit "$NUMBER" --remove-label "check: $s" || true; fi
+          done
+  add:
+    # only somebody who can manage this repository can add the label "accepted"
+    if: github.event.action == 'labeled' && github.event.label.name == 'accepted' && contains(github.event.issue.labels.*.name, 'speed test')
+    runs-on: ubuntu-latest
+    concurrency:
+      group: add-a-row
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the row and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.issue.body }}
+          NUMBER: ${{ github.event.issue.number }}
+          LINK: ${{ github.event.issue.html_url }}
+          WHO: ${{ github.event.issue.user.login }}
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/issue.md"
+          case "$BODY" in *"Leave my name out of the data file"*) WHO="" ;; esac
+          if grep -qF "$LINK" community/speeds.csv; then echo "Already added"; exit 0; fi
+          python3 scripts/check.py "$RUNNER_TEMP/issue.md" --row "$WHO" --link "$LINK" >> community/speeds.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add community/speeds.csv
+          git commit -m "Speed test from #$NUMBER"
+          git push
+          gh issue close "$NUMBER" --comment "Added, thank you! It is in community/speeds.csv now and goes on the page with the next update."

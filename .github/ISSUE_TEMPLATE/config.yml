@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: See the Index
+    url: https://greencube.app/local-ai-index
+    about: Pick your computer and see which models it can run.
