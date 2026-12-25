@@ -101,7 +101,7 @@ Gemma 4 12B,google/gemma-4-12B-it,RTX 6000 Ada,88.0,88.0,88.0,2,
 Gemma 4 12B,google/gemma-4-12B-it,RTX 5070 Ti,86.6,84.1,89.2,2,3951
 Gemma 4 12B,google/gemma-4-12B-it,RTX 3090,84.6,82.7,86.5,2,3116
 Gemma 4 12B,google/gemma-4-12B-it,Apple M5 Ultra,71.1,70.6,71.6,2,1527
-Gemma 4 12B,google/gemma-4-12B-it,RTX 5070,70.1,66.3,71.9,3,3168
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5070,66.3,58.0,71.9,5,3168
 Gemma 4 12B,google/gemma-4-12B-it,RTX 4070,57.0,55.4,58.5,2,2797
 Gemma 4 12B,google/gemma-4-12B-it,Apple M3 Ultra,53.3,52.0,65.9,7,676
 Gemma 4 12B,google/gemma-4-12B-it,RX 6800,50.5,48.9,52.1,2,768
@@ -253,12 +253,14 @@ Granite 4.2 30B,ibm-granite/granite-4.2-30b,Apple M1 Max,16.2,15.2,17.6,3,97
 Granite 4.2 3B,ibm-granite/granite-4.2-3b,Apple M5 Pro,99.0,78.1,110.6,3,3706
 Granite 4.2 3B,ibm-granite/granite-4.2-3b,Apple M2,10.8,9.8,11.8,2,67
 Granite 4.2 8B,ibm-granite/granite-4.2-8b,Apple M6,28.6,28.6,28.7,2,974
-Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5090,132.3,131.3,133.3,2,6847
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5090,131.3,73.4,133.3,3,6847
 Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,2x RTX 3090,89.8,89.8,89.8,1,
-Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 4090,58.4,57.0,59.7,2,1146
-Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3090,48.4,48.4,48.4,1,655
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 4090,59.7,57.0,61.2,3,1146
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3090,50.5,48.4,52.5,2,655
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 4090 Laptop,48.6,46.7,50.5,2,1320
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5060 Ti,34.5,34.5,34.5,1,
 Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,Apple M5 Pro,29.2,28.4,29.9,2,424
-Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3060,22.5,22.5,22.5,1,
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3060,28.8,22.5,35.0,2,800
 Inkling 2 Mini dondon,kaitchup/Inkling-2-Mini-dondon-GGUF,NVIDIA L4,67.5,67.5,67.5,1,
 Inkling 2 Small,thinkingmachines/Inkling-2-Small,4x NVIDIA DGX Spark,27.2,24.2,30.2,2,1885
 K2 Horizon 3.7B,IFM/K2-Horizon-3.7B,Apple M1 Ultra,88.3,72.7,105.3,3,937
@@ -749,6 +751,7 @@ Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,RTX 4
 Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,NVIDIA RTX Spark N1X,18.5,18.5,18.5,1,1183
 Mistral Small 4 119B (2603),mistralai/Mistral-Small-4-119B-2603,Apple M5 Max,82.8,78.7,86.8,2,2032
 Mistral Small 4 119B (2603),mistralai/Mistral-Small-4-119B-2603,RTX 3060,12.0,4.8,19.4,4,
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,Tesla V100 32 GB,40.2,40.2,40.3,2,866
 Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,NVIDIA L4,15.4,15.4,15.4,1,
 Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 3050,2.4,2.3,2.4,3,
 Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,RTX 4090,53.7,53.7,53.7,1,2664
@@ -830,6 +833,7 @@ Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M4 Pro,77.2,57.1,79.9,8,990
 Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,NVIDIA DGX Spark,60.9,60.9,60.9,1,
 Ornith 1.0 9B,ornith-ai/Ornith-1.0-9B,Apple M4 Pro,50.0,50.0,50.0,1,
 Ornith 1.5 122B,ornith-ai/Ornith-1.5-122B,RTX 2080 Ti,18.8,18.4,19.2,3,
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,RTX 5090,273.2,273.2,273.2,1,
 Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M4 Max,119.0,107.2,141.5,17,1885
 Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M5 Max,113.2,101.1,148.4,22,4418
 Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M3 Ultra,103.9,96.6,116.8,10,2793
@@ -847,6 +851,7 @@ Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M5,54.2,51.9,56.2,8,1288
 Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M4,47.7,38.2,49.4,9,502
 Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M1 Pro,41.9,40.3,43.2,6,408
 Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M3 Pro,41.6,40.7,55.1,5,666
+Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,RTX 5090,192.7,192.7,192.7,1,
 Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M5 Max,102.0,100.5,102.3,3,3137
 Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M4 Max,84.9,84.9,84.9,1,949
 Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Apple M2 Max,57.8,57.4,59.5,3,450
@@ -1272,6 +1277,7 @@ Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M3 Ultra,28.8,22.5,32.9,7,346
 Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M5 Max,28.1,19.6,32.0,6,962
 Qwen3.6 27B,Qwen/Qwen3.6-27B,Radeon AI PRO R9700,26.9,26.7,27.1,2,570
 Qwen3.6 27B,Qwen/Qwen3.6-27B,2x Radeon AI PRO R9700,23.4,23.4,23.4,1,
+Qwen3.6 27B,Qwen/Qwen3.6-27B,2x RTX 4060 Ti,22.3,22.3,22.3,1,644
 Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M4 Max,20.5,13.4,29.2,9,233
 Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M2 Max,15.6,14.9,18.9,3,124
 Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M5 Pro,14.0,10.6,18.0,7,471
@@ -1288,7 +1294,7 @@ Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 4090,187.1,160.6,190.5,3,7962
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 6000 Ada,158.1,152.8,165.7,4,
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Ultra,142.0,134.0,157.0,3,8700
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Max,136.5,94.2,153.4,35,4682
-Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 3090,130.0,73.6,162.2,15,3372
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 3090,135.7,73.6,162.2,17,3372
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,4x RTX 3090,124.0,124.0,124.0,1,
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Radeon AI PRO R9700,117.7,117.7,117.7,1,
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Arc Pro B70,106.3,54.6,106.8,5,1586
@@ -1300,6 +1306,7 @@ Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M2 Ultra,94.6,81.0,104.5,15,1468
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M3 Max,92.4,81.5,106.5,17,1287
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M4 Pro,89.7,50.1,93.7,41,924
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RX 7900 XTX,87.2,87.2,87.2,1,2724
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 4080 Super,79.6,77.4,80.5,3,1829
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M1 Ultra,77.0,72.8,77.5,3,1106
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,NVIDIA RTX Spark N1X,75.7,75.7,75.7,1,3092
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 2080 Ti,70.2,57.2,72.3,14,
@@ -1342,7 +1349,7 @@ Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5080,25.8,16.0,35.6,2,
 Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5060 Ti,25.0,24.0,27.6,3,984
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M2 Max,20.7,19.8,21.4,11,143
 Qwen3.8 27B,Qwen/Qwen3.8-27B,RX 9060 XT,19.8,19.5,20.1,2,724
-Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RTX 3060,18.1,18.1,18.1,1,949
+Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RTX 3060,18.1,15.7,26.6,3,949
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M1 Max,17.8,14.2,19.5,12,110
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3 Max,17.4,8.9,23.6,4,168
 Qwen3.8 27B,Qwen/Qwen3.8-27B,NVIDIA RTX Spark N1X,16.5,16.5,16.5,1,942
@@ -1357,6 +1364,7 @@ Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M2 Pro,9.1,8.8,9.4,2,69
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5,8.0,3.7,8.5,6,210
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M4,6.7,6.4,6.9,4,66
 Qwen3.8 27B,Qwen/Qwen3.8-27B,NVIDIA DGX Spark,6.7,4.2,9.5,16,
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 4070 Ti,6.0,6.0,6.0,1,
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3,5.3,5.2,5.4,2,51
 Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3 Pro,4.8,4.6,5.1,2,53
 Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 4050 Laptop,2.8,1.5,4.2,4,126
@@ -1384,8 +1392,10 @@ Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Apple M1 Ultra,16.8,12.9,20.6,2,402
 Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5070 Ti,14.9,14.9,14.9,1,
 Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,143.2,63.7,206.7,10,3181
 Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 3090,118.6,118.6,118.6,1,
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4080 Super,63.5,63.5,63.5,1,
 Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 2080 Ti,62.8,61.4,64.1,4,
 Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060 Ti,37.3,37.3,37.3,1,
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Apple M5,30.5,30.5,30.5,1,293
 Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060,30.0,30.0,30.0,1,
 SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,Apple M4 Max,196.5,90.9,197.0,7,
 SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,iPhone 17 Pro,28.2,20.6,34.6,8,
