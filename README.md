@@ -44,6 +44,7 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 | 225 | The app wasn't using the graphics card properly |
 | 27 | About three times away from everything else known about that model and computer (12 pairs) |
 | 18 | The model was running from the disk |
+| 1 | A 30,000-token chat was already open |
 
 **What to be careful with.** The tests come from different people, versions and settings, so a small gap between two numbers means nothing. When a model sits partly in RAM, the speed depends a lot on the RAM, and most sources don't say which RAM they had.
 
