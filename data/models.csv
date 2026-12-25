@@ -1,7 +1,7 @@
 model,model_id,maker,released,licence,billion_parameters,mixture_of_experts,memory_gb_4bit,memory_estimated,score_percent_right,score_give_or_take,rank,tests_taken
 Kimi K3.1 Pro,moonshotai/Kimi-K3.1-Pro,Moonshot AI,2026-11,other,2780.1,yes,1668.1,yes,91.0,1.4,1,"ALE-Bench; APEX-Agents; Chess puzzles; DTBench; DeepSWE (maker); FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); LMCA; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; ProofBench; SimpleQA Verified; TAE-Bench; Terminal-Bench 4 (maker); Terminal-Bench 4.1; Vals Index"
-Mistral 5 Flash (Preview),mistralai/NemoChonk-Flash-422B-A24B-Preview,Mistral,2026-12,other,422.1,yes,239.6,no,90.0,1.7,2,"FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified"
-DeepSeek V4.1 Flash (1017),deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,2026-10,mit,763.2,yes,500.7,no,89.9,1.5,3,"ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified; Terminal-Bench 4.1; Vals Index"
+Mistral 5 Flash (Preview),mistralai/NemoChonk-Flash-422B-A24B-Preview,Mistral,2026-12,other,422.1,yes,239.6,no,90.0,1.6,2,"FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified"
+DeepSeek V4.1 Flash (1017),deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek,2026-10,mit,763.2,yes,500.7,no,89.9,1.6,3,"ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified; Terminal-Bench 4.1; Vals Index"
 Hy4,tencent/Hy4,Tencent,2026-10,other,774.4,yes,464.7,yes,89.7,1.6,4,"Chess puzzles; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; SimpleQA Verified; TAE-Bench; Terminal-Bench 4.1; Vals Index"
 MiMo V2.6 Pro,XiaomiMiMo/MiMo-V2.6-Pro-RL,Xiaomi,2026-09,mit,1024.2,yes,554.2,no,89.5,1.8,5,ALE-Bench; APEX-Agents; DeepSWE (maker); ProofBench; TAE-Bench; Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker); Terminal-Bench 4.1; Toolathlon (maker)
 Kimi K3,moonshotai/Kimi-K3,Moonshot AI,2026-06,other,2779.9,yes,1508.7,no,88.9,1.6,6,"ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE leaderboard; DeepSWE (maker); ExtractBench; ForecastBench; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GBAEval; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; ProofBench; SimpleBench; SimpleQA Verified; Surface Evolver Bench; TAE-Bench; Terminal-Bench 4.1; Toolathlon (maker); Vals Index; WeirdML; WildClawBench"
@@ -10,11 +10,11 @@ Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Mistral,2026-1
 Ergo,Amazon-FMR/Ergo-bf16,Amazon,2026-11,other,1105.6,yes,622.0,no,88.2,1.7,9,"APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified"
 MiniMax M3.1 Flash,MiniMaxAI/MiniMax-M3.1-Flash,MiniMax,2026-10,other,220.5,yes,249.4,no,88.1,2.2,10,DeepSWE (maker); Humanity’s Last Exam (maker); TAE-Bench; Terminal-Bench 4 (maker); Vals Index
 MiMo V2.6 Flash,XiaomiMiMo/MiMo-V2.6-Flash-RL,Xiaomi,2026-09,mit,310.8,yes,167.4,no,88.1,2.0,11,ALE-Bench; DeepSWE (maker); ProofBench; TAE-Bench; Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker); Terminal-Bench 4.1; Toolathlon (maker)
-Step 5 Preview,stepfun-ai/Step-5-Preview,StepFun,2026-09,other,604.3,yes,362.6,yes,88.1,2.2,12,DeepSWE (maker); ProofBench; Terminal-Bench 4 (maker); Vals Index
+Step 5 Preview,stepfun-ai/Step-5-Preview,StepFun,2026-09,other,604.3,yes,362.6,yes,88.1,2.1,12,DeepSWE (maker); ProofBench; Terminal-Bench 4 (maker); Vals Index
 Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,Meta,2026-12,apache-2.0,29.8,no,15.7,no,88.1,1.8,13,"Chess puzzles; DeepSWE (maker); FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified"
 DeepSeek V4 Pro (0813),deepseek-ai/DeepSeek-V4-Pro-0813,DeepSeek,2026-08,mit,1650.5,yes,849.7,no,88.0,1.7,14,"ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE (maker); FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; LMCA; Mystery game puzzles; OTIS Mock AIME; ProofBench; SimpleQA Verified; Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Toolathlon (maker); Vals Index; WeirdML"
 DeepSeek V4.1 Flash,deepseek-ai/DeepSeek-V4.1-Flash,DeepSeek,2026-09,mit,763.2,yes,500.7,no,88.0,1.7,15,"AIME 2026 (maker); ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE (maker); ExtractBench; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); LMCA; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; ProofBench; SimpleBench; SimpleQA Verified; Surface Evolver Bench; TAE-Bench; Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker)"
-Qwen3.8 2.4T A95B,Qwen/Qwen3.8-2.4T-A95B,Alibaba,2026-08,other,2446.2,yes,1467.7,yes,87.8,1.7,16,DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); SWE-bench Pro (maker); TAE-Bench; Terminal-Bench 2.1 (maker); Toolathlon (maker); WildClawBench
+Qwen3.8 2.4T A95B,Qwen/Qwen3.8-2.4T-A95B,Alibaba,2026-08,other,2446.2,yes,1467.7,yes,87.7,1.7,16,DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); SWE-bench Pro (maker); TAE-Bench; Terminal-Bench 2.1 (maker); Toolathlon (maker); WildClawBench
 GLM 5.4,zai-org/GLM-5.4,Z.ai,2026-12,other,754.0,yes,427.6,no,87.5,1.8,17,"APEX-Agents; Chess puzzles; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified"
 Muse Spark Open 816B,meta-models/Muse-Spark-Open-816B-A42B,Meta,2026-09,other,822.0,yes,505.5,no,87.0,1.8,18,"ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; DeepSWE (maker); FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); OTIS Mock AIME; SimpleQA Verified; Terminal-Bench 2.1 (maker); Toolathlon (maker); Vals Index"
 GLM 5.3,zai-org/GLM-5.3,Z.ai,2026-08,other,753.3,yes,467.3,no,86.9,1.7,19,"ALE-Bench; APEX-Agents; Chess puzzles; DTBench; DeepSWE leaderboard; DeepSWE (maker); FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; Humanity’s Last Exam (maker); LMCA; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; ProofBench; SimpleBench; SimpleQA Verified; Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Toolathlon (maker); Vals Index; WeirdML"
@@ -23,260 +23,264 @@ Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Alibaba,2026-08,other,180.0,yes,111.3
 GLM 5.3 Flash,zai-org/GLM-5.3-Flash,Z.ai,2026-08,mit,321.3,yes,199.7,no,86.1,1.8,22,"ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DeepSWE leaderboard; DeepSWE (maker); EuroEval, English; EuroEval, all languages; ExtractBench; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; Humanity’s Last Exam (maker); Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; ProofBench; Surface Evolver Bench; TAE-Bench; Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index"
 DeepSeek V4 Flash (0731),deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek,2026-07,mit,304.2,yes,155.1,no,86.1,1.9,23,"ALE-Bench; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE (maker); FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; LMCA; Mystery game puzzles; OTIS Mock AIME; ProofBench; SimpleBench; SimpleQA Verified; Terminal-Bench 2.1 (maker); Toolathlon (maker); WeirdML"
 Hy4 Flash,tencent/Hy4-flash,Tencent,2026-11,other,220.3,yes,141.9,no,86.1,2.6,24,Long-Horizon Terminal-Bench; Physical Engineering’s Last Exam; Terminal-Bench 4.1; Vals Index
-Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Alibaba,2026-12,apache-2.0,56.8,yes,23,no,85.2,1.9,25,"Chess puzzles; DeepSWE (maker); FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; GPQA Diamond (maker); Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; SimpleQA Verified; UGI general knowledge"
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Alibaba,2026-12,apache-2.0,56.8,yes,23,no,85.2,2.0,25,"Chess puzzles; DeepSWE (maker); FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; GPQA Diamond (maker); Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; SimpleQA Verified; UGI general knowledge"
 Kimi K2.6,moonshotai/Kimi-K2.6,Moonshot AI,2026-04,other,1026.9,yes,583.7,no,84.7,1.9,26,"AIME 2026 (maker); ALE-Bench; Chess puzzles; Claw-Eval; DTBench; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GBAEval; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; LongShOT; Mystery game puzzles; OTIS Mock AIME; ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); SWE-bench Verified, Epoch; SimpleQA Verified; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML"
-Beam 1.0 501B A23B,reflection/Beam-1.0-501B-A23B,Reflection,2026-10,apache-2.0,501.3,yes,306.5,no,84.6,1.8,27,AIME 2026 (maker); ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index
+Beam 1.0 501B A23B,reflection/Beam-1.0-501B-A23B,Reflection,2026-10,apache-2.0,501.3,yes,306.5,no,84.6,1.9,27,AIME 2026 (maker); ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index
 GLM 5.2,zai-org/GLM-5.2,Z.ai,2026-06,mit,753.3,yes,465.8,no,84.3,1.9,28,"AIME 2026 (maker); ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE leaderboard; DeepSWE (maker); FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GBAEval; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; Physical Engineering’s Last Exam; ProofBench; SWE-bench Pro (maker); SWE-bench Verified, Epoch; SimpleBench; SimpleQA Verified; Surface Evolver Bench; Terminal-Bench 2.1 (maker); UGI general knowledge; WeirdML; WildClawBench"
-DeepSeek V4 Pro,deepseek-ai/DeepSeek-V4-Pro,DeepSeek,2026-04,mit,1598.8,yes,959.3,yes,84.1,2.0,29,"ALE-Bench; Chess puzzles; Claw-Eval; DTBench; ForecastBench; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); GSM8K (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); SWE-bench Verified, Epoch; SimpleQA Verified; Surface Evolver Bench; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML; WildClawBench"
-Kimi K2.7 Code,moonshotai/Kimi-K2.7-Code,Moonshot AI,2026-06,other,1026.9,yes,583.7,no,83.8,2.0,30,"ALE-Bench; APEX-Agents; Chess puzzles; DeepSWE leaderboard; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GBAEval; GPQA Diamond; OTIS Mock AIME; SimpleBench; SimpleQA Verified; Surface Evolver Bench; WeirdML; WildClawBench"
+DeepSeek V4 Pro,deepseek-ai/DeepSeek-V4-Pro,DeepSeek,2026-04,mit,1598.8,yes,959.3,yes,84.0,2.0,29,"ALE-Bench; Chess puzzles; Claw-Eval; DTBench; ForecastBench; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); GSM8K (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); SWE-bench Verified, Epoch; SimpleQA Verified; Surface Evolver Bench; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML; WildClawBench"
+Kimi K2.7 Code,moonshotai/Kimi-K2.7-Code,Moonshot AI,2026-06,other,1026.9,yes,583.7,no,83.7,2.1,30,"ALE-Bench; APEX-Agents; Chess puzzles; DeepSWE leaderboard; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GBAEval; GPQA Diamond; OTIS Mock AIME; SimpleBench; SimpleQA Verified; Surface Evolver Bench; WeirdML; WildClawBench"
 GLM 5.1,zai-org/GLM-5.1,Z.ai,2026-04,mit,753.9,yes,464.5,no,83.3,2.1,31,"AIME 2026 (maker); ALE-Bench; APEX-Agents; Chess puzzles; Claw-Eval; FrontierMath, tiers 1 to 3; GBAEval; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); OTIS Mock AIME; ProofBench; SWE-bench Pro (maker); SWE-bench Verified, Epoch; SimpleBench; SimpleQA Verified; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML; WildClawBench"
 Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,Thinking Machines,2026-11,apache-2.0,26.4,yes,16.6,no,83.0,2.0,32,"APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DeepSWE (maker); FrontierMath, tier 4; FrontierMath, tiers 1 to 3; Furniture assembly; GPQA Diamond; Long-Horizon Terminal-Bench; OTIS Mock AIME; OpenWeights Bench; Physical Engineering’s Last Exam; ProofBench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); SimpleQA Verified; Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker); UGI general knowledge; Vals Index"
-Qwen3.8 27B,Qwen/Qwen3.8-27B,Alibaba,2026-08,apache-2.0,27.8,no,16.6,no,82.7,1.6,33,"APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE (maker); EuroEval, English; EuroEval, all languages; ExtractBench; Furniture assembly; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); LMCA; Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; ProofBench; SWE-bench Pro (maker); SimpleBench; SimpleQA Verified; Surface Evolver Bench; Terminal-Bench 2.1 (maker); UGI general knowledge; WildClawBench"
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Alibaba,2026-08,apache-2.0,27.8,no,16.6,no,82.7,1.7,33,"APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; DeepSWE (maker); EuroEval, English; EuroEval, all languages; ExtractBench; Furniture assembly; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); LMCA; Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; ProofBench; SWE-bench Pro (maker); SimpleBench; SimpleQA Verified; Surface Evolver Bench; Terminal-Bench 2.1 (maker); UGI general knowledge; WildClawBench"
 Inkling Small,thinkingmachines/Inkling-Small,Thinking Machines,2026-07,apache-2.0,266.0,yes,162.5,no,82.3,2.0,34,"AIME 2026 (maker); ARC-AGI 1; ARC-AGI 2; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); Mystery game puzzles; OTIS Mock AIME; ProofBench; SWE-bench Pro (maker); SWE-bench Verified (maker); SimpleQA Verified; Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index"
 MiMo V2.5,XiaomiMiMo/MiMo-V2.5,Xiaomi,2026-04,mit,310.8,yes,190.9,no,81.7,3.0,35,ALE-Bench; Claw-Eval; ProofBench; SWE-bench Pro (maker); Terminal-Bench 2.0 (maker); UGI general knowledge
 Inkling,thinkingmachines/Inkling,Thinking Machines,2026-07,apache-2.0,952.4,yes,587.0,no,81.1,1.7,36,"AIME 2026 (maker); ALE-Bench; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Chess puzzles; DTBench; FrontierCode; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); LEXam hard; LMCA; OTIS Mock AIME; ProofBench; SWE-bench Pro (maker); SWE-bench Verified (maker); SimpleBench; SimpleQA Verified; Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index; WeirdML"
-DeepSeek V4 Flash,deepseek-ai/DeepSeek-V4-Flash,DeepSeek,2026-04,mit,290.9,yes,155.1,no,80.5,2.7,37,ALE-Bench; Claw-Eval; DTBench; GPQA Diamond (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; MMLU-Pro (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); SimpleBench; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML
-Qwen3.6 27B,Qwen/Qwen3.6-27B,Alibaba,2026-04,apache-2.0,27.8,no,16.8,no,80.1,2.2,38,"AIME 2026 (maker); DTBench; EuroEval, English; EuroEval, all languages; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LMCA; LongShOT; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge; WildClawBench"
-Qwen3.5 397B A17B,Qwen/Qwen3.5-397B-A17B,Alibaba,2026-02,apache-2.0,403.4,yes,244.1,no,79.9,1.7,39,"AIME 2026; ALE-Bench; APEX-Agents; Claw-Eval; DTBench; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); IFBench (maker); LMCA; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge; WildClawBench"
-Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Ornith AI,2026-08,mit,36.0,yes,21.9,no,79.9,2.9,40,Claw-Eval (maker); DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Toolathlon (maker); UGI general knowledge
-Kimi K2.5,moonshotai/Kimi-K2.5,Moonshot AI,2026-01,other,1026.9,yes,621.2,no,79.7,2.1,41,"AIME 2026; ALE-Bench; ARC-AGI 1; ARC-AGI 2; Claw-Eval; Fiction.LiveBench; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); MMLU-Pro (maker); OTIS Mock AIME; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified; SWE-bench Verified, Epoch; SimpleBench; SimpleQA Verified; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WeirdML; WildClawBench"
+DeepSeek V4 Flash,deepseek-ai/DeepSeek-V4-Flash,DeepSeek,2026-04,mit,290.9,yes,155.1,no,80.4,2.8,37,ALE-Bench; Claw-Eval; DTBench; GPQA Diamond (maker); Humanity’s Last Exam (maker); LEXam hard; LMCA; Long-Horizon Terminal-Bench; MMLU-Pro (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); SimpleBench; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Alibaba,2026-04,apache-2.0,27.8,no,16.8,no,80.0,2.1,38,"AIME 2026 (maker); DTBench; EuroEval, English; EuroEval, all languages; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LMCA; LongShOT; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge; WildClawBench"
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Ornith AI,2026-08,mit,36.0,yes,21.9,no,79.9,2.9,39,Claw-Eval (maker); DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Toolathlon (maker); UGI general knowledge
+Qwen3.5 397B A17B,Qwen/Qwen3.5-397B-A17B,Alibaba,2026-02,apache-2.0,403.4,yes,244.1,no,79.8,1.7,40,"AIME 2026; ALE-Bench; APEX-Agents; Claw-Eval; DTBench; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); IFBench (maker); LMCA; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge; WildClawBench"
+Kimi K2.5,moonshotai/Kimi-K2.5,Moonshot AI,2026-01,other,1026.9,yes,621.2,no,79.6,2.2,41,"AIME 2026; ALE-Bench; ARC-AGI 1; ARC-AGI 2; Claw-Eval; Fiction.LiveBench; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); MMLU-Pro (maker); OTIS Mock AIME; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified; SWE-bench Verified, Epoch; SimpleBench; SimpleQA Verified; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WeirdML; WildClawBench"
 MiniMax M3,MiniMaxAI/MiniMax-M3,MiniMax,2026-06,other,427.0,yes,264.9,no,79.2,2.1,42,ALE-Bench; APEX-Agents; Chess puzzles; Claw-Eval (maker); DTBench; ForecastBench; FrontierCode; GBAEval; GPQA Diamond; LEXam hard; LMCA; Long-Horizon Terminal-Bench; Mystery game puzzles; OTIS Mock AIME; ProofBench; SWE-bench Pro (maker); SWE-bench Verified (maker); SimpleBench; Surface Evolver Bench; TAE-Bench; Terminal-Bench 4.1
 MiMo V2.5 Pro,XiaomiMiMo/MiMo-V2.5-Pro,Xiaomi,2026-04,mit,1023.2,yes,629.6,no,79.0,2.9,43,ALE-Bench; Claw-Eval; DTBench; GPQA Diamond (maker); GSM8K (maker); Humanity’s Last Exam (maker); LMCA; MMLU-Pro (maker); ProofBench; SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); Terminal-Bench 4 (maker); UGI general knowledge; WildClawBench
-Gemma 4 31B,google/gemma-4-31B-it,Google,2026-03,apache-2.0,31.3,no,18.3,no,78.5,1.9,44,"ALE-Bench; Chess puzzles; DTBench; EuroEval, English; EuroEval, all languages; ForecastBench; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench; IFStruct; LEXam hard; LMCA; LongShOT; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; SimpleQA Verified; Surface Evolver Bench; UGI general knowledge; WeirdML"
-DeepSeek V3.2 Speciale,deepseek-ai/DeepSeek-V3.2-Speciale,DeepSeek,2025-11,mit,685.36,yes,405.4,no,78.0,4.4,45,SimpleBench; UGI general knowledge; WeirdML
+Gemma 4 31B,google/gemma-4-31B-it,Google,2026-03,apache-2.0,31.3,no,18.3,no,78.5,1.8,44,"ALE-Bench; Chess puzzles; DTBench; EuroEval, English; EuroEval, all languages; ForecastBench; FrontierMath, tier 4; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench; IFStruct; LEXam hard; LMCA; LongShOT; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; SimpleQA Verified; Surface Evolver Bench; UGI general knowledge; WeirdML"
+DeepSeek V3.2 Speciale,deepseek-ai/DeepSeek-V3.2-Speciale,DeepSeek,2025-11,mit,685.36,yes,405.4,no,77.9,4.4,45,SimpleBench; UGI general knowledge; WeirdML
 MiniMax M2.7,MiniMaxAI/MiniMax-M2.7,MiniMax,2026-04,other,228.7,yes,140.2,no,77.8,3.0,46,AIME 2026; ALE-Bench; Claw-Eval; GBAEval; GPQA Diamond; MMLU-Pro; ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); Terminal-Bench 1; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML; WildClawBench
 GLM 5,zai-org/GLM-5,Z.ai,2026-02,mit,753.9,yes,455.9,no,77.8,2.1,47,"AIME 2026; ALE-Bench; ARC-AGI 1; ARC-AGI 2; ForecastBench; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); MMLU-Pro; OTIS Mock AIME; SWE-bench Multilingual (maker); SWE-bench Verified; SWE-bench Verified, Epoch; SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WeirdML; WildClawBench"
 Nemotron 3 Ultra 550B A55B,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,NVIDIA,2026-06,other,560.5,yes,359.2,no,77.5,2.3,48,APEX-Agents; DTBench; FrontierCode; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); LMCA; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; ProofBench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); SimpleBench; Terminal-Bench 2.1 (maker); WeirdML
 Ring 2.6 1T,inclusionAI/Ring-2.6-1T,Ant Group,2026-05,mit,1025.4,yes,615.2,yes,77.5,3.4,49,AIME 2026 (maker); ALE-Bench; Claw-Eval (maker); GPQA Diamond (maker); SWE-bench Pro; SWE-bench Verified (maker)
 Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Meta,2026-08,apache-2.0,29.8,no,15.9,no,77.2,3.0,50,AIME 2026 (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); OpenWeights Bench; SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); UGI general knowledge
-GLM 4.7,zai-org/GLM-4.7,Z.ai,2025-12,mit,358.3,yes,216.5,no,77.2,2.2,51,ALE-Bench; Chess puzzles; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); OTIS Mock AIME; ProofBench; SWE-bench Verified (maker); SimpleBench; SimpleQA Verified; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge
-Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Alibaba,2026-02,apache-2.0,125.1,yes,76.5,no,77.0,2.8,52,DTBench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); LMCA; LongShOT; MMLU-Pro; Mystery game puzzles; OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge
+GLM 4.7,zai-org/GLM-4.7,Z.ai,2025-12,mit,358.3,yes,216.5,no,77.2,2.3,51,ALE-Bench; Chess puzzles; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); OTIS Mock AIME; ProofBench; SWE-bench Verified (maker); SimpleBench; SimpleQA Verified; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge
+Qwen3.5 122B A10B,Qwen/Qwen3.5-122B-A10B,Alibaba,2026-02,apache-2.0,125.1,yes,76.5,no,77.0,2.7,52,DTBench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); LMCA; LongShOT; MMLU-Pro; Mystery game puzzles; OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge
 Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Alibaba,2026-04,apache-2.0,36.0,yes,22.7,no,76.9,2.3,53,"AIME 2026 (maker); DTBench; ExtractBench; FrontierMath, tiers 1 to 3; GPQA Diamond; GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); LMCA; LongShOT; MMLU-Pro (maker); Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Surface Evolver Bench; Terminal-Bench 1; Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML"
 Mistral Medium 3.5 128B,mistralai/Mistral-Medium-3.5-128B,Mistral,2026-03,other,127.7,no,74.9,no,76.5,3.5,54,"ALE-Bench; DTBench; EuroEval, English; EuroEval, all languages; FrontierCode; LEXam hard; LMCA; ProofBench; SWE-bench Verified (maker); Surface Evolver Bench; UGI general knowledge; WeirdML"
 Kimi K2 Thinking,moonshotai/Kimi-K2-Thinking,Moonshot AI,2025-11,other,1026.4,yes,621.2,no,76.1,2.3,55,ALE-Bench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); OTIS Mock AIME; Physical Engineering’s Last Exam; SWE-bench Verified (maker); SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WeirdML
 Qwen3 235B A22B Thinking 2507,Qwen/Qwen3-235B-A22B-Thinking-2507,Alibaba,2025-07,apache-2.0,235.09,yes,142.2,no,76.1,2.6,56,DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; Mystery game puzzles; OTIS Mock AIME; SimpleQA Verified; UGI general knowledge; WeirdML
 MiMo V2 Flash,XiaomiMiMo/MiMo-V2-Flash,Xiaomi,2025-12,mit,309.8,yes,186.8,no,75.8,3.4,57,ALE-Bench; GPQA Diamond; Humanity’s Last Exam (maker); MMLU-Pro (maker); SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge
-Step 3.5 Flash,stepfun-ai/Step-3.5-Flash,StepFun,2026-02,apache-2.0,199.4,yes,119.9,no,75.6,2.8,58,AIME 2026; GPQA Diamond; HMMT 2026; IFBench; MMLU-Pro; SWE-bench Verified; Terminal-Bench 2.0; UGI general knowledge; WildClawBench
-Nemotron 3.5 Super VL 120B A12B,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,NVIDIA,2026-10,other,124.5,yes,72.1,no,75.2,3.5,59,SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index
-MiniMax M2.5,MiniMaxAI/MiniMax-M2.5,MiniMax,2026-02,other,228.7,yes,138.3,no,75.2,2.8,60,ALE-Bench; ARC-AGI 1; ARC-AGI 2; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro; ProofBench; SWE-bench Pro (maker); SWE-bench Verified; Terminal-Bench 1; UGI general knowledge; WildClawBench
-MiniMax M2.1,MiniMaxAI/MiniMax-M2.1,MiniMax,2025-12,other,228.7,yes,138.3,no,75.1,3.0,61,ALE-Bench; GPQA Diamond; Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro; SWE-bench Pro; SWE-bench Verified (maker); SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge
+Step 3.5 Flash,stepfun-ai/Step-3.5-Flash,StepFun,2026-02,apache-2.0,199.4,yes,119.9,no,75.6,2.9,58,AIME 2026; GPQA Diamond; HMMT 2026; IFBench; MMLU-Pro; SWE-bench Verified; Terminal-Bench 2.0; UGI general knowledge; WildClawBench
+MiniMax M2.5,MiniMaxAI/MiniMax-M2.5,MiniMax,2026-02,other,228.7,yes,138.3,no,75.3,2.8,59,ALE-Bench; ARC-AGI 1; ARC-AGI 2; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro; ProofBench; SWE-bench Pro (maker); SWE-bench Verified; Terminal-Bench 1; UGI general knowledge; WildClawBench
+Nemotron 3.5 Super VL 120B A12B,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,NVIDIA,2026-10,other,124.5,yes,72.1,no,75.2,3.4,60,SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4.1; Vals Index
+MiniMax M2.1,MiniMaxAI/MiniMax-M2.1,MiniMax,2025-12,other,228.7,yes,138.3,no,75.2,3.0,61,ALE-Bench; GPQA Diamond; Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro; SWE-bench Pro; SWE-bench Verified (maker); SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge
 Qwen3.5 27B,Qwen/Qwen3.5-27B,Alibaba,2026-02,apache-2.0,27.8,no,16.7,no,75.0,3.0,62,AIME 2026; ALE-Bench; DTBench; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); IFBench (maker); LMCA; LongShOT; MMLU-Pro; OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge; WeirdML
-Ling 2.6 1T,inclusionAI/Ling-2.6-1T,Ant Group,2026-04,mit,1025.4,yes,615.2,yes,74.8,3.9,63,AIME 2026; SWE-bench Verified (maker); Terminal-Bench 2.0
-DeepSeek V3.2,deepseek-ai/DeepSeek-V3.2,DeepSeek,2025-12,mit,685.4,yes,405.4,no,74.7,3.4,64,AIME 2026; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Claw-Eval; DTBench; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); LMCA; MMLU-Pro (maker); SWE-bench Pro; SWE-bench Verified; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WildClawBench
-Laguna M.1,poolside/Laguna-M.1,Poolside,2026-06,apache-2.0,225.8,yes,135.5,yes,74.7,3.7,65,ProofBench; SWE-bench Pro (maker); SWE-bench Verified (maker); Surface Evolver Bench; Terminal-Bench 2.0 (maker)
+Ling 2.6 1T,inclusionAI/Ling-2.6-1T,Ant Group,2026-04,mit,1025.4,yes,615.2,yes,74.8,4.0,63,AIME 2026; SWE-bench Verified (maker); Terminal-Bench 2.0
+DeepSeek V3.2,deepseek-ai/DeepSeek-V3.2,DeepSeek,2025-12,mit,685.4,yes,405.4,no,74.7,3.5,64,AIME 2026; APEX-Agents; ARC-AGI 1; ARC-AGI 2; Claw-Eval; DTBench; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); LMCA; MMLU-Pro (maker); SWE-bench Pro; SWE-bench Verified; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WildClawBench
+Laguna M.1,poolside/Laguna-M.1,Poolside,2026-06,apache-2.0,225.8,yes,135.5,yes,74.7,3.6,65,ProofBench; SWE-bench Pro (maker); SWE-bench Verified (maker); Surface Evolver Bench; Terminal-Bench 2.0 (maker)
 Flint,RecursiveSI/flint,Recursive,2026-10,apache-2.0,39.8,yes,25.1,no,74.4,2.4,66,GPQA Diamond; Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; SWE-bench Verified (maker); SimpleQA Verified; Terminal-Bench 2.1 (maker)
 DeepSeek V3.1 Terminus,deepseek-ai/DeepSeek-V3.1-Terminus,DeepSeek,2025-09,mit,684.5,yes,405.4,no,72.7,4.7,67,ALE-Bench; DTBench; GPQA Diamond; LMCA; UGI general knowledge
 Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Google,2026-03,apache-2.0,25.8,yes,16.9,no,72.4,2.1,68,"ALE-Bench; DTBench; EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench; LMCA; LongShOT; MMLU-Pro (maker); OTIS Mock AIME; OpenWeights Bench; Physical Engineering’s Last Exam; UGI general knowledge; WeirdML"
 Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Alibaba,2026-02,apache-2.0,36.0,yes,22.0,no,72.2,1.7,69,"AIME 2026; ALE-Bench; DTBench; EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); IFBench (maker); LEXam hard; LMCA; LongShOT; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); UGI general knowledge"
-GLM 4.6,zai-org/GLM-4.6,Z.ai,2025-09,mit,356.8,yes,215.6,no,71.8,4.4,70,"ALE-Bench; BFCL, using tools; SWE-bench Pro; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge"
-Qwen3 VL 235B A22B Thinking,Qwen/Qwen3-VL-235B-A22B-Thinking,Alibaba,2025-09,apache-2.0,235.67,yes,142.2,no,71.7,6.1,71,LongShOT; MMLU-Pro (maker); UGI general knowledge
+GLM 4.6,zai-org/GLM-4.6,Z.ai,2025-09,mit,356.8,yes,215.6,no,71.8,4.5,70,"ALE-Bench; BFCL, using tools; SWE-bench Pro; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge"
+Qwen3 VL 235B A22B Thinking,Qwen/Qwen3-VL-235B-A22B-Thinking,Alibaba,2025-09,apache-2.0,235.67,yes,142.2,no,71.7,6.2,71,LongShOT; MMLU-Pro (maker); UGI general knowledge
 DeepSeek V3.1,deepseek-ai/DeepSeek-V3.1,DeepSeek,2025-08,mit,684.5,yes,405.4,no,71.5,4.3,72,DTBench; Fiction.LiveBench; ForecastBench; LMCA; MMLU-Pro; SimpleBench; UGI general knowledge; WeirdML
-gpt-oss 120B,openai/gpt-oss-120b,OpenAI,2025-08,apache-2.0,116.8,yes,63.4,no,70.9,2.4,73,"ALE-Bench; APEX-Agents; Aider Polyglot; DTBench; EuroEval, English; EuroEval, all languages; Fiction.LiveBench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); LEXam hard; LEXam law exams; LEXam law questions; LMCA; MMLU-Pro; Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; Physical Engineering’s Last Exam; SWE-bench Pro; SWE-bench Verified (maker); SimpleBench; Surface Evolver Bench; Terminal-Bench 1; UGI general knowledge; WeirdML"
-Qwen3 Coder 480B A35B,Qwen/Qwen3-Coder-480B-A35B-Instruct,Alibaba,2025-07,apache-2.0,480.2,yes,290.1,no,70.7,4.6,74,ALE-Bench; Physical Engineering’s Last Exam; SWE-bench Pro; Terminal-Bench 1; Terminal-Bench 2.0; WeirdML
-Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Alibaba,2026-01,apache-2.0,79.7,yes,48.5,no,70.6,3.9,75,MMLU-Pro; OpenWeights Bench; SWE-bench Pro; SWE-bench Verified; Terminal-Bench 2.0 (maker); WeirdML
-DeepSeek R1 0528,deepseek-ai/DeepSeek-R1-0528,DeepSeek,2025-05,mit,684.49,yes,404.9,no,70.6,2.5,76,ALE-Bench; ARC-AGI 1; ARC-AGI 2; Aider Polyglot; Fiction.LiveBench; GPQA Diamond; MATH level 5; MMLU-Pro (maker); OTIS Mock AIME; SimpleBench; UGI general knowledge; WeirdML
+gpt-oss 120B,openai/gpt-oss-120b,OpenAI,2025-08,apache-2.0,116.8,yes,63.4,no,70.9,2.3,73,"ALE-Bench; APEX-Agents; Aider Polyglot; DTBench; EuroEval, English; EuroEval, all languages; Fiction.LiveBench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); LEXam hard; LEXam law exams; LEXam law questions; LMCA; MMLU-Pro; Mystery game puzzles; OTIS Mock AIME; OpenWeights Bench; Physical Engineering’s Last Exam; SWE-bench Pro; SWE-bench Verified (maker); SimpleBench; Surface Evolver Bench; Terminal-Bench 1; UGI general knowledge; WeirdML"
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Alibaba,2026-01,apache-2.0,79.7,yes,48.5,no,70.6,3.8,74,MMLU-Pro; OpenWeights Bench; SWE-bench Pro; SWE-bench Verified; Terminal-Bench 2.0 (maker); WeirdML
+Qwen3 Coder 480B A35B,Qwen/Qwen3-Coder-480B-A35B-Instruct,Alibaba,2025-07,apache-2.0,480.2,yes,290.1,no,70.6,4.6,75,ALE-Bench; Physical Engineering’s Last Exam; SWE-bench Pro; Terminal-Bench 1; Terminal-Bench 2.0; WeirdML
+DeepSeek R1 0528,deepseek-ai/DeepSeek-R1-0528,DeepSeek,2025-05,mit,684.49,yes,404.9,no,70.5,2.5,76,ALE-Bench; ARC-AGI 1; ARC-AGI 2; Aider Polyglot; Fiction.LiveBench; GPQA Diamond; MATH level 5; MMLU-Pro (maker); OTIS Mock AIME; SimpleBench; UGI general knowledge; WeirdML
 Kolibri 1,Aleph-Alpha/Kolibri-1,Aleph Alpha,2026-10,apache-2.0,78.1,yes,49.8,no,69.9,3.8,77,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)"
 Kimi K2 0905,moonshotai/Kimi-K2-Instruct-0905,Moonshot AI,2025-09,other,1026.41,yes,621.2,no,69.7,4.9,78,ALE-Bench; Aider Polyglot; Fiction.LiveBench; ForecastBench; UGI general knowledge; WeirdML
-MiniMax M2,MiniMaxAI/MiniMax-M2,MiniMax,2025-10,other,228.7,yes,138.3,no,68.6,4.2,79,Humanity’s Last Exam (maker); MMLU-Pro (maker); Physical Engineering’s Last Exam; SWE-bench Verified (maker); SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge
-Seed OSS 36B,ByteDance-Seed/Seed-OSS-36B-Instruct,ByteDance,2025-08,apache-2.0,36.15,no,21.8,no,68.3,2.6,80,GPQA Diamond; MMLU-Pro; OTIS Mock AIME; UGI general knowledge
-GLM 4.5,zai-org/GLM-4.5,Z.ai,2025-07,mit,358.3,yes,216.5,no,68.1,4.1,81,ALE-Bench; Fiction.LiveBench; MMLU-Pro; SWE-bench Verified; UGI general knowledge; WeirdML
-Qwen3 VL 235B A22B,Qwen/Qwen3-VL-235B-A22B-Instruct,Alibaba,2025-09,apache-2.0,235.67,yes,142.2,no,67.8,8.1,82,LongShOT; UGI general knowledge
-Qwen3 235B A22B 2507,Qwen/Qwen3-235B-A22B-Instruct-2507,Alibaba,2025-07,apache-2.0,235.09,yes,142.2,no,66.8,3.7,83,"ARC-AGI 1; ARC-AGI 2; Aider Polyglot; BFCL, using tools; DTBench; Fiction.LiveBench; LMCA; MMLU-Pro; UGI general knowledge; WeirdML"
-Qwen3 30B A3B Thinking 2507,Qwen/Qwen3-30B-A3B-Thinking-2507,Alibaba,2025-07,apache-2.0,30.53,yes,18.6,no,66.5,2.5,84,AIME 2026; DTBench; GPQA Diamond; HMMT 2026; LMCA; MMLU-Pro; OTIS Mock AIME; UGI general knowledge
-Kimi K2,moonshotai/Kimi-K2-Instruct,Moonshot AI,2025-07,other,1026.41,yes,620.8,no,66.4,4.2,85,Aider Polyglot; Fiction.LiveBench; ForecastBench; MMLU-Pro; SWE-bench Multilingual (maker); SWE-bench Pro; SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WeirdML
+MiniMax M2,MiniMaxAI/MiniMax-M2,MiniMax,2025-10,other,228.7,yes,138.3,no,68.6,4.3,79,Humanity’s Last Exam (maker); MMLU-Pro (maker); Physical Engineering’s Last Exam; SWE-bench Verified (maker); SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge
+Seed OSS 36B,ByteDance-Seed/Seed-OSS-36B-Instruct,ByteDance,2025-08,apache-2.0,36.15,no,21.8,no,68.3,2.7,80,GPQA Diamond; MMLU-Pro; OTIS Mock AIME; UGI general knowledge
+GLM 4.5,zai-org/GLM-4.5,Z.ai,2025-07,mit,358.3,yes,216.5,no,68.2,4.2,81,ALE-Bench; Fiction.LiveBench; MMLU-Pro; SWE-bench Verified; UGI general knowledge; WeirdML
+Qwen3 VL 235B A22B,Qwen/Qwen3-VL-235B-A22B-Instruct,Alibaba,2025-09,apache-2.0,235.67,yes,142.2,no,67.8,8.0,82,LongShOT; UGI general knowledge
+Qwen3 235B A22B 2507,Qwen/Qwen3-235B-A22B-Instruct-2507,Alibaba,2025-07,apache-2.0,235.09,yes,142.2,no,66.8,3.8,83,"ARC-AGI 1; ARC-AGI 2; Aider Polyglot; BFCL, using tools; DTBench; Fiction.LiveBench; LMCA; MMLU-Pro; UGI general knowledge; WeirdML"
+Qwen3 30B A3B Thinking 2507,Qwen/Qwen3-30B-A3B-Thinking-2507,Alibaba,2025-07,apache-2.0,30.53,yes,18.6,no,66.5,2.6,84,AIME 2026; DTBench; GPQA Diamond; HMMT 2026; LMCA; MMLU-Pro; OTIS Mock AIME; UGI general knowledge
+Kimi K2,moonshotai/Kimi-K2-Instruct,Moonshot AI,2025-07,other,1026.41,yes,620.8,no,66.4,4.3,85,Aider Polyglot; Fiction.LiveBench; ForecastBench; MMLU-Pro; SWE-bench Multilingual (maker); SWE-bench Pro; SimpleBench; Terminal-Bench 1; Terminal-Bench 2.0; UGI general knowledge; WeirdML
 Qwen3.5 9B,Qwen/Qwen3.5-9B,Alibaba,2026-02,apache-2.0,9.7,no,5.7,no,66.2,2.8,86,"AIME 2026; DTBench; EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond; GPQA Diamond (maker); HMMT 2026; LMCA; LongShOT; MMLU-Pro (maker); OTIS Mock AIME; OpenWeights Bench; Terminal-Bench 1; UGI general knowledge"
-DeepSeek R1,deepseek-ai/DeepSeek-R1,DeepSeek,2025-01,mit,684.5,yes,404.7,no,65.5,2.6,87,ARC-AGI 1; ARC-AGI 2; Aider Polyglot; BALROG; Fiction.LiveBench; GPQA Diamond; GPQA Diamond (maker); LEXam law exams; LEXam law questions; LiveBench; MATH level 5; MMLU-Pro (maker); OTIS Mock AIME; SimpleBench; UGI general knowledge; WeirdML
-Mistral Small 4 119B (2603),mistralai/Mistral-Small-4-119B-2603,Mistral,2026-01,apache-2.0,119.4,yes,73.8,no,64.8,6.6,88,"EuroEval, English; EuroEval, all languages; GPQA Diamond (maker); UGI general knowledge"
+DeepSeek R1,deepseek-ai/DeepSeek-R1,DeepSeek,2025-01,mit,684.5,yes,404.7,no,65.4,2.6,87,ARC-AGI 1; ARC-AGI 2; Aider Polyglot; BALROG; Fiction.LiveBench; GPQA Diamond; GPQA Diamond (maker); LEXam law exams; LEXam law questions; LiveBench; MATH level 5; MMLU-Pro (maker); OTIS Mock AIME; SimpleBench; UGI general knowledge; WeirdML
+Mistral Small 4 119B (2603),mistralai/Mistral-Small-4-119B-2603,Mistral,2026-01,apache-2.0,119.4,yes,73.8,no,64.9,6.6,88,"EuroEval, English; EuroEval, all languages; GPQA Diamond (maker); UGI general knowledge"
 Qwen3 32B,Qwen/Qwen3-32B,Alibaba,2025-04,apache-2.0,32.8,no,19.8,no,64.1,2.1,89,"Aider Polyglot; BFCL, using tools; DTBench; Fiction.LiveBench; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Gemma 4 12B,google/gemma-4-12B-it,Google,2026-05,apache-2.0,12.0,no,7.1,no,62.6,4.9,90,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
-Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,NVIDIA,2026-03,other,123.6,yes,82.5,no,62.3,4.2,91,AIME 2026; ALE-Bench; Claw-Eval; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); WeirdML
-Qwen3 Next 80B A3B Thinking,Qwen/Qwen3-Next-80B-A3B-Thinking,Alibaba,2025-09,apache-2.0,81.3,yes,48.5,no,62.0,7.3,92,LEXam law exams; LEXam law questions; UGI general knowledge
-Qwen3 235B A22B,Qwen/Qwen3-235B-A22B,Alibaba,2025-04,apache-2.0,235.1,yes,142.2,no,61.9,4.0,93,Aider Polyglot; DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LMCA; MATH level 5; MMLU-Pro; SWE-bench Pro; SimpleBench; WeirdML
+Gemma 4 12B,google/gemma-4-12B-it,Google,2026-05,apache-2.0,12.0,no,7.1,no,62.7,4.8,90,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
+Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,NVIDIA,2026-03,other,123.6,yes,82.5,no,62.4,4.2,91,AIME 2026; ALE-Bench; Claw-Eval; GPQA Diamond (maker); HMMT 2026; Humanity’s Last Exam (maker); MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker); WeirdML
+Qwen3 Next 80B A3B Thinking,Qwen/Qwen3-Next-80B-A3B-Thinking,Alibaba,2025-09,apache-2.0,81.3,yes,48.5,no,62.1,7.3,92,LEXam law exams; LEXam law questions; UGI general knowledge
+Qwen3 235B A22B,Qwen/Qwen3-235B-A22B,Alibaba,2025-04,apache-2.0,235.1,yes,142.2,no,61.9,4.1,93,Aider Polyglot; DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LMCA; MATH level 5; MMLU-Pro; SWE-bench Pro; SimpleBench; WeirdML
 gpt-oss 20B,openai/gpt-oss-20b,OpenAI,2025-08,apache-2.0,20.9,yes,12.1,no,61.4,2.4,94,ALE-Bench; DTBench; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); IFStruct; LEXam law exams; LEXam law questions; LMCA; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 1; UGI general knowledge; WeirdML
-QwQ 32B,Qwen/QwQ-32B,Alibaba,2025-03,apache-2.0,32.8,no,19.9,no,61.3,2.6,95,Aider Polyglot; Fiction.LiveBench; GPQA Diamond; LEXam law exams; LEXam law questions; LiveBench; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
+QwQ 32B,Qwen/QwQ-32B,Alibaba,2025-03,apache-2.0,32.8,no,19.9,no,61.3,2.5,95,Aider Polyglot; Fiction.LiveBench; GPQA Diamond; LEXam law exams; LEXam law questions; LiveBench; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
 Qwen3 14B,Qwen/Qwen3-14B,Alibaba,2025-04,apache-2.0,14.8,no,9.0,no,61.2,2.2,96,"BFCL, using tools; DTBench; Fiction.LiveBench; GPQA Diamond; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
 Qwen3 VL 32B,Qwen/Qwen3-VL-32B-Instruct,Alibaba,2025-10,apache-2.0,33.36,no,19.8,no,60.9,7.7,97,LongShOT; OpenWeights Bench; UGI general knowledge
-GLM 4.5 Air,zai-org/GLM-4.5-Air,Z.ai,2025-07,mit,110.5,yes,73.0,no,60.7,4.4,98,ForecastBench; GPQA Diamond; MMLU-Pro; OpenWeights Bench; SWE-bench Verified; UGI general knowledge
-Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,Alibaba,2025-04,apache-2.0,30.5,yes,18.6,no,60.3,2.9,99,DTBench; Fiction.LiveBench; GPQA Diamond; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML
-Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA,2025-12,other,31.6,yes,24.6,no,60.2,6.1,100,"EuroEval, English; EuroEval, all languages; IFBench (maker); IFStruct; OpenWeights Bench; UGI general knowledge"
+GLM 4.5 Air,zai-org/GLM-4.5-Air,Z.ai,2025-07,mit,110.5,yes,73.0,no,60.8,4.4,98,ForecastBench; GPQA Diamond; MMLU-Pro; OpenWeights Bench; SWE-bench Verified; UGI general knowledge
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,Alibaba,2025-04,apache-2.0,30.5,yes,18.6,no,60.3,3.0,99,DTBench; Fiction.LiveBench; GPQA Diamond; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA,2025-12,other,31.6,yes,24.6,no,60.2,5.9,100,"EuroEval, English; EuroEval, all languages; IFBench (maker); IFStruct; OpenWeights Bench; UGI general knowledge"
 GLM 4.7 Flash,zai-org/GLM-4.7-Flash,Z.ai,2026-01,mit,31.2,yes,18.3,no,60.1,2.7,101,"EuroEval, English; GPQA Diamond; GPQA Diamond (maker); Humanity’s Last Exam (maker); OTIS Mock AIME; OpenWeights Bench; SWE-bench Verified (maker); UGI general knowledge"
-Qwen3 Next 80B A3B,Qwen/Qwen3-Next-80B-A3B-Instruct,Alibaba,2025-09,apache-2.0,81.3,yes,48.5,no,60.0,5.9,102,Fiction.LiveBench; Physical Engineering’s Last Exam; UGI general knowledge
+Qwen3 Next 80B A3B,Qwen/Qwen3-Next-80B-A3B-Instruct,Alibaba,2025-09,apache-2.0,81.3,yes,48.5,no,60.0,6.0,102,Fiction.LiveBench; Physical Engineering’s Last Exam; UGI general knowledge
 DeepSeek V3 0324,deepseek-ai/DeepSeek-V3-0324,DeepSeek,2025-03,mit,684.49,yes,404.4,no,60.0,2.7,103,Aider Polyglot; DTBench; Fiction.LiveBench; GPQA Diamond; LMCA; LiveBench; MATH level 5; MMLU-Pro (maker); OTIS Mock AIME; SimpleBench; UGI general knowledge; WeirdML
 Qwen3 30B A3B (2507),Qwen/Qwen3-30B-A3B-Instruct-2507,Alibaba,2025-07,apache-2.0,30.5,yes,18.6,no,59.4,2.2,104,"BFCL, using tools; DTBench; GPQA Diamond; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Nemotron Cascade 2 30B A3B,nvidia/Nemotron-Cascade-2-30B-A3B,NVIDIA,2026-03,other,31.6,yes,24.7,no,59.3,5.2,105,"AIME 2026 (maker); EuroEval, English; GPQA Diamond (maker); HMMT 2026 (maker); OpenWeights Bench; Terminal-Bench 2.0 (maker)"
-Qwen3.5 4B,Qwen/Qwen3.5-4B,Alibaba,2026-02,apache-2.0,4.7,no,2.7,no,59.1,3.1,106,"EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); IFBench (maker); IFStruct; LongShOT; MMLU-Pro (maker); OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Qwen3 Omni 30B A3B Thinking,Qwen/Qwen3-Omni-30B-A3B-Thinking,Alibaba,2025-09,other,31.72,yes,18.6,no,59.0,8.7,107,LongShOT; UGI general knowledge
-Olmo 3.1 32B,allenai/Olmo-3.1-32B-Instruct,Ai2,2025-12,apache-2.0,32.2,no,19.5,no,58.9,8.3,108,"EuroEval, English; OpenWeights Bench"
+Nemotron Cascade 2 30B A3B,nvidia/Nemotron-Cascade-2-30B-A3B,NVIDIA,2026-03,other,31.6,yes,24.7,no,59.4,5.2,105,"AIME 2026 (maker); EuroEval, English; GPQA Diamond (maker); HMMT 2026 (maker); OpenWeights Bench; Terminal-Bench 2.0 (maker)"
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Alibaba,2026-02,apache-2.0,4.7,no,2.7,no,59.1,3.0,106,"EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); IFBench (maker); IFStruct; LongShOT; MMLU-Pro (maker); OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Qwen3 Omni 30B A3B Thinking,Qwen/Qwen3-Omni-30B-A3B-Thinking,Alibaba,2025-09,other,31.72,yes,18.6,no,59.0,8.6,107,LongShOT; UGI general knowledge
+Olmo 3.1 32B,allenai/Olmo-3.1-32B-Instruct,Ai2,2025-12,apache-2.0,32.2,no,19.5,no,58.8,8.3,108,"EuroEval, English; OpenWeights Bench"
 DeepSeek R1 Distill Llama 70B,deepseek-ai/DeepSeek-R1-Distill-Llama-70B,DeepSeek,2025-01,mit,70.6,no,42.5,no,58.5,2.9,109,GPQA Diamond; LiveBench; MATH level 5; OTIS Mock AIME
-Mistral Large 3 675B (2512),mistralai/Mistral-Large-3-675B-Instruct-2512,Mistral,2025-11,apache-2.0,0.0,no,407.0,no,57.6,5.4,110,"ALE-Bench; DTBench; EuroEval, English; EuroEval, all languages; GPQA Diamond; LMCA; SimpleBench; UGI general knowledge"
-DeepSeek R1 Distill Qwen 32B,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeek,2025-01,mit,32.76,no,19.9,no,57.5,3.1,111,BALROG; GPQA Diamond; LiveBench; OTIS Mock AIME; OpenWeights Bench
-Qwen3 VL 30B A3B,Qwen/Qwen3-VL-30B-A3B-Instruct,Alibaba,2025-09,apache-2.0,31.07,yes,18.6,no,57.2,8.7,112,LongShOT; OpenWeights Bench
+Mistral Large 3 675B (2512),mistralai/Mistral-Large-3-675B-Instruct-2512,Mistral,2025-11,apache-2.0,0.0,no,407.0,no,57.6,5.5,110,"ALE-Bench; DTBench; EuroEval, English; EuroEval, all languages; GPQA Diamond; LMCA; SimpleBench; UGI general knowledge"
+DeepSeek R1 Distill Qwen 32B,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeek,2025-01,mit,32.76,no,19.9,no,57.5,3.0,111,BALROG; GPQA Diamond; LiveBench; OTIS Mock AIME; OpenWeights Bench
+Qwen3 VL 30B A3B,Qwen/Qwen3-VL-30B-A3B-Instruct,Alibaba,2025-09,apache-2.0,31.07,yes,18.6,no,57.2,8.5,112,LongShOT; OpenWeights Bench
 Granite 4.0 H small,ibm-granite/granite-4.0-h-small,IBM,2025-09,apache-2.0,32.2,no,19.6,no,56.3,7.8,113,OpenWeights Bench; UGI general knowledge
 Qwen3 8B,Qwen/Qwen3-8B,Alibaba,2025-04,apache-2.0,8.2,no,5.0,no,56.1,2.3,114,"BFCL, using tools; DTBench; Fiction.LiveBench; GPQA Diamond; IFStruct; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Alibaba,2025-07,apache-2.0,30.5,yes,18.6,no,55.5,7.8,115,OpenWeights Bench; UGI general knowledge
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Alibaba,2025-07,apache-2.0,30.5,yes,18.6,no,55.5,7.9,115,OpenWeights Bench; UGI general knowledge
 Phi-4 Reasoning,microsoft/Phi-4-reasoning,Microsoft,2025-04,mit,14.66,no,9.1,no,55.0,5.9,116,MMLU-Pro; OpenWeights Bench
 Llama 4 Maverick,meta-llama/Llama-4-Maverick-17B-128E-Instruct,Meta,2025-04,other,401.6,yes,242.8,no,54.1,1.8,117,"ALE-Bench; ARC-AGI 1; ARC-AGI 2; Aider Polyglot; BFCL, using tools; DTBench; Fiction.LiveBench; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; MATH level 5; MMLU-Pro; OTIS Mock AIME; Physical Engineering’s Last Exam; SWE-bench Pro; SimpleBench; UGI general knowledge; WeirdML"
-DeepSeek R1 Distill Qwen 14B,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,DeepSeek,2025-01,mit,14.8,no,9.0,no,54.0,3.1,118,GPQA Diamond; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
-Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Mistral,2025-11,apache-2.0,24.0,no,14.3,no,53.7,7.9,119,OpenWeights Bench; UGI general knowledge
-Phi 4 reasoning plus,microsoft/Phi-4-reasoning-plus,Microsoft,2025-04,mit,14.7,no,9.1,no,53.2,5.8,120,MMLU-Pro; OpenWeights Bench
+DeepSeek R1 Distill Qwen 14B,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,DeepSeek,2025-01,mit,14.8,no,9.0,no,54.0,3.0,118,GPQA Diamond; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Mistral,2025-11,apache-2.0,24.0,no,14.3,no,53.6,7.8,119,OpenWeights Bench; UGI general knowledge
+Phi 4 reasoning plus,microsoft/Phi-4-reasoning-plus,Microsoft,2025-04,mit,14.7,no,9.1,no,53.1,5.8,120,MMLU-Pro; OpenWeights Bench
 Qwen3 4B (2507),Qwen/Qwen3-4B-Instruct-2507,Alibaba,2025-08,apache-2.0,4.0,no,2.5,no,52.0,2.5,121,"BFCL, using tools; GPQA Diamond; GPQA Diamond (maker); MMLU-Pro (maker); OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-DeepSeek R1 0528 Qwen3 8B,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,DeepSeek,2025-05,mit,8.2,no,5.0,no,51.7,4.8,122,OTIS Mock AIME; OpenWeights Bench
+DeepSeek R1 0528 Qwen3 8B,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,DeepSeek,2025-05,mit,8.2,no,5.0,no,51.6,4.8,122,OTIS Mock AIME; OpenWeights Bench
 Ministral 3 14B (2512),mistralai/Ministral-3-14B-Instruct-2512,Mistral,2025-10,apache-2.0,13.9,no,8.2,no,50.8,7.4,123,"EuroEval, English; EuroEval, all languages; OpenWeights Bench; UGI general knowledge"
 DeepSeek V3,deepseek-ai/DeepSeek-V3,DeepSeek,2024-12,,684.5,yes,404.4,no,50.7,2.8,124,Aider Polyglot; DTBench; ForecastBench; GPQA Diamond; GSM8K (maker); LEXam law exams; LEXam law questions; LMCA; LiveBench; MATH level 5; MMLU-Pro (maker); OTIS Mock AIME; SimpleBench; UGI general knowledge
-Olmo 3.1 32B Think,allenai/Olmo-3.1-32B-Think,Ai2,2025-12,apache-2.0,32.2,no,19.5,no,50.6,6.6,125,"EuroEval, English; GPQA Diamond; LEXam hard"
+Olmo 3.1 32B Think,allenai/Olmo-3.1-32B-Think,Ai2,2025-12,apache-2.0,32.2,no,19.5,no,50.7,6.6,125,"EuroEval, English; GPQA Diamond; LEXam hard"
 Mistral Small 3.2 24B (2506),mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral,2025-06,apache-2.0,24.0,no,14.3,no,50.4,3.3,126,"EuroEval, English; EuroEval, all languages; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-LFM2 24B A2B,LiquidAI/LFM2-24B-A2B,Liquid AI,2026-02,other,23.8,yes,14.4,no,49.9,7.7,127,OpenWeights Bench; UGI general knowledge
+LFM2 24B A2B,LiquidAI/LFM2-24B-A2B,Liquid AI,2026-02,other,23.8,yes,14.4,no,49.9,7.8,127,OpenWeights Bench; UGI general knowledge
 Qwen3 VL 8B,Qwen/Qwen3-VL-8B-Instruct,Alibaba,2025-10,apache-2.0,8.77,no,5.0,no,49.5,7.5,128,LongShOT; OpenWeights Bench; UGI general knowledge
-Qwen2.5 VL 72B,Qwen/Qwen2.5-VL-72B-Instruct,Alibaba,2025-01,other,73.41,no,47.4,no,48.9,5.8,129,LongShOT; MMLU-Pro; UGI general knowledge
+Qwen2.5 VL 72B,Qwen/Qwen2.5-VL-72B-Instruct,Alibaba,2025-01,other,73.41,no,47.4,no,48.9,5.7,129,LongShOT; MMLU-Pro; UGI general knowledge
 Magistral Small 24B 2509,mistralai/Magistral-Small-2509,Mistral,2025-09,apache-2.0,24.01,no,14.3,no,48.6,3.3,130,DTBench; GPQA Diamond; OTIS Mock AIME; UGI general knowledge
 DeepSeek V2.5,deepseek-ai/DeepSeek-V2.5,DeepSeek,2024-09,other,235.7,yes,142.5,no,48.5,5.0,131,Aider Polyglot; MMLU-Pro
-Mistral Small 3.1 24B,mistralai/Mistral-Small-3.1-24B-Instruct-2503,Mistral,2025-03,apache-2.0,24.01,no,14.3,no,48.3,5.7,132,MMLU-Pro; OpenWeights Bench
+Mistral Small 3.1 24B,mistralai/Mistral-Small-3.1-24B-Instruct-2503,Mistral,2025-03,apache-2.0,24.01,no,14.3,no,48.3,5.8,132,MMLU-Pro; OpenWeights Bench
 grok 2,xai-org/grok-2,xAI,2025-08,,0.0,no,164.1,no,47.6,2.9,133,DTBench; GPQA Diamond; LiveBench; MATH level 5; OTIS Mock AIME; SimpleBench; WeirdML
-Ministral 3 14B Reasoning (2512),mistralai/Ministral-3-14B-Reasoning-2512,Mistral,2025-10,apache-2.0,13.9,no,8.2,no,47.4,8.1,134,"EuroEval, English; EuroEval, all languages; UGI general knowledge"
-Llama 3.1 405B,meta-llama/Llama-3.1-405B-Instruct,Meta,2024-07,llama3.1,405.9,no,243.5,yes,47.4,2.6,135,DTBench; ForecastBench; GPQA Diamond; LEXam law exams; LEXam law questions; MATH level 5; MMLU-Pro; OTIS Mock AIME; SWE-bench Pro; SimpleBench; UGI general knowledge; WeirdML
-Qwen2.5 VL 32B,Qwen/Qwen2.5-VL-32B-Instruct,Alibaba,2025-03,apache-2.0,33.45,no,19.9,no,46.8,7.3,136,LongShOT; OpenWeights Bench; UGI general knowledge
-Phi 4,microsoft/phi-4,Microsoft,2024-12,mit,14.7,no,9.1,no,46.0,1.8,137,"BALROG; BFCL, using tools; GPQA Diamond; LEXam law exams; LEXam law questions; LiveBench; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Ministral 3 14B Reasoning (2512),mistralai/Ministral-3-14B-Reasoning-2512,Mistral,2025-10,apache-2.0,13.9,no,8.2,no,47.4,8.0,134,"EuroEval, English; EuroEval, all languages; UGI general knowledge"
+Llama 3.1 405B,meta-llama/Llama-3.1-405B-Instruct,Meta,2024-07,llama3.1,405.9,no,243.5,yes,47.4,2.5,135,DTBench; ForecastBench; GPQA Diamond; LEXam law exams; LEXam law questions; MATH level 5; MMLU-Pro; OTIS Mock AIME; SWE-bench Pro; SimpleBench; UGI general knowledge; WeirdML
+Qwen2.5 VL 32B,Qwen/Qwen2.5-VL-32B-Instruct,Alibaba,2025-03,apache-2.0,33.45,no,19.9,no,46.8,7.4,136,LongShOT; OpenWeights Bench; UGI general knowledge
+Phi 4,microsoft/phi-4,Microsoft,2024-12,mit,14.7,no,9.1,no,45.9,1.9,137,"BALROG; BFCL, using tools; GPQA Diamond; LEXam law exams; LEXam law questions; LiveBench; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
 Gemma 3 27B,google/gemma-3-27b-it,Google,2025-03,gemma,27.4,no,16.5,no,45.6,2.2,138,"Aider Polyglot; BFCL, using tools; DTBench; EuroEval, English; Fiction.LiveBench; GPQA Diamond; LMCA; LiveBench; LongShOT; MATH level 5; OTIS Mock AIME; OpenWeights Bench; SWE-bench Pro; UGI general knowledge"
 Command A 111B,CohereLabs/c4ai-command-a-03-2025,Cohere,2025-03,cc-by-nc-4.0,111.06,no,67.1,no,45.6,4.8,139,Aider Polyglot; DTBench; GPQA Diamond; LMCA; UGI general knowledge
-Ministral 3 8B (2512),mistralai/Ministral-3-8B-Instruct-2512,Mistral,2025-10,apache-2.0,8.9,no,5.2,no,45.5,7.2,140,"EuroEval, English; EuroEval, all languages; OpenWeights Bench; UGI general knowledge"
+Ministral 3 8B (2512),mistralai/Ministral-3-8B-Instruct-2512,Mistral,2025-10,apache-2.0,8.9,no,5.2,no,45.4,7.2,140,"EuroEval, English; EuroEval, all languages; OpenWeights Bench; UGI general knowledge"
 Qwen2.5 Coder 32B,Qwen/Qwen2.5-Coder-32B-Instruct,Alibaba,2024-11,apache-2.0,32.8,no,19.9,no,45.4,5.0,141,Aider Polyglot; LiveBench; OpenWeights Bench
-Llama 4 Scout,meta-llama/Llama-4-Scout-17B-16E-Instruct,Meta,2025-04,other,108.6,yes,65.4,no,45.3,1.9,142,"ARC-AGI 1; ARC-AGI 2; BFCL, using tools; DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LMCA; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Qwen2.5 72B,Qwen/Qwen2.5-72B-Instruct,Alibaba,2024-09,other,72.7,no,47.4,no,44.6,2.9,143,BALROG; DTBench; ForecastBench; GPQA Diamond; LMCA; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML
+Llama 4 Scout,meta-llama/Llama-4-Scout-17B-16E-Instruct,Meta,2025-04,other,108.6,yes,65.4,no,45.3,1.8,142,"ARC-AGI 1; ARC-AGI 2; BFCL, using tools; DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LMCA; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Gemma 4 E4B,google/gemma-4-E4B-it,Google,2026-03,apache-2.0,8.0,"no, but it reads only part of its file for each word",5.0,no,44.7,4.3,143,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); IFBench; IFStruct; LongShOT; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
 EXAONE 4.0 32B,LGAI-EXAONE/EXAONE-4.0-32B,LG,2025-07,other,32.0,no,19.3,no,44.6,7.8,144,"EuroEval, English; EuroEval, all languages; UGI general knowledge"
-Gemma 4 E4B,google/gemma-4-E4B-it,Google,2026-03,apache-2.0,8.0,"no, but it reads only part of its file for each word",5.0,no,44.5,4.5,145,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); IFBench; IFStruct; LongShOT; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
-Ministral 3 8B Reasoning (2512),mistralai/Ministral-3-8B-Reasoning-2512,Mistral,2025-10,apache-2.0,8.9,no,5.2,no,43.5,7.7,146,"EuroEval, English; EuroEval, all languages; UGI general knowledge"
-Granite 4.1 8B,ibm-granite/granite-4.1-8b,IBM,2026-04,apache-2.0,8.8,no,5.3,no,43.5,5.3,147,"EuroEval, English; GPQA Diamond (maker); GSM8K (maker); IFStruct; MMLU-Pro (maker); OpenWeights Bench"
-Qwen3 4B,Qwen/Qwen3-4B,Alibaba,2025-04,apache-2.0,4.0,no,2.5,no,43.4,4.7,148,GPQA Diamond; OpenWeights Bench; UGI general knowledge
-Mistral Small 24B (2501),mistralai/Mistral-Small-24B-Instruct-2501,Mistral,2025-01,apache-2.0,23.6,no,14.3,no,43.2,2.7,149,GPQA Diamond; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
-Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Meta,2024-11,llama3.3,70.6,no,42.5,no,43.0,1.8,150,"BALROG; BFCL, using tools; DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LEXam hard; LEXam law exams; LEXam law questions; LMCA; LiveBench; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; SimpleBench; UGI general knowledge; WeirdML"
-GLM 4.6V Flash,zai-org/GLM-4.6V-Flash,Z.ai,2025-12,mit,10.29,no,6.2,no,42.9,8.4,151,ExtractBench; LongShOT
+Qwen2.5 72B,Qwen/Qwen2.5-72B-Instruct,Alibaba,2024-09,other,72.7,no,47.4,no,44.5,2.9,145,BALROG; DTBench; ForecastBench; GPQA Diamond; LMCA; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML
+Granite 4.1 8B,ibm-granite/granite-4.1-8b,IBM,2026-04,apache-2.0,8.8,no,5.3,no,43.7,5.3,146,"EuroEval, English; GPQA Diamond (maker); GSM8K (maker); IFStruct; MMLU-Pro (maker); OpenWeights Bench"
+Ministral 3 8B Reasoning (2512),mistralai/Ministral-3-8B-Reasoning-2512,Mistral,2025-10,apache-2.0,8.9,no,5.2,no,43.4,7.7,147,"EuroEval, English; EuroEval, all languages; UGI general knowledge"
+Qwen3 4B,Qwen/Qwen3-4B,Alibaba,2025-04,apache-2.0,4.0,no,2.5,no,43.3,4.6,148,GPQA Diamond; OpenWeights Bench; UGI general knowledge
+Mistral Small 24B (2501),mistralai/Mistral-Small-24B-Instruct-2501,Mistral,2025-01,apache-2.0,23.6,no,14.3,no,43.1,2.7,149,GPQA Diamond; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
+Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Meta,2024-11,llama3.3,70.6,no,42.5,no,42.9,1.9,150,"BALROG; BFCL, using tools; DTBench; Fiction.LiveBench; ForecastBench; GPQA Diamond; LEXam hard; LEXam law exams; LEXam law questions; LMCA; LiveBench; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; SimpleBench; UGI general knowledge; WeirdML"
+GLM 4.6V Flash,zai-org/GLM-4.6V-Flash,Z.ai,2025-12,mit,10.29,no,6.2,no,42.8,8.5,151,ExtractBench; LongShOT
 Qwen2.5 32B,Qwen/Qwen2.5-32B-Instruct,Alibaba,2024-09,apache-2.0,32.8,no,19.9,no,42.7,3.1,152,GPQA Diamond; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
-Apertus v1.5 70B,swiss-ai/Apertus-v1.5-70B,Swiss AI,2026-07,apache-2.0,72.0,no,43.2,yes,41.8,4.7,153,"EuroEval, English; EuroEval, all languages; IFBench; LEXam hard; MMLU-Pro"
-Gemma 3n E4B,google/gemma-3n-E4B-it,Google,2025-06,gemma,7.8,no,4.5,no,41.5,7.4,154,"EuroEval, English; OpenWeights Bench"
+Apertus v1.5 70B,swiss-ai/Apertus-v1.5-70B,Swiss AI,2026-07,apache-2.0,72.0,no,43.2,yes,41.8,4.8,153,"EuroEval, English; EuroEval, all languages; IFBench; LEXam hard; MMLU-Pro"
+Gemma 3n E4B,google/gemma-3n-E4B-it,Google,2025-06,gemma,7.8,no,4.5,no,41.4,7.4,154,"EuroEval, English; OpenWeights Bench"
 Qwen2 72B,Qwen/Qwen2-72B-Instruct,Alibaba,2024-05,other,72.71,no,47.4,no,41.3,3.4,155,GPQA Diamond; MATH level 5; MMLU-Pro; WeirdML
 Llama 3.1 70B,meta-llama/Llama-3.1-70B-Instruct,Meta,2024-07,llama3.1,70.6,no,42.5,no,40.9,2.5,156,"BALROG; DTBench; EuroEval, English; GPQA Diamond; LMCA; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML"
-Nemotron Nano 9B v2,nvidia/NVIDIA-Nemotron-Nano-9B-v2,NVIDIA,2025-08,other,8.9,no,6.5,no,40.6,6.2,157,Fiction.LiveBench; OpenWeights Bench; UGI general knowledge
-Llama 3.1 Nemotron Ultra 253B v1,nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,NVIDIA,2025-04,other,253.4,no,150.9,no,40.6,6.2,158,"BFCL, using tools; UGI general knowledge"
-InternVL3.5 8B,OpenGVLab/InternVL3_5-8B,Shanghai AI Lab,2025-08,apache-2.0,8.53,no,5.0,no,40.5,8.1,159,ExtractBench; LongShOT
+Llama 3.1 Nemotron Ultra 253B v1,nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,NVIDIA,2025-04,other,253.4,no,150.9,no,40.7,6.3,157,"BFCL, using tools; UGI general knowledge"
+Nemotron Nano 9B v2,nvidia/NVIDIA-Nemotron-Nano-9B-v2,NVIDIA,2025-08,other,8.9,no,6.5,no,40.5,6.1,158,Fiction.LiveBench; OpenWeights Bench; UGI general knowledge
+InternVL3.5 8B,OpenGVLab/InternVL3_5-8B,Shanghai AI Lab,2025-08,apache-2.0,8.53,no,5.0,no,40.5,8.2,159,ExtractBench; LongShOT
 Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Alibaba,2024-09,apache-2.0,14.8,no,9.0,no,40.2,6.9,160,OpenWeights Bench; UGI general knowledge
-Gemma 3 12B,google/gemma-3-12b-it,Google,2025-03,gemma,12.2,no,7.3,no,39.7,2.5,161,"BFCL, using tools; DTBench; EuroEval, English; EuroEval, all languages; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; LongShOT; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Nemotron 3 Nano 4B,nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,NVIDIA,2026-03,other,4.0,no,2.9,no,38.9,7.1,162,"EuroEval, English; EuroEval, all languages; OpenWeights Bench"
-Qwen3 VL 4B,Qwen/Qwen3-VL-4B-Instruct,Alibaba,2025-10,apache-2.0,4.44,no,2.5,no,38.5,6.7,163,LongShOT; OpenWeights Bench; UGI general knowledge
-Qwen3 4B Thinking (2507),Qwen/Qwen3-4B-Thinking-2507,Alibaba,2025-08,apache-2.0,4.0,no,2.5,no,38.4,4.6,164,"AIME 2026; EuroEval, English; EuroEval, all languages; GPQA Diamond (maker); HMMT 2026; OpenWeights Bench; UGI general knowledge"
-DeepSeek R1 Distill Qwen 1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,DeepSeek,2025-01,mit,1.8,no,1.1,no,37.2,3.4,165,GPQA Diamond; OTIS Mock AIME
-Ministral 3 3B (2512),mistralai/Ministral-3-3B-Instruct-2512,Mistral,2025-10,apache-2.0,3.8,no,2.1,no,37.1,6.9,166,"EuroEval, English; EuroEval, all languages; OpenWeights Bench"
-Llama 3 70B,meta-llama/Meta-Llama-3-70B-Instruct,Meta,2024-04,llama3,70.6,no,42.5,no,36.8,2.5,167,DTBench; ForecastBench; GPQA Diamond; MATH level 5; MMLU-Pro; OTIS Mock AIME
-Granite 4.0 H tiny,ibm-granite/granite-4.0-h-tiny,IBM,2025-09,apache-2.0,6.9,yes,4.2,no,36.2,6.2,168,IFStruct; OpenWeights Bench
-Ling mini 2.0,inclusionAI/Ling-mini-2.0,Ant Group,2025-09,mit,16.3,yes,9.9,no,35.9,7.9,169,"EuroEval, English; EuroEval, all languages"
-Qwen3 1.7B,Qwen/Qwen3-1.7B,Alibaba,2025-04,apache-2.0,2.0,no,1.1,no,35.7,2.6,170,"BFCL, using tools; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Apertus v1.5 8B,swiss-ai/Apertus-v1.5-8B,Swiss AI,2026-07,apache-2.0,8.9,no,5.3,yes,35.5,4.0,171,"EuroEval, English; EuroEval, all languages; IFBench; MMLU-Pro"
-Gemma 4 E2B,google/gemma-4-E2B-it,Google,2026-03,apache-2.0,5.1,"no, but it reads only part of its file for each word",3.1,no,35.0,3.6,172,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); IFBench; IFStruct; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
-LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Liquid AI,2026-05,other,8.5,yes,5.2,no,35.0,5.3,173,"AIME 2026 (maker); EuroEval, English; LEXam hard; OpenWeights Bench"
-Command R+ 104B (August 2024),CohereLabs/c4ai-command-r-plus-08-2024,Cohere,2024-08,cc-by-nc-4.0,103.81,no,62.8,no,34.8,3.9,174,DTBench; GPQA Diamond; LMCA; LiveBench; SimpleBench; UGI general knowledge
-Granite 4.0 H micro,ibm-granite/granite-4.0-h-micro,IBM,2025-09,apache-2.0,3.2,no,1.9,no,34.6,6.5,175,"EuroEval, English; OpenWeights Bench"
+Gemma 3 12B,google/gemma-3-12b-it,Google,2025-03,gemma,12.2,no,7.3,no,39.6,2.5,161,"BFCL, using tools; DTBench; EuroEval, English; EuroEval, all languages; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; LongShOT; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Nemotron 3 Nano 4B,nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,NVIDIA,2026-03,other,4.0,no,2.9,no,38.8,7.0,162,"EuroEval, English; EuroEval, all languages; OpenWeights Bench"
+Qwen3 4B Thinking (2507),Qwen/Qwen3-4B-Thinking-2507,Alibaba,2025-08,apache-2.0,4.0,no,2.5,no,38.4,4.7,163,"AIME 2026; EuroEval, English; EuroEval, all languages; GPQA Diamond (maker); HMMT 2026; OpenWeights Bench; UGI general knowledge"
+Qwen3 VL 4B,Qwen/Qwen3-VL-4B-Instruct,Alibaba,2025-10,apache-2.0,4.44,no,2.5,no,38.4,6.6,164,LongShOT; OpenWeights Bench; UGI general knowledge
+OLMo 3 7B,allenai/Olmo-3-7B-Instruct,Ai2,2025-11,apache-2.0,7.3,no,4.5,no,38.1,6.4,165,"EuroEval, English; OpenWeights Bench; UGI general knowledge"
+DeepSeek R1 Distill Qwen 1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,DeepSeek,2025-01,mit,1.8,no,1.1,no,37.1,3.4,166,GPQA Diamond; OTIS Mock AIME
+Ministral 3 3B (2512),mistralai/Ministral-3-3B-Instruct-2512,Mistral,2025-10,apache-2.0,3.8,no,2.1,no,37.0,6.9,167,"EuroEval, English; EuroEval, all languages; OpenWeights Bench"
+Llama 3 70B,meta-llama/Meta-Llama-3-70B-Instruct,Meta,2024-04,llama3,70.6,no,42.5,no,36.8,2.5,168,DTBench; ForecastBench; GPQA Diamond; MATH level 5; MMLU-Pro; OTIS Mock AIME
+Granite 4.0 H tiny,ibm-granite/granite-4.0-h-tiny,IBM,2025-09,apache-2.0,6.9,yes,4.2,no,36.2,6.2,169,IFStruct; OpenWeights Bench
+Ling mini 2.0,inclusionAI/Ling-mini-2.0,Ant Group,2025-09,mit,16.3,yes,9.9,no,35.9,7.9,170,"EuroEval, English; EuroEval, all languages"
+Qwen3 1.7B,Qwen/Qwen3-1.7B,Alibaba,2025-04,apache-2.0,2.0,no,1.1,no,35.7,2.6,171,"BFCL, using tools; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Apertus v1.5 8B,swiss-ai/Apertus-v1.5-8B,Swiss AI,2026-07,apache-2.0,8.9,no,5.3,yes,35.5,3.9,172,"EuroEval, English; EuroEval, all languages; IFBench; MMLU-Pro"
+Gemma 4 E2B,google/gemma-4-E2B-it,Google,2026-03,apache-2.0,5.1,"no, but it reads only part of its file for each word",3.1,no,35.2,3.6,173,"AIME 2026 (maker); EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond (maker); IFBench; IFStruct; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Liquid AI,2026-05,other,8.5,yes,5.2,no,35.0,5.3,174,"AIME 2026 (maker); EuroEval, English; LEXam hard; OpenWeights Bench"
+Command R+ 104B (August 2024),CohereLabs/c4ai-command-r-plus-08-2024,Cohere,2024-08,cc-by-nc-4.0,103.81,no,62.8,no,34.8,3.9,175,DTBench; GPQA Diamond; LMCA; LiveBench; SimpleBench; UGI general knowledge
 Mixtral 8x22B v0.1,mistralai/Mixtral-8x22B-Instruct-v0.1,Mistral,2024-04,apache-2.0,140.6,yes,85.6,no,34.6,4.7,176,DTBench; ForecastBench; UGI general knowledge; WeirdML
-Gemma 2 27B,google/gemma-2-27b-it,Google,2024-06,gemma,27.2,no,16.6,no,34.4,2.8,177,DTBench; GPQA Diamond; LMCA; LiveBench; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
-Granite 4.1 3B,ibm-granite/granite-4.1-3b,IBM,2026-04,apache-2.0,3.4,no,2.1,no,33.8,4.6,178,"EuroEval, English; GPQA Diamond (maker); GSM8K (maker); MMLU-Pro (maker); OpenWeights Bench"
-Yi 1.5 34B,01-ai/Yi-1.5-34B-Chat,01.AI,2024-05,apache-2.0,34.4,no,20.7,no,33.7,2.8,179,GPQA Diamond; MATH level 5; MMLU-Pro; OpenWeights Bench
-Qwen2.5 VL 7B,Qwen/Qwen2.5-VL-7B-Instruct,Alibaba,2025-01,apache-2.0,8.29,no,4.7,no,33.5,6.8,180,LongShOT; OpenWeights Bench
-Qwen3.5 2B,Qwen/Qwen3.5-2B,Alibaba,2026-02,apache-2.0,2.3,no,1.3,no,33.3,3.4,181,"EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond; IFBench (maker); IFStruct; LongShOT; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
-Phi 4 mini,microsoft/Phi-4-mini-instruct,Microsoft,2025-02,mit,3.8,no,2.5,no,33.2,4.3,182,MMLU-Pro; OpenWeights Bench
-Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Alibaba,2024-09,apache-2.0,7.6,no,4.7,no,32.0,5.9,183,OpenWeights Bench; UGI general knowledge
-Aya Expanse 32B,CohereLabs/aya-expanse-32b,Cohere,2024-10,cc-by-nc-4.0,32.3,no,19.8,no,32.0,4.1,184,MMLU-Pro; OpenWeights Bench
-Apertus 8B,swiss-ai/Apertus-8B-Instruct-2509,Swiss AI,2025-08,apache-2.0,8.05,no,5.1,no,31.9,5.7,185,LEXam law exams; OpenWeights Bench
-Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Alibaba,2024-09,apache-2.0,7.6,no,4.7,no,31.6,2.9,186,BALROG; DTBench; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
-Command R 32B (August 2024),CohereLabs/c4ai-command-r-08-2024,Cohere,2024-08,cc-by-nc-4.0,32.3,no,19.8,no,31.4,3.7,187,DTBench; GPQA Diamond; LMCA; LiveBench; OpenWeights Bench; UGI general knowledge
-EXAONE 3.5 7.8B,LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct,LG,2024-12,other,7.82,no,4.8,no,30.9,4.0,188,MMLU-Pro; OpenWeights Bench
-Mistral Nemo 12B,mistralai/Mistral-Nemo-Instruct-2407,Mistral,2024-07,apache-2.0,12.25,no,7.5,no,30.4,2.6,189,BALROG; DTBench; GPQA Diamond; MATH level 5; MMLU-Pro; OpenWeights Bench; UGI general knowledge
-Mixtral 8x7B v0.1,mistralai/Mixtral-8x7B-Instruct-v0.1,Mistral,2023-12,apache-2.0,46.7,yes,28.4,no,29.6,2.5,190,DTBench; ForecastBench; GPQA Diamond; MATH level 5; MMLU-Pro; OpenWeights Bench; UGI general knowledge
-Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Meta,2024-07,llama3.1,8.0,no,4.9,no,29.4,2.2,191,"BALROG; BFCL, using tools; DTBench; EuroEval, English; EuroEval, all languages; GPQA Diamond; GPQA Diamond (maker); GSM8K (maker); LEXam law exams; LEXam law questions; LMCA; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML"
-Gemma 2 9B,google/gemma-2-9b-it,Google,2024-06,gemma,9.2,no,5.8,no,29.4,2.7,192,GPQA Diamond; LEXam law exams; LEXam law questions; LiveBench; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
-Granite 3.1 8B,ibm-granite/granite-3.1-8b-instruct,IBM,2024-12,apache-2.0,8.2,no,4.9,no,29.3,3.0,193,"BFCL, using tools; MMLU-Pro; OpenWeights Bench"
-Gemma 3 4B,google/gemma-3-4b-it,Google,2025-02,gemma,4.3,no,2.5,no,29.0,2.4,194,"BFCL, using tools; DTBench; EuroEval, English; GPQA Diamond; LMCA; LongShOT; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Granite 4.0 H micro,ibm-granite/granite-4.0-h-micro,IBM,2025-09,apache-2.0,3.2,no,1.9,no,34.5,6.6,177,"EuroEval, English; OpenWeights Bench"
+Gemma 2 27B,google/gemma-2-27b-it,Google,2024-06,gemma,27.2,no,16.6,no,34.4,2.8,178,DTBench; GPQA Diamond; LMCA; LiveBench; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
+Granite 4.1 3B,ibm-granite/granite-4.1-3b,IBM,2026-04,apache-2.0,3.4,no,2.1,no,34.1,4.8,179,"EuroEval, English; GPQA Diamond (maker); GSM8K (maker); MMLU-Pro (maker); OpenWeights Bench"
+Yi 1.5 34B,01-ai/Yi-1.5-34B-Chat,01.AI,2024-05,apache-2.0,34.4,no,20.7,no,33.7,2.9,180,GPQA Diamond; MATH level 5; MMLU-Pro; OpenWeights Bench
+Qwen3.5 2B,Qwen/Qwen3.5-2B,Alibaba,2026-02,apache-2.0,2.3,no,1.3,no,33.5,3.4,181,"EuroEval, English; EuroEval, all languages; ExtractBench; GPQA Diamond; IFBench (maker); IFStruct; LongShOT; MMLU-Pro (maker); OpenWeights Bench; UGI general knowledge"
+Qwen2.5 VL 7B,Qwen/Qwen2.5-VL-7B-Instruct,Alibaba,2025-01,apache-2.0,8.29,no,4.7,no,33.5,6.6,182,LongShOT; OpenWeights Bench
+Phi 4 mini,microsoft/Phi-4-mini-instruct,Microsoft,2025-02,mit,3.8,no,2.5,no,33.1,4.2,183,MMLU-Pro; OpenWeights Bench
+Qwen2.5 Coder 7B,Qwen/Qwen2.5-Coder-7B-Instruct,Alibaba,2024-09,apache-2.0,7.6,no,4.7,no,32.0,5.9,184,OpenWeights Bench; UGI general knowledge
+Aya Expanse 32B,CohereLabs/aya-expanse-32b,Cohere,2024-10,cc-by-nc-4.0,32.3,no,19.8,no,32.0,4.2,185,MMLU-Pro; OpenWeights Bench
+Apertus 8B,swiss-ai/Apertus-8B-Instruct-2509,Swiss AI,2025-08,apache-2.0,8.05,no,5.1,no,31.8,5.7,186,LEXam law exams; OpenWeights Bench
+Qwen2.5 7B,Qwen/Qwen2.5-7B-Instruct,Alibaba,2024-09,apache-2.0,7.6,no,4.7,no,31.6,2.9,187,BALROG; DTBench; GPQA Diamond; LEXam law exams; LEXam law questions; LMCA; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
+Command R 32B (August 2024),CohereLabs/c4ai-command-r-08-2024,Cohere,2024-08,cc-by-nc-4.0,32.3,no,19.8,no,31.3,3.7,188,DTBench; GPQA Diamond; LMCA; LiveBench; OpenWeights Bench; UGI general knowledge
+EXAONE 3.5 7.8B,LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct,LG,2024-12,other,7.82,no,4.8,no,30.8,4.1,189,MMLU-Pro; OpenWeights Bench
+Mistral Nemo 12B,mistralai/Mistral-Nemo-Instruct-2407,Mistral,2024-07,apache-2.0,12.25,no,7.5,no,30.3,2.6,190,BALROG; DTBench; GPQA Diamond; MATH level 5; MMLU-Pro; OpenWeights Bench; UGI general knowledge
+Mixtral 8x7B v0.1,mistralai/Mixtral-8x7B-Instruct-v0.1,Mistral,2023-12,apache-2.0,46.7,yes,28.4,no,29.5,2.6,191,DTBench; ForecastBench; GPQA Diamond; MATH level 5; MMLU-Pro; OpenWeights Bench; UGI general knowledge
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Meta,2024-07,llama3.1,8.0,no,4.9,no,29.4,2.3,192,"BALROG; BFCL, using tools; DTBench; EuroEval, English; EuroEval, all languages; GPQA Diamond; GPQA Diamond (maker); GSM8K (maker); LEXam law exams; LEXam law questions; LMCA; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge; WeirdML"
+Gemma 2 9B,google/gemma-2-9b-it,Google,2024-06,gemma,9.2,no,5.8,no,29.3,2.7,193,GPQA Diamond; LEXam law exams; LEXam law questions; LiveBench; MATH level 5; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge
+Granite 3.1 8B,ibm-granite/granite-3.1-8b-instruct,IBM,2024-12,apache-2.0,8.2,no,4.9,no,29.3,3.0,194,"BFCL, using tools; MMLU-Pro; OpenWeights Bench"
 Qwen2 7B,Qwen/Qwen2-7B-Instruct,Alibaba,2024-06,apache-2.0,7.6,no,4.7,no,29.0,3.7,195,MMLU-Pro; OpenWeights Bench
-Command R7B,CohereLabs/c4ai-command-r7b-12-2024,Cohere,2024-12,cc-by-nc-4.0,8.03,no,5.1,no,28.0,4.4,196,GPQA Diamond; OpenWeights Bench
-DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,DeepSeek,2024-06,other,15.7,yes,10.4,no,27.9,3.7,197,MMLU-Pro; OpenWeights Bench
-Qwen3 VL 2B,Qwen/Qwen3-VL-2B-Instruct,Alibaba,2025-10,apache-2.0,2.13,no,1.1,no,27.8,5.3,198,LongShOT; OpenWeights Bench; UGI general knowledge
-Phi 3.5 mini,microsoft/Phi-3.5-mini-instruct,Microsoft,2024-08,mit,3.8,no,2.4,no,27.7,3.5,199,MMLU-Pro; OpenWeights Bench
-Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Meta,2024-09,llama3.2,3.2,no,2.0,no,27.0,3.6,200,"BALROG; BFCL, using tools; EuroEval, English; EuroEval, all languages; OpenWeights Bench; UGI general knowledge"
-Llama 3 8B,meta-llama/Meta-Llama-3-8B-Instruct,Meta,2024-04,llama3,8.0,no,4.9,no,26.7,2.2,201,"DTBench; EuroEval, English; EuroEval, all languages; ForecastBench; GPQA Diamond; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench"
-Qwen2.5 VL 3B,Qwen/Qwen2.5-VL-3B-Instruct,Alibaba,2025-01,other,3.75,no,1.9,no,26.2,5.1,202,OpenWeights Bench; UGI general knowledge
-Phi 3 mini 4k,microsoft/Phi-3-mini-4k-instruct,Microsoft,2024-04,mit,3.8,no,2.4,no,25.7,2.8,203,GSM8K (maker); LiveBench; MMLU-Pro; OpenWeights Bench
-Ministral 8B (2410),mistralai/Ministral-8B-Instruct-2410,Mistral,2024-10,other,8.0,no,4.9,no,25.6,2.0,204,"BFCL, using tools; DTBench; GPQA Diamond; LEXam law exams; LEXam law questions; MATH level 5; MMLU-Pro"
-Phi 3 mini 128k,microsoft/Phi-3-mini-128k-instruct,Microsoft,2024-04,mit,3.8,no,2.4,no,24.8,3.3,205,MMLU-Pro; OpenWeights Bench
-Aya Expanse 8B,CohereLabs/aya-expanse-8b,Cohere,2024-10,cc-by-nc-4.0,8.0,no,5.1,no,24.0,3.4,206,"EuroEval, English; EuroEval, all languages; MMLU-Pro; OpenWeights Bench"
-SOLAR 10.7B,upstage/SOLAR-10.7B-Instruct-v1.0,Upstage,2023-12,cc-by-nc-4.0,10.73,no,6.5,no,24.0,4.8,207,OpenWeights Bench; UGI general knowledge
-LFM2 1.2B,LiquidAI/LFM2-1.2B,Liquid AI,2025-07,other,1.2,no,0.7,no,22.4,5.8,208,"EuroEval, English; EuroEval, all languages"
-Gemma 2 2B,google/gemma-2-2b-it,Google,2024-07,gemma,2.6,no,1.7,no,22.4,3.7,209,GPQA Diamond; OpenWeights Bench; UGI general knowledge
-Aya 23 8B,CohereLabs/aya-23-8B,Cohere,2024-05,cc-by-nc-4.0,8.0,no,5.1,no,21.7,4.8,210,"EuroEval, English; EuroEval, all languages; OpenWeights Bench"
-Qwen3 0.6B,Qwen/Qwen3-0.6B,Alibaba,2025-04,apache-2.0,0.8,no,0.4,no,21.5,3.3,211,"BFCL, using tools; EuroEval, English; OpenWeights Bench; UGI general knowledge"
-Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Meta,2024-09,llama3.2,1.2,no,0.8,no,20.9,2.2,212,"BALROG; BFCL, using tools; EuroEval, English; EuroEval, all languages; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Mistral 7B v0.3,mistralai/Mistral-7B-Instruct-v0.3,Mistral,2024-05,apache-2.0,7.2,no,4.4,no,20.8,2.5,213,GPQA Diamond; MATH level 5; OTIS Mock AIME; OpenWeights Bench
-Qwen2.5 1.5B,Qwen/Qwen2.5-1.5B-Instruct,Alibaba,2024-09,apache-2.0,1.5,no,1.1,no,20.6,4.3,214,OpenWeights Bench; UGI general knowledge
-Granite 3.1 2B,ibm-granite/granite-3.1-2b-instruct,IBM,2024-12,apache-2.0,2.5,no,1.5,no,20.4,2.9,215,MMLU-Pro; OpenWeights Bench
-Qwen2 VL 7B,Qwen/Qwen2-VL-7B-Instruct,Alibaba,2024-08,apache-2.0,8.29,no,4.7,no,19.8,4.0,216,BALROG; OpenWeights Bench
-LFM2 700M,LiquidAI/LFM2-700M,Liquid AI,2025-07,other,0.7,no,0.5,no,19.7,5.0,217,"EuroEval, English; EuroEval, all languages"
-Gemma 3 1B,google/gemma-3-1b-it,Google,2025-03,gemma,1.0,no,0.8,no,19.6,2.3,218,"BFCL, using tools; EuroEval, English; EuroEval, all languages; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
-Mistral 7B v0.2,mistralai/Mistral-7B-Instruct-v0.2,Mistral,2024-03,apache-2.0,7.2,no,4.4,no,19.5,2.8,219,MMLU-Pro; OpenWeights Bench
-Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Alibaba,2026-02,apache-2.0,0.9,no,0.5,no,18.5,2.6,220,"EuroEval, English; EuroEval, all languages; ExtractBench; IFBench (maker); IFStruct; LongShOT; MMLU-Pro (maker); UGI general knowledge"
-LFM2 350M,LiquidAI/LFM2-350M,Liquid AI,2025-07,other,0.4,no,0.2,no,16.1,4.5,221,"EuroEval, English; EuroEval, all languages"
-Gemma 3 270m,google/gemma-3-270m-it,Google,2025-07,gemma,0.3,no,0.3,no,12.0,2.8,222,"EuroEval, English; EuroEval, all languages; IFStruct; UGI general knowledge"
-SmolLM2 360M,HuggingFaceTB/SmolLM2-360M-Instruct,Hugging Face,2024-10,apache-2.0,0.36,no,0.3,no,10.4,2.8,223,"EuroEval, English; OpenWeights Bench"
-SmolLM2 135M,HuggingFaceTB/SmolLM2-135M-Instruct,Hugging Face,2024-10,apache-2.0,0.13,no,0.1,no,7.5,2.2,224,"EuroEval, English; OpenWeights Bench"
+Gemma 3 4B,google/gemma-3-4b-it,Google,2025-02,gemma,4.3,no,2.5,no,28.9,2.4,196,"BFCL, using tools; DTBench; EuroEval, English; GPQA Diamond; LMCA; LongShOT; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Command R7B,CohereLabs/c4ai-command-r7b-12-2024,Cohere,2024-12,cc-by-nc-4.0,8.03,no,5.1,no,28.0,4.6,197,GPQA Diamond; OpenWeights Bench
+DeepSeek Coder V2 Lite,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,DeepSeek,2024-06,other,15.7,yes,10.4,no,27.9,3.7,198,MMLU-Pro; OpenWeights Bench
+Qwen3 VL 2B,Qwen/Qwen3-VL-2B-Instruct,Alibaba,2025-10,apache-2.0,2.13,no,1.1,no,27.7,5.3,199,LongShOT; OpenWeights Bench; UGI general knowledge
+Phi 3.5 mini,microsoft/Phi-3.5-mini-instruct,Microsoft,2024-08,mit,3.8,no,2.4,no,27.6,3.6,200,MMLU-Pro; OpenWeights Bench
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Meta,2024-09,llama3.2,3.2,no,2.0,no,26.9,3.7,201,"BALROG; BFCL, using tools; EuroEval, English; EuroEval, all languages; OpenWeights Bench; UGI general knowledge"
+Llama 3 8B,meta-llama/Meta-Llama-3-8B-Instruct,Meta,2024-04,llama3,8.0,no,4.9,no,26.7,2.2,202,"DTBench; EuroEval, English; EuroEval, all languages; ForecastBench; GPQA Diamond; MATH level 5; MMLU-Pro; OTIS Mock AIME; OpenWeights Bench"
+Qwen2.5 VL 3B,Qwen/Qwen2.5-VL-3B-Instruct,Alibaba,2025-01,other,3.75,no,1.9,no,26.1,5.1,203,OpenWeights Bench; UGI general knowledge
+Phi 3 mini 4k,microsoft/Phi-3-mini-4k-instruct,Microsoft,2024-04,mit,3.8,no,2.4,no,25.7,2.8,204,GSM8K (maker); LiveBench; MMLU-Pro; OpenWeights Bench
+Ministral 8B (2410),mistralai/Ministral-8B-Instruct-2410,Mistral,2024-10,other,8.0,no,4.9,no,25.6,2.0,205,"BFCL, using tools; DTBench; GPQA Diamond; LEXam law exams; LEXam law questions; MATH level 5; MMLU-Pro"
+Phi 3 mini 128k,microsoft/Phi-3-mini-128k-instruct,Microsoft,2024-04,mit,3.8,no,2.4,no,24.7,3.3,206,MMLU-Pro; OpenWeights Bench
+Aya Expanse 8B,CohereLabs/aya-expanse-8b,Cohere,2024-10,cc-by-nc-4.0,8.0,no,5.1,no,24.0,3.4,207,"EuroEval, English; EuroEval, all languages; MMLU-Pro; OpenWeights Bench"
+SOLAR 10.7B,upstage/SOLAR-10.7B-Instruct-v1.0,Upstage,2023-12,cc-by-nc-4.0,10.73,no,6.5,no,23.9,4.8,208,OpenWeights Bench; UGI general knowledge
+Gemma 2 2B,google/gemma-2-2b-it,Google,2024-07,gemma,2.6,no,1.7,no,22.3,3.7,209,GPQA Diamond; OpenWeights Bench; UGI general knowledge
+LFM2 1.2B,LiquidAI/LFM2-1.2B,Liquid AI,2025-07,other,1.2,no,0.7,no,22.2,5.8,210,"EuroEval, English; EuroEval, all languages"
+Aya 23 8B,CohereLabs/aya-23-8B,Cohere,2024-05,cc-by-nc-4.0,8.0,no,5.1,no,21.7,4.7,211,"EuroEval, English; EuroEval, all languages; OpenWeights Bench"
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Alibaba,2025-04,apache-2.0,0.8,no,0.4,no,21.4,3.3,212,"BFCL, using tools; EuroEval, English; OpenWeights Bench; UGI general knowledge"
+Llama 3.2 1B,meta-llama/Llama-3.2-1B-Instruct,Meta,2024-09,llama3.2,1.2,no,0.8,no,20.9,2.2,213,"BALROG; BFCL, using tools; EuroEval, English; EuroEval, all languages; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+Mistral 7B v0.3,mistralai/Mistral-7B-Instruct-v0.3,Mistral,2024-05,apache-2.0,7.2,no,4.4,no,20.7,2.5,214,GPQA Diamond; MATH level 5; OTIS Mock AIME; OpenWeights Bench
+Qwen2.5 1.5B,Qwen/Qwen2.5-1.5B-Instruct,Alibaba,2024-09,apache-2.0,1.5,no,1.1,no,20.5,4.3,215,OpenWeights Bench; UGI general knowledge
+Granite 3.1 2B,ibm-granite/granite-3.1-2b-instruct,IBM,2024-12,apache-2.0,2.5,no,1.5,no,20.4,2.9,216,MMLU-Pro; OpenWeights Bench
+Qwen2 VL 7B,Qwen/Qwen2-VL-7B-Instruct,Alibaba,2024-08,apache-2.0,8.29,no,4.7,no,19.7,3.9,217,BALROG; OpenWeights Bench
+Gemma 3 1B,google/gemma-3-1b-it,Google,2025-03,gemma,1.0,no,0.8,no,19.6,2.2,218,"BFCL, using tools; EuroEval, English; EuroEval, all languages; GPQA Diamond; OTIS Mock AIME; OpenWeights Bench; UGI general knowledge"
+LFM2 700M,LiquidAI/LFM2-700M,Liquid AI,2025-07,other,0.7,no,0.5,no,19.5,5.2,219,"EuroEval, English; EuroEval, all languages"
+Mistral 7B v0.2,mistralai/Mistral-7B-Instruct-v0.2,Mistral,2023-12,apache-2.0,7.2,no,4.4,no,19.4,2.8,220,MMLU-Pro; OpenWeights Bench
+Qwen3.5 0.8B,Qwen/Qwen3.5-0.8B,Alibaba,2026-02,apache-2.0,0.9,no,0.5,no,18.8,2.6,221,"EuroEval, English; EuroEval, all languages; ExtractBench; IFBench (maker); IFStruct; LongShOT; MMLU-Pro (maker); UGI general knowledge"
+LFM2 350M,LiquidAI/LFM2-350M,Liquid AI,2025-07,other,0.4,no,0.2,no,15.9,4.4,222,"EuroEval, English; EuroEval, all languages"
+Gemma 3 270m,google/gemma-3-270m-it,Google,2025-07,gemma,0.3,no,0.3,no,11.9,2.7,223,"EuroEval, English; EuroEval, all languages; IFStruct; UGI general knowledge"
+SmolLM2 360M,HuggingFaceTB/SmolLM2-360M-Instruct,Hugging Face,2024-10,apache-2.0,0.36,no,0.3,no,10.3,2.8,224,"EuroEval, English; OpenWeights Bench"
+SmolLM2 135M,HuggingFaceTB/SmolLM2-135M-Instruct,Hugging Face,2024-10,apache-2.0,0.13,no,0.1,no,7.4,2.1,225,"EuroEval, English; OpenWeights Bench"
 A.X K2,skt/A.X-K2,SK Telecom,2026-07,apache-2.0,691.7,yes,415.0,yes,,,,AIME 2026 (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker)
 Agents-A1 35B,InternScience/Agents-A1,InternScience,2026-06,apache-2.0,35.11,yes,21.2,no,,,,
 Agents-A1 4B,InternScience/Agents-A1-4B,InternScience,2026-07,apache-2.0,4.54,no,2.9,no,,,,
-Aion 1.0 2.3B,microsoft/Aion-1.0-Instruct-2.3B,Microsoft,2026-11,mit,2.3,no,1.4,yes,26.2,3.3,,GPQA Diamond (maker); GSM8K (maker); IFBench; MMLU-Pro (maker)
-Apriel 1.6 15B Thinker,ServiceNow-AI/Apriel-1.6-15b-Thinker,ServiceNow,2025-11,mit,14.86,no,8.8,no,50.1,8.7,,UGI general knowledge
+Aion 1.0 2.3B,microsoft/Aion-1.0-Instruct-2.3B,Microsoft,2026-11,mit,2.3,no,1.4,yes,26.5,3.4,,GPQA Diamond (maker); GSM8K (maker); IFBench; MMLU-Pro (maker)
+Apriel 1.6 15B Thinker,ServiceNow-AI/Apriel-1.6-15b-Thinker,ServiceNow,2025-11,mit,14.86,no,8.8,no,50.1,8.5,,UGI general knowledge
+Arete 27B,NousResearch/Arete-27B,Nous Research,2026-11,apache-2.0,27.36,no,17.2,no,,,,
 Bienenelfe 1.1,Aleph-Alpha/Bienenelfe-1.1,Aleph Alpha,2026-11,apache-2.0,75.1,yes,45.5,no,,,,AIME 2026 (maker); GPQA Diamond (maker); IFBench (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 Bienenelfe Mini,Aleph-Alpha/Bienenelfe-Mini,Aleph Alpha,2026-11,apache-2.0,11.9,yes,8.0,no,,,,AIME 2026 (maker); GPQA Diamond (maker); IFBench (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 CodeLlama 34B,codellama/CodeLlama-34b-hf,Meta,2023-08,llama2,33.7,no,20.2,no,,,,
 DaisyRose 27B,RadixArk/DaisyRose-27B,RadixArk,2026-11,apache-2.0,27.8,no,17.3,no,,,,DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); Terminal-Bench 2.1 (maker)
-DeepCoder 14B Preview,agentica-org/DeepCoder-14B-Preview,Agentica,2025-04,mit,14.77,no,9.0,no,37.1,7.3,,OpenWeights Bench
+DeepCoder 14B Preview,agentica-org/DeepCoder-14B-Preview,Agentica,2025-04,mit,14.77,no,9.0,no,37.0,7.3,,OpenWeights Bench
 DeepSeek Coder 33B,deepseek-ai/deepseek-coder-33b-instruct,DeepSeek,2023-11,other,33.34,no,19.9,no,20.9,4.8,,OpenWeights Bench
-DeepSeek Coder 6.7B,deepseek-ai/deepseek-coder-6.7b-instruct,DeepSeek,2023-10,other,6.74,no,4.1,no,15.4,4.0,,OpenWeights Bench
+DeepSeek Coder 6.7B,deepseek-ai/deepseek-coder-6.7b-instruct,DeepSeek,2023-10,other,6.74,no,4.1,no,15.3,3.9,,OpenWeights Bench
 DeepSeek Coder V2 0724,deepseek-ai/DeepSeek-Coder-V2-Instruct-0724,DeepSeek,2024-09,other,235.7,yes,142.5,no,,,,
-DeepSeek R1 Distill Llama 8B,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,DeepSeek,2025-01,mit,8.03,no,4.9,no,34.9,7.0,,OpenWeights Bench
-DeepSeek R1 Distill Qwen 7B,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek,2025-01,mit,7.6,no,4.7,no,31.9,6.5,,OpenWeights Bench
+DeepSeek R1 Distill Llama 8B,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,DeepSeek,2025-01,mit,8.03,no,4.9,no,34.9,6.9,,OpenWeights Bench
+DeepSeek R1 Distill Qwen 7B,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek,2025-01,mit,7.6,no,4.7,no,31.8,6.7,,OpenWeights Bench
 DeepSeek V2 Lite,deepseek-ai/DeepSeek-V2-Lite-Chat,DeepSeek,2024-05,other,15.71,yes,10.4,no,,,,
 DeepSeek V4 Flash Vision,deepseek-ai/DeepSeek-V4-Flash-Vision-Exp,DeepSeek,2026-08,mit,304.65,yes,155.1,no,,,,DeepSWE (maker); Terminal-Bench 2.1 (maker); Toolathlon (maker)
-DeepSeek V4.1 Flash (1214),deepseek-ai/DeepSeek-V4.1-Flash-1214,DeepSeek,2026-12,mit,763.2,yes,500.7,no,89.3,2.5,,Physical Engineering’s Last Exam
+DeepSeek V4.1 Flash (1214),deepseek-ai/DeepSeek-V4.1-Flash-1214,DeepSeek,2026-12,mit,763.2,yes,500.7,no,89.3,2.4,,Physical Engineering’s Last Exam
 Devstral 2 123B,mistralai/Devstral-2-123B-Instruct-2512,Mistral,2025-11,other,125.03,no,74.9,no,,,,
-Devstral Small (2505),mistralai/Devstral-Small-2505,Mistral,2025-05,apache-2.0,23.6,no,14.3,no,48.5,8.6,,OpenWeights Bench
+Devstral Small (2505),mistralai/Devstral-Small-2505,Mistral,2025-05,apache-2.0,23.6,no,14.3,no,48.5,8.2,,OpenWeights Bench
 Devstral Small 24B 2507,mistralai/Devstral-Small-2507,Mistral,2025-07,apache-2.0,23.57,no,14.3,no,,,,
 EKA-1,soketlabs/EKA-1,Soket AI Labs,2026-11,apache-2.0,26.3,yes,15.5,no,,,,
 ERNIE 4.5 21B A3B Thinking,baidu/ERNIE-4.5-21B-A3B-Thinking,Baidu,2025-09,apache-2.0,21.83,yes,13.3,no,,,,
 ERNIE 5.5 Flash Preview,baidu/ERNIE-5.5-Flash-Preview,Baidu,2026-11,apache-2.0,299.6,yes,179.7,yes,,,,DeepSWE (maker); Humanity’s Last Exam (maker); Terminal-Bench 4 (maker); Toolathlon (maker)
 EXAONE 4.5 33B,LGAI-EXAONE/EXAONE-4.5-33B,LG,2026-04,other,34.4,no,20.0,no,,,,AIME 2026 (maker); GPQA Diamond (maker); MMLU-Pro (maker)
 EXAONE Deep 32B,LGAI-EXAONE/EXAONE-Deep-32B,LG,2025-03,other,32.0,no,19.3,no,,,,
-Flint v1.1,RecursiveSI/flint-v1.1,Recursive,2026-12,apache-2.0,39.8,yes,23.4,no,78.5,3.4,,OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
+Falcon H1R 7B,tiiuae/Falcon-H1R-7B,TII,2025-10,other,7.59,no,4.6,no,,,,
+Flint v1.1,RecursiveSI/flint-v1.1,Recursive,2026-12,apache-2.0,39.8,yes,23.4,no,78.5,3.3,,OpenWeights Bench; SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 FrogNano 4B (2609),microsoft/FrogNano-4B-2609,Microsoft,2026-09,apache-2.0,4.7,no,2.8,no,,,,SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
 GLM 4 9B (0414),zai-org/GLM-4-9B-0414,Z.ai,2025-04,mit,9.4,no,6.2,no,,,,
 GLM 4.1V 9B Thinking,zai-org/GLM-4.1V-9B-Thinking,Z.ai,2025-06,mit,10.29,no,6.2,no,40.0,8.9,,LongShOT
-GLM 4.5V,zai-org/GLM-4.5V,Z.ai,2025-08,mit,107.7,yes,63.6,no,66.7,9.1,,LongShOT
-GLM 4.6V,zai-org/GLM-4.6V,Z.ai,2025-12,mit,107.7,yes,70.4,no,68.8,8.0,,UGI general knowledge
-GLM-4 32B 0414,zai-org/GLM-4-32B-0414,Z.ai,2025-04,mit,32.57,no,19.7,no,49.0,8.4,,UGI general knowledge
-Gemma 1.1 2B,google/gemma-1.1-2b-it,Google,2024-03,gemma,2.5,no,1.6,no,14.8,3.8,,OpenWeights Bench
+GLM 4.5V,zai-org/GLM-4.5V,Z.ai,2025-08,mit,107.7,yes,63.6,no,66.8,9.3,,LongShOT
+GLM 4.6V,zai-org/GLM-4.6V,Z.ai,2025-12,mit,107.7,yes,70.4,no,68.8,8.1,,UGI general knowledge
+GLM-4 32B 0414,zai-org/GLM-4-32B-0414,Z.ai,2025-04,mit,32.57,no,19.7,no,49.0,8.5,,UGI general knowledge
+Gemma 1.1 2B,google/gemma-1.1-2b-it,Google,2024-03,gemma,2.5,no,1.6,no,14.7,3.8,,OpenWeights Bench
 Gemma 2B,google/gemma-2b-it,Google,2024-02,gemma,2.5,no,1.6,no,,,,
-Gemma 3n E2B,google/gemma-3n-E2B-it,Google,2025-06,gemma,5.44,no,3.0,no,34.6,7.0,,OpenWeights Bench
+Gemma 3n E2B,google/gemma-3n-E2B-it,Google,2025-06,gemma,5.44,no,3.0,no,34.5,6.8,,OpenWeights Bench
 Gemma 7B,google/gemma-7b,Google,2024-02,gemma,8.5,no,5.3,no,21.3,3.1,,MMLU-Pro
 GigaChat 4 37B A4B,ai-sage/GigaChat4-37B-A4B,Sber,2026-11,other,38.3,yes,23.3,no,,,,
-Granite 3.0 2B,ibm-granite/granite-3.0-2b-instruct,IBM,2024-10,apache-2.0,2.6,no,1.6,no,20.5,4.8,,OpenWeights Bench
-Granite 3.0 8B,ibm-granite/granite-3.0-8b-instruct,IBM,2024-10,apache-2.0,8.2,no,4.9,no,27.3,5.9,,OpenWeights Bench
-Granite 4.2 30B,ibm-granite/granite-4.2-30b,IBM,2026-08,apache-2.0,29.3,no,17.7,no,58.1,3.9,,IFBench (maker); MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
-Granite 4.2 3B,ibm-granite/granite-4.2-3b,IBM,2026-08,apache-2.0,3.7,no,2.2,no,45.6,6.6,,MMLU-Pro (maker); OpenWeights Bench
+Granite 3.0 2B,ibm-granite/granite-3.0-2b-instruct,IBM,2024-10,apache-2.0,2.6,no,1.6,no,20.4,4.7,,OpenWeights Bench
+Granite 3.0 8B,ibm-granite/granite-3.0-8b-instruct,IBM,2024-10,apache-2.0,8.2,no,4.9,no,27.3,5.7,,OpenWeights Bench
+Granite 4.2 30B,ibm-granite/granite-4.2-30b,IBM,2026-08,apache-2.0,29.3,no,17.7,no,58.2,3.9,,IFBench (maker); MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
+Granite 4.2 3B,ibm-granite/granite-4.2-3b,IBM,2026-08,apache-2.0,3.7,no,2.2,no,45.7,6.7,,MMLU-Pro (maker); OpenWeights Bench
 Granite 4.2 8B,ibm-granite/granite-4.2-8b,IBM,2026-08,apache-2.0,8.8,no,5.3,no,42.1,3.6,,MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 Groot 19B A3B,GrootTeam/Groot-19B-A3B-261023,Groot Team,2026-10,apache-2.0,19.43,yes,12.5,no,,,,
-Hermes 3 8B,NousResearch/Hermes-3-Llama-3.1-8B,Nous Research,2024-07,llama3,8.03,no,4.9,no,25.7,5.5,,OpenWeights Bench
-Hermes 4.3 36B,NousResearch/Hermes-4.3-36B,Nous Research,2025-11,apache-2.0,36.15,no,21.8,no,57.2,8.7,,UGI general knowledge
+Hermes 3 8B,NousResearch/Hermes-3-Llama-3.1-8B,Nous Research,2024-07,llama3,8.03,no,4.9,no,25.7,5.6,,OpenWeights Bench
+Hermes 4.3 36B,NousResearch/Hermes-4.3-36B,Nous Research,2025-11,apache-2.0,36.15,no,21.8,no,57.2,8.8,,UGI general knowledge
 Hunyuan A13B,tencent/Hunyuan-A13B-Instruct,Tencent,2025-06,other,80.39,yes,48.8,no,53.3,6.3,,MMLU-Pro
 Hy3,tencent/Hy3,Tencent,2026-07,apache-2.0,298.8,yes,182.2,no,,,,DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 Hy4.1 Flash,tencent/Hy4.1-flash,Tencent,2026-12,other,220.3,yes,133.5,no,,,,
 Hydra 1 Flash,perplexity-ai/hydra-1-flash,Perplexity,2026-12,mit,321.3,yes,199.7,no,,,,
 HyperCLOVA X SEED Think 32B,naver-hyperclovax/HyperCLOVAX-SEED-Think-32B,Naver,2025-12,other,33.31,no,21.4,no,,,,
+INTELLECT-3 106B A12B,PrimeIntellect/INTELLECT-3,Prime Intellect,2025-11,mit,106.85,yes,71.4,no,66.0,6.3,,Humanity’s Last Exam (maker); MMLU-Pro (maker); UGI general knowledge
 INTELLECT-4,PrimeIntellect/INTELLECT-4,Prime Intellect,2026-12,mit,284.3,yes,155.1,yes,,,,DeepSWE (maker); Terminal-Bench 2.1 (maker)
 Inkling 2 Mini dondon,kaitchup/Inkling-2-Mini-dondon-GGUF,The Kaitchup,2026-11,apache-2.0,26.4,yes,6.5,no,,,,
-Intern S1 Pro,internlm/Intern-S1-Pro,Shanghai AI Lab,2026-02,apache-2.0,917.0,yes,550.2,yes,79.4,4.3,,MMLU-Pro
+Intern S1 Pro,internlm/Intern-S1-Pro,Shanghai AI Lab,2026-02,apache-2.0,917.0,yes,550.2,yes,79.4,4.5,,MMLU-Pro
 InternLM2.5 20B,internlm/internlm2_5-20b-chat,Shanghai AI Lab,2024-07,other,19.9,no,12.0,no,,,,
 Jan v1 4B,janhq/Jan-v1-4B,Jan,2025-08,apache-2.0,4.02,no,2.5,no,,,,
 JoyAI LLM Flash,jdopensource/JoyAI-LLM-Flash,JD,2026-02,,49.3,no,29.6,yes,,,,GPQA Diamond (maker); MMLU-Pro (maker)
@@ -287,21 +291,22 @@ K2 Horizon 7B,IFM/K2-Horizon-7B,MBZUAI,2026-09,apache-2.0,9.0,no,5.8,no,,,,
 K2 Think 32B,IFM/K2-Think,MBZUAI,2025-09,apache-2.0,32.76,no,19.9,no,,,,
 KAT Coder V2.5 Dev,Kwaipilot/KAT-Coder-V2.5-Dev,Kwaipilot,2026-07,apache-2.0,34.7,yes,21.4,no,,,,
 Kimi Dev 72B,moonshotai/Kimi-Dev-72B,Moonshot AI,2025-06,mit,72.71,no,47.4,no,,,,
-Kimi Linear 48B A3B,moonshotai/Kimi-Linear-48B-A3B-Instruct,Moonshot AI,2025-10,mit,49.1,yes,30.1,no,57.7,8.7,,UGI general knowledge
-Kimi VL A3B Thinking,moonshotai/Kimi-VL-A3B-Thinking-2506,Moonshot AI,2025-06,mit,16.41,yes,10.5,no,41.8,8.1,,UGI general knowledge
-LFM2 8B A1B,LiquidAI/LFM2-8B-A1B,Liquid AI,2025-10,other,8.34,yes,5.0,no,28.0,4.1,,GPQA Diamond (maker); GSM8K (maker); MMLU-Pro (maker); UGI general knowledge
+Kimi Linear 48B A3B,moonshotai/Kimi-Linear-48B-A3B-Instruct,Moonshot AI,2025-10,mit,49.1,yes,30.1,no,57.8,8.8,,UGI general knowledge
+Kimi VL A3B Thinking,moonshotai/Kimi-VL-A3B-Thinking-2506,Moonshot AI,2025-06,mit,16.41,yes,10.5,no,41.7,7.8,,UGI general knowledge
+LFM2 8B A1B,LiquidAI/LFM2-8B-A1B,Liquid AI,2025-10,other,8.34,yes,5.0,no,28.3,4.2,,GPQA Diamond (maker); GSM8K (maker); MMLU-Pro (maker); UGI general knowledge
 LFM2.5 1.2B,LiquidAI/LFM2.5-1.2B-Instruct,Liquid AI,2026-01,other,1.2,no,0.7,no,,,,GPQA Diamond (maker)
-LFM2.5 1.2B Thinking,LiquidAI/LFM2.5-1.2B-Thinking,Liquid AI,2026-01,other,1.17,no,0.7,no,31.2,4.5,,GPQA Diamond (maker); GSM8K (maker); MMLU-Pro (maker); OpenWeights Bench
+LFM2.5 1.2B Thinking,LiquidAI/LFM2.5-1.2B-Thinking,Liquid AI,2026-01,other,1.17,no,0.7,no,31.4,4.5,,GPQA Diamond (maker); GSM8K (maker); MMLU-Pro (maker); OpenWeights Bench
 LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,Liquid AI,2026-07,other,2.7,no,1.7,no,50.2,8.2,,IFStruct
-LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Liquid AI,2026-10,other,24.0,yes,14.9,no,53.9,4.1,,GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); OpenWeights Bench; SWE-bench Verified (maker)
-LFM2.5 350M,LiquidAI/LFM2.5-350M,Liquid AI,2026-03,other,0.35,no,0.2,no,22.9,2.7,,GPQA Diamond (maker); IFBench (maker); IFStruct; MMLU-Pro (maker)
+LFM2.5 24B A2B,LiquidAI/LFM2.5-24B-A2B,Liquid AI,2026-10,other,24.0,yes,14.9,no,53.9,4.2,,GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); OpenWeights Bench; SWE-bench Verified (maker)
+LFM2.5 350M,LiquidAI/LFM2.5-350M,Liquid AI,2026-03,other,0.35,no,0.2,no,23.1,2.7,,GPQA Diamond (maker); IFBench (maker); IFStruct; MMLU-Pro (maker)
 LFM2.5 VL 1.6B,LiquidAI/LFM2.5-VL-1.6B,Liquid AI,2026-01,other,1.6,no,0.7,no,,,,
 LFM2.5 VL 3B,LiquidAI/LFM2.5-VL-3B,Liquid AI,2026-08,other,3.12,no,1.7,no,,,,
-LFM3 1.7B,LiquidAI/LFM3-1.7B,Liquid AI,2026-10,other,1.7,no,1.1,no,42.7,2.9,,Claw-Eval (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
-LFM3 VL 2B,LiquidAI/LFM3-VL-2B,Liquid AI,2026-10,other,1.92,no,1.1,no,38.5,7.4,,OpenWeights Bench
+LFM2.5 VL 450M,LiquidAI/LFM2.5-VL-450M,Liquid AI,2026-04,other,0.45,no,0.2,no,,,,MMLU-Pro (maker)
+LFM3 1.7B,LiquidAI/LFM3-1.7B,Liquid AI,2026-10,other,1.7,no,1.1,no,42.7,3.0,,Claw-Eval (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
+LFM3 VL 2B,LiquidAI/LFM3-VL-2B,Liquid AI,2026-10,other,1.92,no,1.1,no,38.4,7.5,,OpenWeights Bench
 Laguna S 2.1,poolside/Laguna-S-2.1,Poolside,2026-07,openmdw-1.1,117.6,yes,71.8,no,80.2,3.1,,DeepSWE (maker); OpenWeights Bench; SWE-bench Pro (maker); Terminal-Bench 2.1 (maker); Toolathlon (maker)
 Laguna XS 2.1,poolside/Laguna-XS-2.1,Poolside,2026-06,openmdw-1.1,33.4,yes,20.5,no,71.6,3.9,,OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
-Laguna XS.2,poolside/Laguna-XS.2,Poolside,2026-04,apache-2.0,33.4,no,20.3,no,69.4,4.0,,ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
+Laguna XS.2,poolside/Laguna-XS.2,Poolside,2026-04,apache-2.0,33.4,no,20.3,no,69.5,4.1,,ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
 Ling 1T,inclusionAI/Ling-1T,Ant Group,2025-10,mit,999.71,yes,604.7,no,72.8,7.5,,UGI general knowledge
 Ling 2.6 Flash,inclusionAI/Ling-2.6-flash,Ant Group,2026-04,mit,107.5,yes,64.5,yes,,,,AIME 2026 (maker); HMMT 2026 (maker); SWE-bench Verified (maker)
 Ling 3.0 Flash,inclusionAI/Ling-3.0-flash,Ant Group,2026-08,mit,127.5,yes,77.8,no,,,,AIME 2026 (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker)
@@ -313,9 +318,9 @@ Ling flash 2.0,inclusionAI/Ling-flash-2.0,Ant Group,2025-09,mit,102.9,yes,62.6,n
 LingSante 3.1 air VL,inclusionAI/LingSante-3.1-air-VL,Ant Group,2026-11,mit,124.85,yes,78.7,no,,,,
 Llama 2 7B,meta-llama/Llama-2-7b-hf,Meta,2023-07,llama2,6.7,no,3.8,no,,,,
 Llama 3.1 Nemotron 51B,nvidia/Llama-3_1-Nemotron-51B-Instruct,NVIDIA,2024-09,other,51.5,no,31.0,no,,,,
-Llama 3.1 Nemotron 70B,nvidia/Llama-3.1-Nemotron-70B-Instruct-HF,NVIDIA,2024-10,llama3.1,70.55,no,42.5,no,45.7,5.8,,MMLU-Pro
+Llama 3.1 Nemotron 70B,nvidia/Llama-3.1-Nemotron-70B-Instruct-HF,NVIDIA,2024-10,llama3.1,70.55,no,42.5,no,45.7,5.9,,MMLU-Pro
 Llama 3.1 Tulu 3 70B,allenai/Llama-3.1-Tulu-3-70B,Ai2,2024-11,llama3.1,70.6,no,42.5,no,,,,
-Llama 3.1 Tulu 3 8B,allenai/Llama-3.1-Tulu-3-8B,Ai2,2024-11,llama3.1,8.0,no,4.9,no,29.4,6.2,,OpenWeights Bench
+Llama 3.1 Tulu 3 8B,allenai/Llama-3.1-Tulu-3-8B,Ai2,2024-11,llama3.1,8.0,no,4.9,no,29.3,6.2,,OpenWeights Bench
 Llama 3.2 11B Vision,meta-llama/Llama-3.2-11B-Vision-Instruct,Meta,2024-09,llama3.2,10.67,no,6.0,no,34.4,6.6,,BALROG
 Llama 3.3 Nemotron Super 49B v1,nvidia/Llama-3_3-Nemotron-Super-49B-v1,NVIDIA,2025-03,other,49.9,no,30.2,no,,,,
 Llama 3.3 Nemotron Super 49B v1.5,nvidia/Llama-3_3-Nemotron-Super-49B-v1_5,NVIDIA,2025-07,other,49.9,no,30.2,no,,,,
@@ -326,13 +331,14 @@ Majorana 1,SyzygyResearch/Majorana-1,Syzygy Research,2026-12,apache-2.0,26.4,yes
 Maple Preview 20B A1B,deepgrove/maple-preview,DeepGrove,2026-08,mit,20.21,yes,12.4,no,,,,
 Matilda Quokka 1 40B,Maincode/Matilda-Quokka-1-40B,Maincode,2026-12,apache-2.0,40.0,no,24.6,no,,,,
 Maxwell V1 Flash 35B A3B,maxwell-model/Maxwell-V1-Flash,Maxwell,2026-10,apache-2.0,36.81,yes,22.4,no,,,,
-MedGemma 1.5 4B,google/medgemma-1.5-4b-it,Google,2026-01,other,4.3,no,2.5,no,35.2,7.0,,OpenWeights Bench
+MedGemma 1.5 4B,google/medgemma-1.5-4b-it,Google,2026-01,other,4.3,no,2.5,no,35.0,7.1,,OpenWeights Bench
 MedGemma 2 26B A4B,google/medgemma-2-26B-A4B-it,Google,2026-12,other,25.8,yes,17.0,no,,,,
 MedGemma 2 E4B,google/medgemma-2-E4B-it,Google,2026-12,other,8.0,"no, but it reads only part of its file for each word",5.1,no,,,,
 MedGemma 27B,google/medgemma-27b-it,Google,2025-07,other,27.43,no,16.6,no,52.4,8.5,,OpenWeights Bench
-Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,JetBrains,2026-05,apache-2.0,12.1,yes,8.2,no,42.3,6.5,,"EuroEval, English; GPQA Diamond (maker)"
-Mellum2 12B A2.5B Thinking,JetBrains/Mellum2-12B-A2.5B-Thinking,JetBrains,2026-05,apache-2.0,12.1,yes,8.2,no,47.4,6.8,,"EuroEval, English; GPQA Diamond (maker)"
+Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,JetBrains,2026-05,apache-2.0,12.1,yes,8.2,no,42.4,6.6,,"EuroEval, English; GPQA Diamond (maker)"
+Mellum2 12B A2.5B Thinking,JetBrains/Mellum2-12B-A2.5B-Thinking,JetBrains,2026-05,apache-2.0,12.1,yes,8.2,no,47.4,7.0,,"EuroEval, English; GPQA Diamond (maker)"
 Mellum2.1 12B A2.5B Thinking,JetBrains/Mellum2.1-12B-A2.5B-Thinking,JetBrains,2026-09,apache-2.0,12.1,yes,8.8,no,,,,SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
+MiMo V2.6 Distill Qwen 9B,XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,Xiaomi,2026-09,mit,9.41,no,5.8,no,,,,SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Toolathlon (maker)
 MiniCPM V 2.6,openbmb/MiniCPM-V-2_6,OpenBMB,2024-08,other,8.1,no,4.7,no,,,,
 MiniCPM V 4.5,openbmb/MiniCPM-V-4_5,OpenBMB,2025-08,apache-2.0,8.7,no,5.0,no,37.3,8.0,,ExtractBench
 MiniCPM V 4.6,openbmb/MiniCPM-V-4.6,OpenBMB,2026-04,apache-2.0,1.3,no,0.5,no,,,,
@@ -340,25 +346,27 @@ MiniCPM V 4.7 1B,openbmb/MiniCPM-V-4.7-1B,OpenBMB,2026-10,apache-2.0,1.6,no,1.3,
 MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,OpenBMB,2026-10,apache-2.0,35.2,yes,21.2,no,,,,AIME 2026 (maker); MMLU-Pro (maker)
 MiniCPM o 2.6,openbmb/MiniCPM-o-2_6,OpenBMB,2025-01,apache-2.0,8.67,no,4.7,no,,,,
 MiniCPM o 4.5,openbmb/MiniCPM-o-4_5,OpenBMB,2026-02,apache-2.0,9.37,no,5.0,no,46.8,9.5,,LongShOT
-MiniCPM3 4B,openbmb/MiniCPM3-4B,OpenBMB,2024-09,apache-2.0,4.1,no,2.5,no,34.8,8.3,,"BFCL, using tools"
+MiniCPM3 4B,openbmb/MiniCPM3-4B,OpenBMB,2024-09,apache-2.0,4.1,no,2.5,no,34.8,8.5,,"BFCL, using tools"
 MiniCPM5 15B A2.5B,openbmb/MiniCPM5-15B-A2.5B,OpenBMB,2026-11,apache-2.0,15.0,yes,9.8,no,,,,
-MiniCPM5 1B,openbmb/MiniCPM5-1B,OpenBMB,2026-05,apache-2.0,1.1,no,0.7,no,26.9,3.6,,"AIME 2026 (maker); EuroEval, English; GPQA Diamond (maker); HMMT 2026 (maker); MMLU-Pro (maker)"
+MiniCPM5 1B,openbmb/MiniCPM5-1B,OpenBMB,2026-05,apache-2.0,1.1,no,0.7,no,27.1,3.6,,"AIME 2026 (maker); EuroEval, English; GPQA Diamond (maker); HMMT 2026 (maker); MMLU-Pro (maker)"
 MiniCPM5 2B,openbmb/MiniCPM5-2B,OpenBMB,2026-09,apache-2.0,2.5,no,1.6,no,,,,AIME 2026 (maker); HMMT 2026 (maker); MMLU-Pro (maker); SWE-bench Verified (maker)
-Ministral 3 3B Reasoning (2512),mistralai/Ministral-3-3B-Reasoning-2512,Mistral,2025-10,apache-2.0,3.8,no,2.1,no,38.4,8.3,,"EuroEval, English"
-Mistral 7B Instruct v0.1,mistralai/Mistral-7B-Instruct-v0.1,Mistral,2023-09,apache-2.0,7.24,no,4.4,no,16.5,2.6,,MMLU-Pro
+Ministral 3 3B Reasoning (2512),mistralai/Ministral-3-3B-Reasoning-2512,Mistral,2025-10,apache-2.0,3.8,no,2.1,no,38.3,8.3,,"EuroEval, English"
+MiroThinker v1.5 30B,miromind-ai/MiroThinker-v1.5-30B,MiroMind,2026-01,mit,30.53,yes,18.6,no,,,,
+Mistral 7B Instruct v0.1,mistralai/Mistral-7B-Instruct-v0.1,Mistral,2023-09,apache-2.0,7.24,no,4.4,no,16.4,2.6,,MMLU-Pro
+Molmo2 8B,allenai/Molmo2-8B,Ai2,2025-12,apache-2.0,8.66,no,5.0,no,,,,
 Moondream 2,vikhyatk/moondream2,Moondream,2024-03,apache-2.0,1.93,no,0.9,no,,,,
-Nanbeige4.1 3B,Nanbeige/Nanbeige4.1-3B,Nanbeige,2026-02,apache-2.0,3.93,no,2.4,no,35.9,7.1,,UGI general knowledge
+Nanbeige4.1 3B,Nanbeige/Nanbeige4.1-3B,Nanbeige,2026-02,apache-2.0,3.93,no,2.4,no,35.8,7.3,,UGI general knowledge
 Nanbeige4.2 3B,Nanbeige/Nanbeige4.2-3B,Nanbeige,2026-07,apache-2.0,4.2,no,2.7,no,,,,Claw-Eval (maker); GPQA Diamond (maker); HMMT 2026 (maker); Humanity’s Last Exam (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
 Nanbeige4.3 33B,Nanbeige/Nanbeige4.3-33B,Nanbeige,2026-10,apache-2.0,33.1,no,20.8,no,85.2,2.3,,AIME 2026 (maker); Claw-Eval (maker); DeepSWE (maker); GPQA Diamond (maker); OpenWeights Bench; SWE-bench Pro (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker); Toolathlon (maker)
 Nanbeige4.3 3B,Nanbeige/Nanbeige4.3-3B,Nanbeige,2026-12,apache-2.0,4.2,no,2.8,no,,,,AIME 2026 (maker); Claw-Eval (maker); DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); SWE-bench Pro (maker); Terminal-Bench 2.1 (maker)
-Nemotron 3 Nano Omni 30B A3B,nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16,NVIDIA,2026-04,other,33.02,yes,24.5,no,68.5,8.9,,LongShOT
+Nemotron 3 Nano Omni 30B A3B,nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16,NVIDIA,2026-04,other,33.02,yes,24.5,no,68.6,9.1,,LongShOT
 Nemotron 3.5 Bolt 74B A9B,nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,NVIDIA,2026-10,other,74.9,yes,50.2,no,,,,
 Nemotron 3.5 Bolt E2B,nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,NVIDIA,2026-11,other,5.1,"no, but it reads only part of its file for each word",3.4,no,,,,IFBench (maker)
-Nemotron 3.5 Bolt E4B,nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16,NVIDIA,2026-10,other,8.0,"no, but it reads only part of its file for each word",5.1,no,57.4,7.2,,IFBench (maker); OpenWeights Bench
-Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,NVIDIA,2026-08,other,31.6,yes,18.9,no,55.7,3.9,,GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
+Nemotron 3.5 Bolt E4B,nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16,NVIDIA,2026-10,other,8.0,"no, but it reads only part of its file for each word",5.1,no,57.3,7.3,,IFBench (maker); OpenWeights Bench
+Nemotron 3.5 Lightning 30B A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,NVIDIA,2026-08,other,31.6,yes,18.9,no,55.7,3.8,,GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 Nemotron Cascade 3 30B A3B,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,NVIDIA,2026-12,other,31.6,yes,24.7,no,,,,AIME 2026 (maker); DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker)
 Nemotron Labs Dory 2.0 4B,nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,NVIDIA,2026-12,other,4.1,no,2.8,no,,,,
-Nemotron Mini 4B,nvidia/Nemotron-Mini-4B-Instruct,NVIDIA,2024-09,other,4.2,no,2.7,no,20.8,7.3,,OpenWeights Bench
+Nemotron Mini 4B,nvidia/Nemotron-Mini-4B-Instruct,NVIDIA,2024-09,other,4.2,no,2.7,no,20.7,7.2,,OpenWeights Bench
 Neutrino-2,FermionResearch/Neutrino-2,Fermion Research,2026-12,other,26.4,yes,4.8,no,,,,
 Nex N2 Pro,nex-agi/Nex-N2-Pro,Nex AGI,2026-06,apache-2.0,396.8,yes,250.8,no,86.6,3.4,,WildClawBench
 Nex N2 mini,nex-agi/Nex-N2-mini,Nex AGI,2026-06,apache-2.0,35.1,yes,21.4,no,,,,
@@ -366,67 +374,74 @@ Nex N2.5 Pro,nex-agi/Nex-N2.5-Pro,Nex AGI,2026-09,apache-2.0,396.8,yes,250.8,no,
 Nex N2.5 mini,nex-agi/Nex-N2.5-mini,Nex AGI,2026-09,apache-2.0,35.1,yes,22.3,no,,,,
 Nex N2.6,nex-agi/Nex-N2.6,Nex AGI,2026-11,apache-2.0,321.3,yes,199.7,yes,,,,
 North Mini Code 1.0,CohereLabs/North-Mini-Code-1.0,Cohere,2026-06,apache-2.0,30.5,yes,19.2,no,,,,SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
+NousCoder 14B,NousResearch/NousCoder-14B,Nous Research,2025-12,apache-2.0,14.77,no,9.0,no,,,,
 OLMo 2 1B,allenai/OLMo-2-0425-1B-Instruct,Ai2,2025-04,apache-2.0,1.5,no,0.9,no,,,,
 OLMo 2 32B,allenai/OLMo-2-0325-32B-Instruct,Ai2,2025-03,apache-2.0,32.2,no,19.5,no,,,,GSM8K (maker)
 OLMoE 1B 7B,allenai/OLMoE-1B-7B-0125-Instruct,Ai2,2025-01,apache-2.0,6.92,yes,4.2,no,,,,
+Olala v1.0 mini 7B A1B,OVHaiLLM/Olala-v1.0-mini-7A1B,OVHcloud,2026-10,apache-2.0,6.77,yes,4.7,no,,,,
 Olmo 3 32B Think,allenai/Olmo-3-32B-Think,Ai2,2025-11,apache-2.0,32.2,no,19.5,no,54.7,8.7,,UGI general knowledge
 OmniCoder 9B,Tesslate/OmniCoder-9B,Tesslate,2026-03,apache-2.0,9.41,no,5.9,no,,,,
 Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Ornith AI,2026-06,mit,35.0,yes,22.1,no,,,,Claw-Eval (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 Ornith 1.0 397B,ornith-ai/Ornith-1.0-397B,Ornith AI,2026-06,mit,396.8,yes,245.0,no,,,,
-Ornith 1.0 9B,ornith-ai/Ornith-1.0-9B,Ornith AI,2026-06,mit,9.0,no,5.7,no,66.6,4.2,,Claw-Eval (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
-Ornith 1.5 122B,ornith-ai/Ornith-1.5-122B,Ornith AI,2026-10,mit,125.1,yes,79.7,no,77.5,6.4,,OpenWeights Bench
+Ornith 1.0 9B,ornith-ai/Ornith-1.0-9B,Ornith AI,2026-06,mit,9.0,no,5.7,no,66.6,4.3,,Claw-Eval (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
+Ornith 1.5 122B,ornith-ai/Ornith-1.5-122B,Ornith AI,2026-10,mit,125.1,yes,79.7,no,77.4,6.5,,OpenWeights Bench
 Ornith 1.5 397B,ornith-ai/Ornith-1.5-397B,Ornith AI,2026-08,mit,403.4,yes,241.8,no,,,,Claw-Eval (maker); DeepSWE (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Toolathlon (maker)
 Ornith 1.5 9B,ornith-ai/Ornith-1.5-9B,Ornith AI,2026-08,mit,9.7,no,5.9,no,70.2,4.0,,Claw-Eval (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker); Toolathlon (maker)
-Phi 3 medium 4k,microsoft/Phi-3-medium-4k-instruct,Microsoft,2024-05,mit,14.0,no,8.6,no,35.4,4.6,,GSM8K (maker); MMLU-Pro
+Phi 3 medium 4k,microsoft/Phi-3-medium-4k-instruct,Microsoft,2024-05,mit,14.0,no,8.6,no,35.4,4.5,,GSM8K (maker); MMLU-Pro
 Phi-2,microsoft/phi-2,Microsoft,2023-12,mit,2.78,no,1.8,no,,,,
 Phi-3.5 MoE,microsoft/Phi-3.5-MoE-instruct,Microsoft,2024-08,mit,41.87,yes,25.4,no,,,,
+Phi-4 Reasoning Vision 15B,microsoft/Phi-4-reasoning-vision-15B,Microsoft,2026-01,mit,15.12,no,9.4,no,,,,
 Pixtral 12B,mistralai/Pixtral-12B-2409,Mistral,2024-09,apache-2.0,12.7,no,7.7,no,,,,
 QVQ 72B Preview,Qwen/QVQ-72B-Preview,Alibaba,2024-12,other,73.41,no,47.4,no,,,,
 Qwen AgentWorld 35B A3B,Qwen/Qwen-AgentWorld-35B-A3B,Alibaba,2026-06,apache-2.0,34.7,yes,22.1,no,,,,
 Qwen2 0.5B,Qwen/Qwen2-0.5B-Instruct,Alibaba,2024-06,apache-2.0,0.49,no,0.4,no,10.4,1.9,,MMLU-Pro
 Qwen2 VL 2B,Qwen/Qwen2-VL-2B-Instruct,Alibaba,2024-08,apache-2.0,2.21,no,1.0,no,,,,
-Qwen2 VL 72B,Qwen/Qwen2-VL-72B-Instruct,Alibaba,2024-09,other,73.41,no,47.4,no,40.6,7.3,,BALROG
-Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Alibaba,2024-09,apache-2.0,0.5,no,0.5,no,12.9,3.4,,OpenWeights Bench
+Qwen2 VL 72B,Qwen/Qwen2-VL-72B-Instruct,Alibaba,2024-09,other,73.41,no,47.4,no,40.7,7.4,,BALROG
+Qwen2.5 0.5B,Qwen/Qwen2.5-0.5B-Instruct,Alibaba,2024-09,apache-2.0,0.5,no,0.5,no,12.8,3.4,,OpenWeights Bench
 Qwen2.5 14B 1M,Qwen/Qwen2.5-14B-Instruct-1M,Alibaba,2025-01,apache-2.0,14.77,no,9.0,no,,,,
 Qwen2.5 3B,Qwen/Qwen2.5-3B-Instruct,Alibaba,2024-09,other,3.1,no,2.1,no,24.8,5.5,,OpenWeights Bench
 Qwen2.5 7B 1M,Qwen/Qwen2.5-7B-Instruct-1M,Alibaba,2025-01,apache-2.0,7.62,no,4.7,no,,,,
-Qwen2.5 Coder 0.5B,Qwen/Qwen2.5-Coder-0.5B-Instruct,Alibaba,2024-11,apache-2.0,0.5,no,0.5,no,12.6,3.3,,OpenWeights Bench
-Qwen2.5 Coder 1.5B,Qwen/Qwen2.5-Coder-1.5B-Instruct,Alibaba,2024-09,apache-2.0,1.5,no,1.1,no,18.7,4.5,,OpenWeights Bench
-Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,Alibaba,2024-11,apache-2.0,14.8,no,9.0,no,39.2,7.7,,OpenWeights Bench
-Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Alibaba,2024-11,other,3.1,no,2.1,no,24.9,5.6,,OpenWeights Bench
+Qwen2.5 Coder 0.5B,Qwen/Qwen2.5-Coder-0.5B-Instruct,Alibaba,2024-11,apache-2.0,0.5,no,0.5,no,12.5,3.3,,OpenWeights Bench
+Qwen2.5 Coder 1.5B,Qwen/Qwen2.5-Coder-1.5B-Instruct,Alibaba,2024-09,apache-2.0,1.5,no,1.1,no,18.6,4.5,,OpenWeights Bench
+Qwen2.5 Coder 14B,Qwen/Qwen2.5-Coder-14B-Instruct,Alibaba,2024-11,apache-2.0,14.8,no,9.0,no,39.2,7.4,,OpenWeights Bench
+Qwen2.5 Coder 3B,Qwen/Qwen2.5-Coder-3B-Instruct,Alibaba,2024-11,other,3.1,no,2.1,no,24.8,5.6,,OpenWeights Bench
 Qwen2.5 Omni 3B,Qwen/Qwen2.5-Omni-3B,Alibaba,2025-04,other,5.54,no,2.1,no,,,,
 Qwen2.5 Omni 7B,Qwen/Qwen2.5-Omni-7B,Alibaba,2025-03,other,10.73,no,4.7,no,,,,GSM8K (maker); MMLU-Pro (maker)
-Qwen3 Omni 30B A3B,Qwen/Qwen3-Omni-30B-A3B-Instruct,Alibaba,2025-09,other,35.26,yes,18.6,no,59.1,9.9,,LongShOT
+Qwen3 Omni 30B A3B,Qwen/Qwen3-Omni-30B-A3B-Instruct,Alibaba,2025-09,other,35.26,yes,18.6,no,59.2,9.8,,LongShOT
 Raon 1 Mini,KRAFTON/Raon-1-mini,KRAFTON,2026-11,apache-2.0,28.8,yes,19.7,no,,,,
 Raon 1 Nano,KRAFTON/Raon-1-nano,KRAFTON,2026-11,apache-2.0,3.1,no,2.1,no,,,,
 Relic Y2K 20B Chat,GeneralReasoning/Relic-Y2K-20B-Chat,General Reasoning,2026-12,apache-2.0,20.4,no,15.0,no,,,,
-Ripple 65B Preview,ricursiveAI/Ripple-65B-Preview,Ricursive,2026-11,apache-2.0,64.78,no,38.8,no,82.0,5.4,,OpenWeights Bench
-Rnj-1 8B,EssentialAI/rnj-1-instruct,Essential AI,2025-12,apache-2.0,8.31,no,5.1,no,43.4,8.2,,UGI general knowledge
+Ripple 65B Preview,ricursiveAI/Ripple-65B-Preview,Ricursive,2026-11,apache-2.0,64.78,no,38.8,no,82.0,5.3,,OpenWeights Bench
+Rnj-1 8B,EssentialAI/rnj-1-instruct,Essential AI,2025-12,apache-2.0,8.31,no,5.1,no,43.3,8.0,,UGI general knowledge
 S5 nano 4B,maritaca-ai/S5-nano,Maritaca AI,2026-11,apache-2.0,4.66,no,2.8,no,,,,
 Sabi Noema 1.5,sabicap/sabi-noema-1.5,Sabi,2026-11,apache-2.0,27.4,no,16.6,no,,,,
 Sage A1.5 27B,InternScience/Sage-A1.5-27B,Shanghai AI Lab,2026-12,apache-2.0,27.8,no,16.6,no,,,,
-Sage A1.5 35B,InternScience/Sage-A1.5,Shanghai AI Lab,2026-10,apache-2.0,36.0,yes,21.7,no,73.9,7.3,,OpenWeights Bench
+Sage A1.5 35B,InternScience/Sage-A1.5,Shanghai AI Lab,2026-10,apache-2.0,36.0,yes,21.7,no,73.8,7.3,,OpenWeights Bench
 Sage Evolve 35B,internlm/Sage-Evolve-35B,Shanghai AI Lab,2026-12,mit,36.0,yes,22.1,no,,,,
 Sage S2.1 Flash,internlm/Sage-S2.1-Flash,Shanghai AI Lab,2026-11,,321.3,yes,192.8,yes,,,,DeepSWE (maker); SWE-bench Pro (maker); Terminal-Bench 2.1 (maker)
 Sarvam 105B,sarvamai/sarvam-105b,Sarvam AI,2026-03,apache-2.0,106.03,yes,64.2,no,,,,
 Sarvam M 24B,sarvamai/sarvam-m,Sarvam AI,2025-05,apache-2.0,23.57,no,14.3,no,,,,
 SenseNova Loop 9B,sensenova/SenseNova-Loop-9B,SenseTime,2026-11,apache-2.0,9.7,no,5.8,yes,,,,Terminal-Bench 2.1 (maker)
-SmolLM2 1.7B,HuggingFaceTB/SmolLM2-1.7B-Instruct,Hugging Face,2024-10,apache-2.0,1.7,no,1.1,no,17.4,4.3,,OpenWeights Bench
+SmolLM2 1.7B,HuggingFaceTB/SmolLM2-1.7B-Instruct,Hugging Face,2024-10,apache-2.0,1.7,no,1.1,no,17.3,4.3,,OpenWeights Bench
 SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,Hugging Face,2025-07,apache-2.0,3.1,no,1.9,no,32.4,5.2,,GPQA Diamond (maker); OpenWeights Bench
 SmolSwarm 9B,HuggingFaceSwarms/SmolSwarm-9B,Hugging Face,2026-12,apache-2.0,9.4,no,5.7,no,,,,
 SmolVLM2 2.2B,HuggingFaceTB/SmolVLM2-2.2B-Instruct,Hugging Face,2025-02,apache-2.0,2.25,no,1.1,no,,,,
 Solar Open 100B,upstage/Solar-Open-100B,Upstage,2025-12,other,102.65,yes,62.3,no,,,,
 Solar Open2 250B,upstage/Solar-Open2-250B,Upstage,2026-07,other,250.3,yes,150.2,yes,,,,AIME 2026 (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); MMLU-Pro (maker); SWE-bench Verified (maker)
-Spark X2.6 4B,XHToken/Spark-X2.6-4B,XHToken,2026-10,apache-2.0,4.1,no,2.6,no,48.3,8.4,,OpenWeights Bench
+Spark X2.6 4B,XHToken/Spark-X2.6-4B,XHToken,2026-10,apache-2.0,4.1,no,2.6,no,48.1,8.4,,OpenWeights Bench
 Step 3.7 Flash,stepfun-ai/Step-3.7-Flash,StepFun,2026-05,apache-2.0,201.4,yes,122.1,no,79.1,3.5,,ALE-Bench; Humanity’s Last Exam (maker); SWE-bench Pro (maker); Terminal-Bench 2.1 (maker)
-Step3 VL 10B,stepfun-ai/Step3-VL-10B,StepFun,2026-01,apache-2.0,10.17,no,5.0,no,51.3,9.6,,LongShOT
-Swift Qwen3.8 27B,ukisai/Swift-Qwen3.8-27b,UkisAI,2026-09,other,27.78,no,17.4,no,,,,
+Step3 VL 10B,stepfun-ai/Step3-VL-10B,StepFun,2026-01,apache-2.0,10.17,no,5.0,no,51.3,9.7,,LongShOT
+Swift 1.5 Qwen3.8 27B,ukisai/Swift-1.5-Qwen3.8-27b,UkisAI,2026-09,other,27.78,no,17.4,no,,,,
+Swift Qwen4 35B A3B,ukisai/Swift-Qwen4-35B-A3B,UkisAI,2026-12,apache-2.0,56.82,yes,23,no,,,,
+Tiny Aya Global 3B,CohereLabs/tiny-aya-global,Cohere,2026-02,cc-by-nc-4.0,3.35,no,2.1,no,,,,
 TinyLlama 1.1B,TinyLlama/TinyLlama-1.1B-Chat-v1.0,TinyLlama,2023-12,apache-2.0,1.1,no,0.7,no,,,,
 Tongyi DeepResearch 30B A3B,Alibaba-NLP/Tongyi-DeepResearch-30B-A3B,Alibaba,2025-09,apache-2.0,30.53,yes,18.6,no,,,,
 Trinity Large Thinking,arcee-ai/Trinity-Large-Thinking,Arcee AI,2026-04,other,398.6,yes,241.8,no,66.1,4.5,,GPQA Diamond (maker); MMLU-Pro (maker); SWE-bench Verified (maker); Surface Evolver Bench
+Trinity Mini 26B A3B,arcee-ai/Trinity-Mini,Arcee AI,2025-12,other,26.12,yes,15.9,no,,,,
 VibeThinker 3B,WeiboAI/VibeThinker-3B,Weibo,2026-06,mit,3.09,no,1.9,no,,,,
 Xing 4.0 29B A4B,XingChen-AGI/Xing4.0-29B-A4B,China Telecom,2026-09,apache-2.0,31.22,yes,18.9,no,,,,
 Xing 4.1 (Preview),XingChen-AGI/Xing4.1-Preview,China Telecom,2026-11,apache-2.0,286.5,yes,177.7,yes,,,,
+Youtu LLM 2B,tencent/Youtu-LLM-2B,Tencent,2025-12,other,1.96,no,1.2,no,,,,
 ZAYA1.5 8B,Zyphra/ZAYA1.5-8B-Diffusion,Zyphra,2026-12,apache-2.0,8.8,yes,5.6,no,,,,
-Zephyr 7B Beta,HuggingFaceH4/zephyr-7b-beta,Hugging Face,2023-10,mit,7.24,no,4.4,no,20.0,3.0,,MMLU-Pro
+Zephyr 7B Beta,HuggingFaceH4/zephyr-7b-beta,Hugging Face,2023-10,mit,7.24,no,4.4,no,19.9,2.9,,MMLU-Pro
 edama petit 31B A3B,third-intelligence/edama-petit-0.1-31b-a3b,Third Intelligence,2026-12,apache-2.0,31.2,yes,24.2,no,,,,

@@ -4,7 +4,7 @@ Which AI model runs best on your computer, how fast it writes, and how smart it 
 
 **[Pick your computer on the Index](https://greencube.app/local-ai-index)**
 
-This repository holds the numbers behind that page: 431 open models, 200 computers and 7,837 speed tests, with a link to where each one came from.
+This repository holds the numbers behind that page: 446 open models, 200 computers and 7,837 speed tests, with a link to where each one came from.
 
 ## Send your speed
 
@@ -55,7 +55,7 @@ The scripts are in [method](method). They need the original files, which we can'
 
 ## Who makes this
 
-The team behind [GreenCube](https://greencube.app), an app that runs AI models on Windows. The 22 speeds we measured ourselves are marked `GreenCube` in the source column and follow the same rules as the rest.
+The team behind [GreenCube](https://greencube.app), an app that runs AI models on Windows. The 25 speeds we measured ourselves are marked `GreenCube` in the source column and follow the same rules as the rest.
 
 ## Licence
 
