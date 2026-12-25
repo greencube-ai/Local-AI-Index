@@ -42,7 +42,6 @@ EXAONE 4.0 32B,LGAI-EXAONE/EXAONE-4.0-32B,Arc Pro B60,15.1,11.1,19.4,4,465
 Flint v1.1,RecursiveSI/flint-v1.1,RTX 2080 Ti,55.8,52.2,57.8,4,
 FrogNano 4B (2609),microsoft/FrogNano-4B-2609,RTX 4090 Laptop,51.4,50.4,52.4,2,
 FrogNano 4B (2609),microsoft/FrogNano-4B-2609,Apple M1 Max,50.5,50.5,50.5,1,595
-GLM 4 9B (0414),zai-org/GLM-4-9B-0414,Apple M4 Max,9.3,9.3,9.3,1,
 GLM 4.5 Air,zai-org/GLM-4.5-Air,RTX PRO 6000,128.1,117.9,138.3,2,3470
 GLM 4.5 Air,zai-org/GLM-4.5-Air,Apple M5 Ultra,64.8,63.3,72.3,3,2131
 GLM 4.5 Air,zai-org/GLM-4.5-Air,Apple M3 Ultra,54.0,54.0,54.0,1,
@@ -260,6 +259,7 @@ Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 4090,58.4,57.0,59.7,2,1146
 Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3090,48.4,48.4,48.4,1,655
 Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,Apple M5 Pro,29.2,28.4,29.9,2,424
 Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3060,22.5,22.5,22.5,1,
+Inkling 2 Mini dondon,kaitchup/Inkling-2-Mini-dondon-GGUF,NVIDIA L4,67.5,67.5,67.5,1,
 Inkling 2 Small,thinkingmachines/Inkling-2-Small,4x NVIDIA DGX Spark,27.2,24.2,30.2,2,1885
 K2 Horizon 3.7B,IFM/K2-Horizon-3.7B,Apple M1 Ultra,88.3,72.7,105.3,3,937
 K2 Horizon 36B A4B,IFM/K2-Horizon-MoVA-36B-A4B,Apple M4 Max,73.5,73.5,73.5,1,
@@ -676,6 +676,7 @@ Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M4 Max,11.8,11.8,11.8,1,
 Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M2 Max,8.8,8.8,8.8,1,
 Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M3 Max,7.8,7.5,8.2,2,67
 Llama 3.3 70B,meta-llama/Llama-3.3-70B-Instruct,Apple M4 Pro,5.0,5.0,5.0,1,
+Majorana 1,SyzygyResearch/Majorana-1,NVIDIA L4,68.0,68.0,68.0,1,
 Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,Apple M3 Max,134.4,124.5,135.8,3,1857
 Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,Apple M5 Pro,125.0,118.8,128.8,5,3677
 Mellum2 12B A2.5B,JetBrains/Mellum2-12B-A2.5B-Instruct,Apple M4 Pro,116.5,116.5,116.5,1,1037
@@ -804,6 +805,7 @@ Nemotron Cascade 3 30B A3B,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,Apple M5 Max,1
 Nemotron Cascade 3 30B A3B,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,Snapdragon X2 laptop,44.8,44.6,46.5,3,106
 Nemotron Nano 9B v2,nvidia/NVIDIA-Nemotron-Nano-9B-v2,Apple M5 Max,67.0,67.0,67.0,1,
 Nemotron Nano 9B v2,nvidia/NVIDIA-Nemotron-Nano-9B-v2,Apple M4 Pro,47.0,47.0,47.0,1,
+Neutrino-2,FermionResearch/Neutrino-2,NVIDIA L4,45.5,45.5,45.5,1,
 Nex N2 mini,nex-agi/Nex-N2-mini,RTX 6000 Ada,177.1,173.8,180.5,2,
 Nex N2 mini,nex-agi/Nex-N2-mini,Apple M5 Max,107.5,107.5,107.5,1,
 Nex N2 mini,nex-agi/Nex-N2-mini,Apple M3 Ultra,90.4,86.8,94.0,2,

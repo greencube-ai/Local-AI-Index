@@ -1,6 +1,6 @@
 source,tests,licence,link
 oMLX users,3375,"CC BY 4.0 / not stated, linked only",https://omlx.ai/benchmarks
-llama.cpp community tests,1373,"CC BY 4.0 / not stated, linked only",https://github.com/ggml-org/llama.cpp/discussions/15013
+llama.cpp community tests,1372,"CC BY 4.0 / not stated, linked only",https://github.com/ggml-org/llama.cpp/discussions/15013
 Local AI Registry,616,MIT,https://github.com/0xSero/local-ai-registry
 LocalScore,513,"not stated, linked only",https://www.localscore.ai
 LocalLLMAdvisor,386,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -15,7 +15,7 @@ Reddit posts,52,"CC BY 4.0 / not stated, linked only",https://www.reddit.com/r/L
 Elvatis,51,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 Khadim,47,"not stated, linked only",https://khadim.tech/llm-benchmarks/data
 iBlessi,31,CC BY 4.0,https://huggingface.co/datasets/iBlessi/rtx-5080-llm-throughput
-GreenCube,22,CC BY 4.0,https://greencube.app/local-ai-index/methods
+GreenCube,25,CC BY 4.0,https://greencube.app/local-ai-index/methods
 measuredlocally.com,20,CC BY 4.0,https://measuredlocally.com/rtx-spark.html
 GitHub: vllm-project/vllm,17,"not stated, linked only",https://github.com/vllm-project/vllm/pull/61421
 Kextcache,16,CC BY 4.0,https://kextcache.com/local-llm-benchmarks/

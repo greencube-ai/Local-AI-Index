@@ -497,6 +497,7 @@ thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,"XQ mixed (~4.0 bpw routed expert
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,"Official precision, exact conversion (NVFP4 + MXFP8 experts, BF16 rest; 22.9 GB)",RTX 4090,57.0,1131.0,8192,Xolotl (xolotl-inkling),,RigBase,CC BY 4.0,https://huggingface.co/IndrasMirror/Inkling-2-Mini-XQ-Uncensored
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,UD-Q4_K_M,RTX 5090,133.33,7631.6,512,llama.cpp,2026-11-30,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,UD-Q4_K_M,RTX 5090,131.26,6063.0,4608,llama.cpp,2026-11-30,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
+kaitchup/Inkling-2-Mini-dondon-GGUF,Inkling 2 Mini dondon,,NVIDIA L4,67.5,,,llama.cpp,2026-12,GreenCube,CC BY 4.0 (our own test),https://greencube.app/local-ai-index/methods
 thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 366 GiB; attention stored in FP8 in the tuned build)",4x NVIDIA DGX Spark,30.2,,,"vLLM (Thinking Machines image + zrresearch GB10 Triton patch), 4-node, tuned build",,RigBase,CC BY 4.0,https://huggingface.co/umzcio/Inkling-2-Small-DGX-Spark
 thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 366 GiB; attention stored in FP8 in the tuned build)",4x NVIDIA DGX Spark,24.2,1885.0,4096,"vLLM (Thinking Machines image + zrresearch GB10 Triton patch), 4-node, tuned build",,RigBase,CC BY 4.0,https://huggingface.co/umzcio/Inkling-2-Small-DGX-Spark
 thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 366 GiB; attention stored in FP8 in the tuned build)",4x NVIDIA DGX Spark,13.2,1642.0,32768,"vLLM (Thinking Machines image + zrresearch GB10 Triton patch), 4-node, tuned build",,RigBase,CC BY 4.0,https://huggingface.co/umzcio/Inkling-2-Small-DGX-Spark
@@ -718,6 +719,7 @@ meta-llama/Llama-3.2-3B-Instruct,Llama 3.2 3B,INT4,iPhone 17 Pro,18.16,,,litert-
 meta-llama/Llama-3.2-3B-Instruct,Llama 3.2 3B,INT4,iPhone 17 Pro,17.76,,,litert-lm,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
 meta-llama/Llama-3.3-70B-Instruct,Llama 3.3 70B,Q4_K_M,2x RTX 3090,19.1,939.3,4096,llama.cpp 0.7.0-dev,,RigBase,CC BY 4.0,https://llm-speed.com/r/r_n93ukk0mkmm
 meta-llama/Llama-3.3-70B-Instruct,Llama 3.3 70B,4-bit MLX (mlx-community),Apple M5 Ultra,25.2,682.0,8192,mlx-lm 0.32.2 (MLX 0.32.4),,RigBase,CC BY 4.0,https://bohemiansilicon.com/blog/two-mac-studio-m5-ultra-same-local-ai-performance/
+SyzygyResearch/Majorana-1,Majorana 1,,NVIDIA L4,68.0,,,Syzygy’s llama.cpp,2026-12,GreenCube,CC BY 4.0 (our own test),https://greencube.app/local-ai-index/methods
 openbmb/MiniCPM5-15B-A2.5B,MiniCPM5 15B A2.5B,Q4_K_M,RTX 5090,411.67,17750.1,512,llama.cpp,2026-12-05,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 openbmb/MiniCPM5-15B-A2.5B,MiniCPM5 15B A2.5B,Q4_K_M,RTX 5090,363.57,15786.7,4608,llama.cpp,2026-12-05,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 openbmb/MiniCPM5-1B,MiniCPM5 1B,Q4,Apple M4 Max,527.14,,,mlx-swift,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
@@ -828,6 +830,7 @@ nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B
 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B,Unsloth UD-Q4_K_M,TITAN RTX,132.7,2422.0,512,llama.cpp b11222 (CUDA),,RigBase,CC BY 4.0,https://bryanlurer.com/posts/llm-bench/
 nvidia/NVIDIA-Nemotron-Nano-9B-v2,Nemotron Nano 9B v2,int4,Apple M4 Pro,47.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 nvidia/NVIDIA-Nemotron-Nano-9B-v2,Nemotron Nano 9B v2,int4,Apple M5 Max,67.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
+FermionResearch/Neutrino-2,Neutrino-2,,NVIDIA L4,45.5,,,Fermion,2026-12,GreenCube,CC BY 4.0 (our own test),https://greencube.app/local-ai-index/methods
 nex-agi/Nex-N2-mini,Nex N2 mini,Q4_K_M,Apple M3 Ultra,94.0,,,llama.cpp,2026-07-23,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 nex-agi/Nex-N2-mini,Nex N2 mini,Q4_K_M,Apple M3 Ultra,86.83,,,llama.cpp,2026-07-23,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 nex-agi/Nex-N2-mini,Nex N2 mini,Q4_K_M,Apple M4 Max,85.06,,,llama.cpp,2026-07-20,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry

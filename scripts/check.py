@@ -113,8 +113,8 @@ def judge(text):
         if not f.get('RAM type and speed'): say.append('If you know the type and speed of your RAM (for example DDR5-6000), please add it. It matters a lot when part of the model sits in RAM.')
         q = bits(kind); size = b.get('size') or (num(m['billion_parameters']) * (q or 4) / 8 if m else None)      # without the real file size, the smallest it could be
         if pc and m and size:
-            share = active(m) if m['mixture_of_experts'] == 'yes' else 1
-            if share is None: say.append('This is a mixture-of-experts model and its active size isn\'t in its name, so I could not work out a speed limit.')
+            kind_ = m['mixture_of_experts']; share = 1 if kind_ == 'no' else active(m)
+            if share is None: say.append('This is a mixture-of-experts model and its active size isn\'t in its name, so I could not work out a speed limit.' if kind_ == 'yes' else 'This model reads only part of its file for each word, so I could not work out a speed limit.')
             else:
                 top = num(pcs[pc]['memory_bandwidth_gb_per_s']) / (size * share)
                 if writes > top * MARGIN: bad.append(f'{writes:g} tokens a second is faster than the memory of the {pc} can deliver for this file (about {top:.0f} at most). The usual reasons are a draft model or MTP left on, a smaller file, or the reading speed copied by mistake.')

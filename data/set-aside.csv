@@ -569,6 +569,7 @@ faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX 
 faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/oo4onq4s
 faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qyi5nech
 faster than memory allows,muse-glimmer 30B,oQ4e,Apple M4 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qyi5nech
+"made with a 30,000-token chat already open",GLM 4 9B (0414),Q4_K_M,Apple M4 Max,see link,llama.cpp,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/pull/30728
 ran from the disk,Devstral Small 2 24B (2512),Q4_1,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
 ran from the disk,Devstral Small 2 24B (2512),Q4_K - Medium,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
 ran from the disk,Hy4 Flash,"Q4_K_M (AngelSlim, 156.79 GiB incl. Engram table)",Apple M5 Max,37.2,"llama.cpp 2cbca389f + Tencent hy4-flash-mac-minimal.patch (Metal), plain decode",Hugging Face posts,https://huggingface.co/AngelSlim/Hy4-flash-GGUF/blob/main/README_MAC-Metal.md
