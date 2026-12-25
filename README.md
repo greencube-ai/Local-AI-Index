@@ -34,7 +34,7 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 
 **Speed.** Tests of the 4-bit version of a model, one user, no draft model. We show the middle result and the range around it.
 
-**Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid 54 known results and worked them out again, half came within 3 points. A model gets a rank when at least two of its tests were run by somebody other than its maker. A model that only its maker has tested gets no score. Last updated on 24 December 2026.
+**Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid 54 known results and worked them out again, half came within 3 points. A model gets a rank when at least two of its tests were run by somebody other than its maker. A model that only its maker has tested gets no score. Last updated on 25 December 2026.
 
 **What we don't count.**
 
