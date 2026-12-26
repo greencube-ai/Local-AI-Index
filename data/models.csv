@@ -304,6 +304,7 @@ LFM2.5 VL 3B,LiquidAI/LFM2.5-VL-3B,Liquid AI,2026-08,other,3.12,no,1.7,no,,,,
 LFM2.5 VL 450M,LiquidAI/LFM2.5-VL-450M,Liquid AI,2026-04,other,0.45,no,0.2,no,,,,MMLU-Pro (maker)
 LFM3 1.7B,LiquidAI/LFM3-1.7B,Liquid AI,2026-10,other,1.7,no,1.1,no,42.7,3.0,,Claw-Eval (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Verified (maker); Terminal-Bench 2.1 (maker)
 LFM3 VL 2B,LiquidAI/LFM3-VL-2B,Liquid AI,2026-10,other,1.92,no,1.1,no,38.4,7.5,,OpenWeights Bench
+LLM-jp 4.2 8B Thinking,llm-jp/llm-jp-4.2-8b-thinking,LLM-jp,2026-12,apache-2.0,8.6,no,5.5,no,,,,
 Laguna S 2.1,poolside/Laguna-S-2.1,Poolside,2026-07,openmdw-1.1,117.6,yes,71.8,no,80.2,3.1,,DeepSWE (maker); OpenWeights Bench; SWE-bench Pro (maker); Terminal-Bench 2.1 (maker); Toolathlon (maker)
 Laguna XS 2.1,poolside/Laguna-XS-2.1,Poolside,2026-06,openmdw-1.1,33.4,yes,20.5,no,71.6,3.9,,OpenWeights Bench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
 Laguna XS.2,poolside/Laguna-XS.2,Poolside,2026-04,apache-2.0,33.4,no,20.3,no,69.5,4.1,,ProofBench; SWE-bench Multilingual (maker); SWE-bench Pro (maker); SWE-bench Verified (maker); Terminal-Bench 2.0 (maker)
@@ -314,6 +315,7 @@ Ling 3.0 tiny,inclusionAI/Ling-3.0-tiny,Ant Group,2026-08,mit,7.9,yes,4.9,no,,,,
 Ling 3.1 Flash,inclusionAI/Ling-3.1-flash,Ant Group,2026-10,mit,572.1,yes,358.0,no,,,,DeepSWE (maker); Humanity’s Last Exam (maker); SWE-bench Multilingual (maker); SWE-bench Pro (maker); Terminal-Bench 2.1 (maker); Terminal-Bench 4 (maker)
 Ling 3.2 Flash,inclusionAI/Ling-3.2-flash,Ant Group,2026-12,mit,572.6,yes,374.1,no,,,,DeepSWE (maker)
 Ling 3.2 air,inclusionAI/Ling-3.2-air,Ant Group,2026-11,mit,127.9,yes,80.4,no,,,,Terminal-Bench 4 (maker)
+Ling 3.3 Flash,inclusionAI/Ling-3.3-flash,Ant Group,2026-12,mit,564.5,yes,336.9,no,,,,
 Ling flash 2.0,inclusionAI/Ling-flash-2.0,Ant Group,2025-09,mit,102.9,yes,62.6,no,,,,
 LingSante 3.1 air VL,inclusionAI/LingSante-3.1-air-VL,Ant Group,2026-11,mit,124.85,yes,78.7,no,,,,
 Llama 2 7B,meta-llama/Llama-2-7b-hf,Meta,2023-07,llama2,6.7,no,3.8,no,,,,
@@ -411,6 +413,7 @@ Qwen3 Omni 30B A3B,Qwen/Qwen3-Omni-30B-A3B-Instruct,Alibaba,2025-09,other,35.26,
 Raon 1 Mini,KRAFTON/Raon-1-mini,KRAFTON,2026-11,apache-2.0,28.8,yes,19.7,no,,,,
 Raon 1 Nano,KRAFTON/Raon-1-nano,KRAFTON,2026-11,apache-2.0,3.1,no,2.1,no,,,,
 Relic Y2K 20B Chat,GeneralReasoning/Relic-Y2K-20B-Chat,General Reasoning,2026-12,apache-2.0,20.4,no,15.0,no,,,,
+RepressedMouse 12B,Eas00000n/RepressedMouse,Eas0n,2026-12,apache-2.0,12.0,no,7.4,no,,,,
 Ripple 65B Preview,ricursiveAI/Ripple-65B-Preview,Ricursive,2026-11,apache-2.0,64.78,no,38.8,no,82.0,5.3,,OpenWeights Bench
 Rnj-1 8B,EssentialAI/rnj-1-instruct,Essential AI,2025-12,apache-2.0,8.31,no,5.1,no,43.3,8.0,,UGI general knowledge
 S5 nano 4B,maritaca-ai/S5-nano,Maritaca AI,2026-11,apache-2.0,4.66,no,2.8,no,,,,
