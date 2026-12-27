@@ -82,7 +82,8 @@ def model(name, known):
     'mini') means it is another model, and then a person looks"""
     short = lambda s: plain(re.sub(EXTRA, ' ', re.sub(KIND, ' ', s).replace('_', ' ')))
     t = os.path.basename(name.replace('\\', '/')); whole = {short(t), plain(re.sub(r'(?i)[-_.]gguf$', '', t))}
-    return next((m for m in known if whole & {short(m['model_id'].split('/')[-1]), plain(m['model_id'].split('/')[-1]), short(m['model'])}), None)
+    ids = lambda m: {short(m['model_id'].split('/')[-1]), plain(m['model_id'].split('/')[-1])}   # the file name in the link first, then the name we show
+    return next((m for m in known if whole & ids(m)), None) or next((m for m in known if whole & {short(m['model'])}), None)
 
 
 def bits(s):

@@ -4,7 +4,7 @@ Which AI model runs best on your computer, how fast it writes, and how smart it 
 
 **[Pick your computer on the Index](https://greencube.app/local-ai-index)**
 
-This repository holds the numbers behind that page: 449 open models, 200 computers and 7,864 speed tests, with a link to where each one came from.
+This repository holds the numbers behind that page: 692 open models, 200 computers and 7,864 speed tests, with a link to where each one came from.
 
 ## Send your speed
 
@@ -22,7 +22,7 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 | File | What it holds |
 |---|---|
 | [speeds.csv](data/speeds.csv) | The middle speed for each model on each computer, with the slowest and the fastest |
-| [models.csv](data/models.csv) | Size, licence, maker, score and which tests each model has taken |
+| [models.csv](data/models.csv) | Size, licence, maker, score, which tests each model has taken and what it runs on |
 | [computers.csv](data/computers.csv) | Memory and memory speed of each computer |
 | [tests.csv](data/tests.csv) | 2,046 single tests whose sources allow copying |
 | [linked-tests.csv](data/linked-tests.csv) | The other 5,818 tests: the model, the computer and a link to the number |
