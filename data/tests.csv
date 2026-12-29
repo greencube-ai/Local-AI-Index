@@ -22,7 +22,6 @@ InternScience/Agents-A1,Agents-A1 35B,q4km,Apple M5 Max,32.72,,262080,llama.cpp,
 InternScience/Agents-A1,Agents-A1 35B,q4km,Apple M5 Pro,70.99,,,llama.cpp,2026-07-23,Local AI Registry,MIT,
 InternScience/Agents-A1,Agents-A1 35B,q4km,Apple M5 Pro,56.9,,32832,llama.cpp,2026-07-23,Local AI Registry,MIT,
 InternScience/Agents-A1,Agents-A1 35B,q4km,Apple M5 Pro,19.73,,262080,llama.cpp,2026-07-23,Local AI Registry,MIT,
-InternScience/Agents-A1,Agents-A1 35B,q4-k-m,Arc Pro B70,73.2,416.1,262144,llama.cpp,2026-07-01,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmr2jjbhl06eqpi01aywxom7x
 InternScience/Agents-A1,Agents-A1 35B,q4km,NVIDIA DGX Spark,61.99,,,llama.cpp,2026-08-22,Local AI Registry,MIT,
 InternScience/Agents-A1,Agents-A1 35B,q4km,NVIDIA DGX Spark,60.18,,,llama.cpp,2026-07-22,Local AI Registry,MIT,
 InternScience/Agents-A1,Agents-A1 35B,q4km,RTX 6000 Ada,183.22,,,llama.cpp,2026-08-22,Local AI Registry,MIT,
@@ -71,7 +70,6 @@ deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek R1 Distill Qwen 7B,q4-k-m,RTX 3
 deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek R1 Distill Qwen 7B,q4-k-m,RTX 5090,213.3,803.7,2048,lmstudio,2026-08-17,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsxn3zdr0bvqms01bi957ebn
 deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek R1 Distill Qwen 7B,Q4_K_M,RX 5700 XT,68.05,,,llama.cpp Vulkan,,Kextcache,CC BY 4.0,https://kextcache.com/local-llm-benchmarks/
 deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek R1 Distill Qwen 7B,Q4_K_M,RX 5700 XT,63.04,,,llama.cpp Vulkan,,Kextcache,CC BY 4.0,https://kextcache.com/local-llm-benchmarks/
-deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek V4 Flash (0731),mxfp4,RTX 5090,26.43,174.5,196608,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsy6nels0csbms01n5ob921c
 deepseek-ai/DeepSeek-V4.1-Flash,DeepSeek V4.1 Flash,MXFP4 experts + Q8_0/BF16 dense + fp8 engram tables,RTX 5090,8.9,,,"llama.cpp fork dsv41-porte, expert streaming + --moe-stream-direct (O_DIRECT)",,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/28766
 LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct,EXAONE 3.5 7.8B,Q4_K_M,RTX 5090,239.15,,100,Ollama,2026-11,redAi Lab,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
 RecursiveSI/flint,Flint,int4 MLX (RecursiveSI/flint-int4),Apple M4 Pro,127.9,968.0,3874,Kapitsa (PR #286),,RigBase,CC BY 4.0,https://github.com/nace-ai/kapitsa/blob/main/bench/results/2026-10-22-flint-m4pro/README.md
@@ -123,7 +121,6 @@ google/gemma-3-1b-it,Gemma 3 1B,int4,Apple M4 Pro,252.0,,,MLX,2026-07,mlx-coding
 google/gemma-3-1b-it,Gemma 3 1B,int4,Apple M4 Pro,250.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 google/gemma-3-1b-it,Gemma 3 1B,int4,Apple M5 Max,373.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 google/gemma-3-1b-it,Gemma 3 1B,int4,Apple M5 Max,371.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
-google/gemma-3-1b-it,Gemma 3 1B,q4-k-m,RTX 3060,211.58,10176.9,131072,llama.cpp,2026-07-13,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrjmpqlg02pimj01y3vyd2ww
 google/gemma-3-1b-it,Gemma 3 1B,Q4_K_M,RTX 5090,440.35,,100,Ollama,2026-11,redAi Lab,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
 google/gemma-3-1b-it,Gemma 3 1B,Q4,iPhone 17 Pro,106.14,,,mlx-swift,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
 google/gemma-3-1b-it,Gemma 3 1B,Q4,iPhone 17 Pro,104.86,,,mlx-swift,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
@@ -201,7 +198,6 @@ google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 3060,37.73,1151.0,4608,llama.cpp,20
 google/gemma-4-12B-it,Gemma 4 12B,q4-k-m,RTX 3060,36.96,892.7,32768,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyvz9bk0dofms017di2u5ts
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 3060,36.79,950.8,16896,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 google/gemma-4-12B-it,Gemma 4 12B,q4-0,RTX 3060 Ti,17.38,35.1,2048,llama.cpp,2026-06-15,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmqfmh4bg00cmmt01qujsk0yl
-google/gemma-4-12B-it,Gemma 4 12B,q4-0,RTX 3080,71.23,2698.8,32768,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsy7eupf0cszms017nvp2dye
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 3090,86.54,3272.0,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 3090,82.7,2960.7,4608,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 3090,80.19,2438.9,16896,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -211,7 +207,6 @@ google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 3090,67.76,904.9,131584,llama.cpp,2
 google/gemma-4-12B-it,Gemma 4 12B,4bit,RTX 3090,67.66,,,vllm,2026-08-21,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 google/gemma-4-12B-it,Gemma 4 12B,4-bpw,RTX 3090,65.5,,131072,tabbyapi,2026-09-02,Local AI Registry,MIT,
 google/gemma-4-12B-it,Gemma 4 12B,q4-k-m,RTX 3090,57.03,2487.6,512,llama.cpp,2026-07-19,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrscwdrf06dslg01xhlv7x9b
-google/gemma-4-12B-it,Gemma 4 12B,4-bpw,RTX 3090 Ti,70.4,,131072,tabbyapi,2026-09-02,Local AI Registry,MIT,
 google/gemma-4-12B-it,Gemma 4 12B,q4-0,RTX 4060 Laptop,30.5,631.0,247,llama.cpp,2026-09-11,Local AI Registry,MIT,
 google/gemma-4-12B-it,Gemma 4 12B,q4-0,RTX 4060 Laptop,30.0,681.2,511,llama.cpp,2026-09-11,Local AI Registry,MIT,
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX 4060 Ti,35.43,2185.7,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -281,7 +276,6 @@ google/gemma-4-12B-it,Gemma 4 12B,4bit,RTX 6000 Ada,45.05,,,vllm,2026-08-18,Loca
 google/gemma-4-12B-it,Gemma 4 12B,4bit,RTX 6000 Ada,42.03,,,vllm,2026-08-21,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 google/gemma-4-12B-it,Gemma 4 12B,4bit,RTX 6000 Ada,41.39,,,vllm,2026-08-17,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 google/gemma-4-12B-it,Gemma 4 12B,4bit,RTX 6000 Ada,39.11,,,vllm,2026-08-18,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-google/gemma-4-12B-it,Gemma 4 12B,4-bpw,RTX PRO 4000,58.4,,131072,tabbyapi,2026-09-02,Local AI Registry,MIT,
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX PRO 6000,150.41,9192.0,512,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX PRO 6000,143.62,8503.9,4608,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 google/gemma-4-12B-it,Gemma 4 12B,Q4_K_M,RTX PRO 6000,141.65,7495.3,16896,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -766,10 +760,7 @@ thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 36
 thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 366 GiB; attention stored in FP8 in the tuned build)",4x NVIDIA DGX Spark,24.2,1885.0,4096,"vLLM (Thinking Machines image + zrresearch GB10 Triton patch), 4-node, tuned build",,RigBase,CC BY 4.0,https://huggingface.co/umzcio/Inkling-2-Small-DGX-Spark
 thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 366 GiB; attention stored in FP8 in the tuned build)",4x NVIDIA DGX Spark,13.2,1642.0,32768,"vLLM (Thinking Machines image + zrresearch GB10 Triton patch), 4-node, tuned build",,RigBase,CC BY 4.0,https://huggingface.co/umzcio/Inkling-2-Small-DGX-Spark
 thinkingmachines/Inkling-2-Small,Inkling 2 Small,"NVFP4 (official checkpoint, 366 GiB; attention stored in FP8 in the tuned build)",4x NVIDIA DGX Spark,5.3,1211.0,131072,"vLLM (Thinking Machines image + zrresearch GB10 Triton patch), 4-node, tuned build",,RigBase,CC BY 4.0,https://huggingface.co/umzcio/Inkling-2-Small-DGX-Spark
-thinkingmachines/Inkling-Small,Inkling Small,iq4-xs,6x RTX 3090,47.36,148.1,262144,llama.cpp,2026-07-31,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cms90mh5r0045pm01lf9n6cre
-Kwaipilot/KAT-Coder-V2.5-Dev,KAT Coder V2.5 Dev,q4-k-m,NVIDIA DGX Spark,72.0,,32768,llama.cpp,2026-08-02,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsb59nkq004xqd01a04f0psj
 Kwaipilot/KAT-Coder-V2.5-Dev,KAT Coder V2.5 Dev,q4-k-l,RTX 4070,42.66,385.9,4096,llama.cpp,2026-08-15,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsuk8p8305ksms011zeiswvj
-moonshotai/Kimi-Linear-48B-A3B-Instruct,Kimi Linear 48B A3B,iq4-xs,RTX 5090,280.8,3733.3,32768,llama.cpp,2026-08-13,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsr2sedj00z6mr01roppmbu8
 Aleph-Alpha/Kolibri-1,Kolibri 1,Q4_K_M (47.45 GB),AMD Ryzen AI Max+ (Radeon 8060S),58.6,951.0,32768,"llama.cpp ROCm (Seraphiel102 fork 8798b65), -ngl 99, f16 KV",,RigBase,CC BY 4.0,https://git.mannheim.ccc.de/C3MA/AI_Benchmarks/commits/branch/main
 LiquidAI/LFM2-24B-A2B,LFM2 24B A2B,"MLX 4-bit (LFM2-24B-A2B-MLX-4bit), 4-bit affine KV cache",Apple M2 Max,91.7,950.4,16384,"oMLX v0.8.3, affine4 4-bit KV cache",,RigBase,CC BY 4.0,https://omlx.ai/benchmarks/performance/9f3w9xj3
 LiquidAI/LFM2-24B-A2B,LFM2 24B A2B,"MLX 4-bit (LFM2-24B-A2B-MLX-4bit), 4-bit affine KV cache",Apple M2 Max,80.5,897.7,32768,"oMLX v0.8.3, affine4 4-bit KV cache",,RigBase,CC BY 4.0,https://omlx.ai/benchmarks/performance/9f3w9xj3
@@ -801,11 +792,9 @@ LiquidAI/LFM2.5-1.2B-Instruct,LFM2.5 1.2B,int4_gpu (litert-community descriptor)
 LiquidAI/LFM2.5-1.2B-Instruct,LFM2.5 1.2B,int4_gpu (litert-community descriptor),iPhone 17 Pro,68.25,,,litert-lm,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
 LiquidAI/LFM2.5-1.2B-Instruct,LFM2.5 1.2B,int4_gpu (litert-community descriptor),iPhone 17 Pro,68.11,,,litert-lm,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
 LiquidAI/LFM2.5-1.2B-Instruct,LFM2.5 1.2B,int4_gpu (litert-community descriptor),iPhone 17 Pro,67.6,,,litert-lm,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
-LiquidAI/LFM2.5-1.2B-Thinking,LFM2.5 1.2B Thinking,q4-k-m,2x RTX 3060,251.2,14563.6,128000,llama.cpp,2026-05-28,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmpq1u0sh009hpl01pq2jp7ta
 LiquidAI/LFM2.5-2.6B,LFM2.5 2.6B,mlx-4bit,Apple M4 Pro,106.6,1092.6,64000,lmstudio,2026-08-12,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsqqubai00q8mr01lfuonow0
 LiquidAI/LFM2.5-2.6B,LFM2.5 2.6B,qad-q4-0,RTX 4060 Laptop,124.5,4583.3,1010,llama.cpp,2026-09-11,Local AI Registry,MIT,
 LiquidAI/LFM2.5-2.6B,LFM2.5 2.6B,qad-q4-0,RTX 4060 Laptop,119.7,4529.3,4076,llama.cpp,2026-09-11,Local AI Registry,MIT,
-LiquidAI/LFM2.5-2.6B,LFM2.5 2.6B,q4-k-m,RTX 5090,514.7,317.0,32768,ollama,2026-09-01,Local AI Registry,MIT,
 LiquidAI/LFM2.5-24B-A2B,LFM2.5 24B A2B,Unsloth UD-Q4_K_XL (13.9 GiB),AMD Ryzen AI Max+ (Radeon 8060S),100.2,2216.9,512,llama.cpp (Vulkan),,RigBase,CC BY 4.0,https://bryanlurer.com/posts/llm-bench/
 LiquidAI/LFM2.5-24B-A2B,LFM2.5 24B A2B,"Q4_K_M (LiquidAI GGUF, 14.5 GB)",Apple M2 Pro,78.5,811.4,512,"llama.cpp b11770 llama-bench (Metal, flash attention)",,RigBase,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
 LiquidAI/LFM2.5-24B-A2B,LFM2.5 24B A2B,Q4_K_M,RTX 4090,231.89,640.1,114,llama.cpp,2026-10-15,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_bqmpv9kncyd
@@ -894,8 +883,6 @@ LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Q4_K_M,NVIDIA DGX Spark,160.1,,,llama.cpp,2
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Q4_K_M,NVIDIA DGX Spark,155.26,,,llama.cpp,2026-08-18,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Q4_K_M,NVIDIA DGX Spark,119.25,,,llama.cpp,2026-08-17,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,q4-k-m,RTX 3060 Ti,224.82,4908.9,2048,llama.cpp,2026-06-15,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmqflre4r00bvmt016ysnls5u
-LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,q4-k-m,RTX 3070 Ti,291.0,,131072,llama.cpp,2026-09-03,Local AI Registry,MIT,
-LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,q4-k-m,RTX 3080,344.2,,131072,llama.cpp,2026-09-03,Local AI Registry,MIT,
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Q4_K_M,RTX 3090,339.32,,,llama.cpp,2026-08-22,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,q4-k-m,RTX 4060 Laptop,158.9,2122.8,1009,llama.cpp,2026-09-11,Local AI Registry,MIT,
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,q4-k-m,RTX 4060 Laptop,151.6,2368.4,4096,llama.cpp,2026-09-11,Local AI Registry,MIT,
@@ -968,9 +955,6 @@ poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M4 Pro,50.7,,32832,llama.cpp,2
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M4 Pro,16.55,,164032,llama.cpp,2026-08-18,Local AI Registry,MIT,
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M4 Pro,16.25,,164032,llama.cpp,2026-08-23,Local AI Registry,MIT,
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M4 Pro,8.96,,221120,llama.cpp,2026-07-15,Local AI Registry,MIT,
-poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M5 Max,134.7,,8256,llama.cpp,2026-07-15,Local AI Registry,MIT,
-poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M5 Max,101.65,,32832,llama.cpp,2026-07-15,Local AI Registry,MIT,
-poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M5 Max,27.19,,262080,llama.cpp,2026-07-15,Local AI Registry,MIT,
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M5 Pro,87.15,,8256,llama.cpp,2026-07-15,Local AI Registry,MIT,
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M5 Pro,63.89,,32832,llama.cpp,2026-07-15,Local AI Registry,MIT,
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-m,Apple M5 Pro,14.62,,221120,llama.cpp,2026-07-15,Local AI Registry,MIT,
@@ -984,10 +968,6 @@ poolside/Laguna-XS-2.1,Laguna XS 2.1,nvfp4,RTX 5090,207.15,,,vllm,2026-08-17,Loc
 poolside/Laguna-XS-2.1,Laguna XS 2.1,int4,RTX 5090,206.2,2122.0,2048,vllm,2026-08-17,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsxca9l50b5yms01yf4mn31y
 poolside/Laguna-XS-2.1,Laguna XS 2.1,nvfp4,RTX 6000 Ada,144.52,,,vllm,2026-07-06,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 poolside/Laguna-XS-2.1,Laguna XS 2.1,q4-k-s,RX 7700 XT,13.7,246.3,2048,vllm,2026-07-23,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrxvsybd01jyo401zb8pyble
-inclusionAI/Ling-2.6-flash,Ling 2.6 Flash,compressed-tensors-int4,RTX PRO 6000,94.87,7246.2,32768,sglang,2026-05-08,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmowsnfio00cio201phrnc2a5
-inclusionAI/Ling-2.6-flash,Ling 2.6 Flash,modelopt-fp4,RTX PRO 6000,89.97,9501.3,32768,sglang,2026-05-08,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmows2mmq00apo2014neofteh
-inclusionAI/Ling-2.6-flash,Ling 2.6 Flash,modelopt-fp4-experts-only-b16,RTX PRO 6000,84.12,8159.4,32768,sglang,2026-05-08,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmowsfxrj00bso2014kgqb6l8
-inclusionAI/Ling-2.6-flash,Ling 2.6 Flash,modelopt-fp4-mlp-only,RTX PRO 6000,82.97,5446.5,65536,sglang,2026-05-08,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmowslu3100cco201vfknbia4
 inclusionAI/Ling-3.0-tiny,Ling 3.0 tiny,q4-k-m,RTX 3060,157.0,3575.4,4096,llama.cpp,2026-08-11,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsp5fd3700jpmp01e6lyvt50
 inclusionAI/Ling-3.0-tiny,Ling 3.0 tiny,q4-k-m,Radeon AI PRO R9700,113.42,7088.9,2048,llama.cpp,2026-08-21,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmt2s99nw0h7zmv01v8hgyisp
 inclusionAI/Ling-3.2-flash,Ling 3.2 Flash,"NVFP4 experts, BF16 KV",4x NVIDIA DGX Spark,20.0,,,"vLLM nightly TP4 + 3 patches, 4 nodes, 1 stream",,RigBase,CC BY 4.0,https://github.com/tonyd2wild/Ling-3.2-flash-NVFP4-4x-DGX-Spark
@@ -1154,7 +1134,6 @@ mistralai/Mistral-Nemo-Instruct-2407,Mistral Nemo 12B,Q4_K_M,RTX 5090,162.25,,10
 mistralai/Mistral-Small-24B-Instruct-2501,Mistral Small 24B (2501),Q4_K_M,RTX 5090,93.35,,100,Ollama,2026-11,redAi Lab,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
 mistralai/Mistral-Small-3.1-24B-Instruct-2503,Mistral Small 3.1 24B,q4-k-m,Apple M3 Ultra,39.44,,8192,llama.cpp,2026-05-16,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmp7maldm00b6o401ibmjj5ms
 mistralai/Mistral-Small-3.1-24B-Instruct-2503,Mistral Small 3.1 24B,Q4_K_M,RTX 5090,92.45,,100,Ollama,2026-11,redAi Lab,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
-mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral Small 3.2 24B (2506),q4-k-m,2x RTX 3060,21.75,586.5,65536,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyor6fw0d4mms01yutjor1q
 mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral Small 3.2 24B (2506),Q4_K_M (14.3 GB),NVIDIA RTX Spark N1X,18.5,1183.0,512,"llama.cpp b12110 (CUDA, Windows on Arm)",,RigBase,CC BY 4.0,https://dev.to/maruhana/a-120b-model-ran-about-4x-faster-than-a-27b-one-8-local-llms-on-a-surface-laptop-ultra-5cpg
 mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral Small 3.2 24B (2506),Q4_K_M,RTX 3090,53.15,1897.1,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral Small 3.2 24B (2506),Q4_K_M,RTX 3090,51.07,1793.8,4608,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -1199,7 +1178,6 @@ meta-models/Muse-Spark-Open-816B-A42B,Muse Spark Open 816B,"NVFP4, 8,192-token c
 meta-models/Muse-Spark-Open-816B-A42B,Muse Spark Open 816B,"NVFP4, 8,192-token context",4x Apple M5 Ultra,36.73,,,"MLX, 4-node tensor parallel",,RigBase,CC BY 4.0,https://machinelearning.apple.com/research/mlx-distributed-inference
 Nanbeige/Nanbeige4.3-33B,Nanbeige4.3 33B,"IQ4_XS (bartowski GGUF, 18.6 GB)",Apple M2 Pro,9.5,77.7,512,"llama.cpp b11869 llama-bench (Metal, flash attention)",,RigBase,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
 Nanbeige/Nanbeige4.3-33B,Nanbeige4.3 33B,"Q4_K_M (bartowski GGUF, 20.8 GB)",Apple M2 Pro,7.9,75.8,512,"llama.cpp b11869 llama-bench (Metal, flash attention)",,RigBase,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
-nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Nemotron 3 Nano 30B A3B,q4-k-s,2x RTX 3060,86.2,905.1,262144,llama.cpp,2026-05-28,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmpq1po300091pl014y2iw1mu
 nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Nemotron 3 Nano 30B A3B,nvfp4,Apple M3 Ultra,103.39,,,mlx,2026-07-05,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Nemotron 3 Nano 30B A3B,nvfp4,Apple M3 Ultra,98.28,,,mlx,2026-07-04,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Nemotron 3 Nano 30B A3B,nvfp4,Apple M3 Ultra,94.49,,32832,mlx,2026-07-05,Local AI Registry,MIT,
@@ -1230,7 +1208,6 @@ nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Nemotron 3 Nano 30B A3B,NVFP4,RTX 600
 nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,Nemotron 3 Nano 4B,int4,Apple M4 Pro,102.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,Nemotron 3 Nano 4B,q4-k-s,Apple M5 Pro,63.17,1129.8,4224,llama.cpp,2026-07-01,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmr205eje01peld01titntt2h
 nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,Nemotron 3 Nano 4B,q4-k-m,RTX 3060,89.68,2340.0,4096,llama.cpp,2026-07-02,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmr3pknsy06y3pi01aads2g4l
-nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,Nemotron 3 Nano 4B,q4-k-m,RTX 5070,185.8,5377.5,32768,llama.cpp,2026-08-25,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmt86gy1j000eli01ca3cwwn0
 nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16,Nemotron 3 Nano 4B,Q4_K_M,RTX 5090,373.9,,100,Ollama,2026-11,redAi Lab,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
 nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16,Nemotron 3 Nano Omni 30B A3B,q4-k-m,Apple M5 Max,118.04,2037.2,2048,llama.cpp,2026-06-19,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmqljyjqc01bgnv01jivpy560
 nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16,Nemotron 3 Nano Omni 30B A3B,nvfp4,NVIDIA DGX Spark,55.67,,,vllm,2026-07-05,Local AI Registry,MIT,
@@ -1285,7 +1262,6 @@ nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B
 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B,UD-Q4_K_M,RTX 2080 Ti,64.9,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B,UD-Q4_K_M,RTX 2080 Ti,58.3,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B,"Q4_K_M (23.7 GiB, partial CPU offload)",RTX 3090,101.0,1039.0,,llama.cpp CUDA b11804,,RigBase,CC BY 4.0,https://llm-benchmark.de/benchmark/run-20261024-084507-2c110a
-nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B,iq4-xs,RTX 4070,35.04,398.2,262144,llama.cpp,2026-08-12,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmspbzw1300pkmp01v0rqlngc
 nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,Nemotron 3.5 Lightning 30B A3B,Unsloth UD-Q4_K_M,TITAN RTX,132.7,2422.0,512,llama.cpp b11222 (CUDA),,RigBase,CC BY 4.0,https://bryanlurer.com/posts/llm-bench/
 nvidia/Nemotron-Cascade-2-30B-A3B,Nemotron Cascade 2 30B A3B,q4-k-m,Apple M1 Max,57.5,1116.6,2048,ollama,2026-07-22,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrwh62u000clnz01z5xtctyx
 nvidia/Nemotron-Cascade-2-30B-A3B,Nemotron Cascade 2 30B A3B,q4-k-m,Apple M3 Ultra,95.41,,8192,llama.cpp,2026-05-02,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmoocc0xt001fjp04cxi5ii4q
@@ -1363,7 +1339,6 @@ ornith-ai/Ornith-1.5-35B-A3B,Ornith 1.5 35B A3B,Q4_K_M,RTX 2080 Ti,52.6,,,llama.
 ornith-ai/Ornith-1.5-35B-A3B,Ornith 1.5 35B A3B,Q4_K_M,RTX 2080 Ti,50.0,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 ornith-ai/Ornith-1.5-35B-A3B,Ornith 1.5 35B A3B,Q4_K_M,RTX 2080 Ti,47.4,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 ornith-ai/Ornith-1.5-35B-A3B,Ornith 1.5 35B A3B,Q4_K_M,RTX 2080 Ti,42.3,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
-ornith-ai/Ornith-1.5-35B-A3B,Ornith 1.5 35B A3B,q4-k-m,RTX 4070,51.62,500.9,32768,llama.cpp,2026-08-19,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmt0cxf290em9ms01t26mvcya
 ornith-ai/Ornith-1.5-9B,Ornith 1.5 9B,q4-k-m,RTX 5070,102.04,4046.7,2048,llama.cpp,2026-08-28,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmtc6sopl0007o601d7hqrj1z
 microsoft/phi-4,Phi 4,q4-k-m,2x RTX 3060,35.42,1153.9,512,llama.cpp,2026-07-12,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmri0m6p00141mj015luo9iev
 microsoft/phi-4,Phi 4,q4-k-m,2x RTX 3060,34.2,889.5,16384,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyor6ym0d4rms0194u5jikk
@@ -1455,7 +1430,6 @@ Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,q4-k-m,Apple M1 Max,48.7,1729.3,2048,ollama,
 Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,4bit,Apple M3 Pro,30.52,161.9,131,mlx,2026-04-28,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_llzv_g-ymaf
 Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,4bit,Apple M3 Pro,15.67,54.3,131,mlx,2026-04-28,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_e3t93rscswq
 Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,4bit,Apple M3 Ultra,139.57,190.0,131,mlx,2026-04-28,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_5r6rhiynenc
-Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,q4-k-m,RTX 4070 Super,77.4,,65536,llama.cpp,2026-04-26,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmofvuf7v0005jv046xvcrah0
 Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,Q4_K_M,RTX 5080,180.02,10152.3,488,Ollama,2026-08-12,iBlessi,CC BY 4.0,https://huggingface.co/datasets/iBlessi/rtx-5080-llm-throughput
 Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,Q4_K_M,RTX 5080,179.66,10133.1,488,Ollama,2026-08-12,iBlessi,CC BY 4.0,https://huggingface.co/datasets/iBlessi/rtx-5080-llm-throughput
 Qwen/Qwen2.5-7B-Instruct,Qwen2.5 7B,Q4_K_M,RTX 5080,176.79,9672.4,1674,Ollama,2026-08-12,iBlessi,CC BY 4.0,https://huggingface.co/datasets/iBlessi/rtx-5080-llm-throughput
@@ -1642,7 +1616,6 @@ Qwen/Qwen3-235B-A22B-Thinking-2507,Qwen3 235B A22B Thinking 2507,int4,Apple M3 U
 Qwen/Qwen3-30B-A3B,Qwen3 30B A3B,4-bit MLX (mlx-community),Apple M5 Ultra,162.2,7646.0,8192,mlx-lm 0.32.2 (MLX 0.32.4),,RigBase,CC BY 4.0,https://bohemiansilicon.com/blog/two-mac-studio-m5-ultra-same-local-ai-performance/
 Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen3 30B A3B (2507),q4-k-xl,Arc Pro B70,100.49,1464.1,2048,llama.cpp,2026-08-16,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmswd9mgo08nims01vjv4cyta
 Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen3 30B A3B (2507),q4-k-m,RTX 5090,312.9,1108.1,2048,lmstudio,2026-08-17,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsxpugfo0cemms01xohhnm8f
-Qwen/Qwen3-30B-A3B-Thinking-2507,Qwen3 30B A3B Thinking 2507,q4-k-m,2x RTX 3060,94.29,1073.4,65536,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyor4ry0d4ems01su66yl6z
 Qwen/Qwen3-32B,Qwen3 32B,q4-k-m,Apple M1 Max,9.0,281.6,2048,ollama,2026-07-22,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrwfvceq00bsnz0123uy43ft
 Qwen/Qwen3-32B,Qwen3 32B,Q4_K_M,RTX 3090,38.45,589.5,110,llama.cpp,2026-10-17,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_km62sybxga6
 Qwen/Qwen3-32B,Qwen3 32B,Q4_K_M,RTX 4090,43.47,778.6,110,llama.cpp,2026-10-14,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_ayy9rjgha5r
@@ -1797,7 +1770,6 @@ Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,4bit,Apple M5 Max,85.16,,4096,lmstudio,20
 Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,Q4_K_M,RTX 2080 Ti,41.4,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,Q4_K_M,RTX 2080 Ti,41.3,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,Q4_K_M,RTX 2080 Ti,40.8,,,llama.cpp,,Elvatis,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
-Qwen/Qwen3-Next-80B-A3B-Instruct,Qwen3 Next 80B A3B,nvfp4,NVIDIA DGX Spark,39.0,,32768,vllm,2026-08-02,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsb59swi0054qd01076dtv7m
 Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen3 VL 30B A3B,q4-k-m,Apple M5 Max,138.63,67121.5,8192,llama.cpp,2026-07-25,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cms0p66c900axs201zp6tqey8
 Qwen/Qwen3-VL-32B-Instruct,Qwen3 VL 32B,Q4_K_M,RTX 5090,62.6,,100,Ollama,2026-11,redAi Lab,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
 Qwen/Qwen3-VL-8B-Instruct,Qwen3 VL 8B,Q4_K_M,RTX 3060,61.52,1983.0,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,
@@ -1873,7 +1845,6 @@ Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,Q4,Apple M4 Max,421.05,,,mlx-swift,,john-rocky,MI
 Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,Q4,Apple M4 Max,420.86,,,mlx-swift,,john-rocky,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
 Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,int4,Apple M4 Pro,275.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,int4,Apple M5 Max,409.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
-Qwen/Qwen3.5-122B-A10B,Qwen3.5 122B A10B,ud-q4-k-xl,4x RTX 3090,51.28,467.2,65536,llama.cpp,2026-05-08,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmowcvbqf00qzp10175xz4fop
 Qwen/Qwen3.5-122B-A10B,Qwen3.5 122B A10B,"Unsloth UD-IQ4_XS (60.2 GB / 56.1 GiB, 3 shards)",AMD Ryzen AI Max+ (Radeon 8060S),23.6,,,"llama.cpp b11401 (Windows x64 Vulkan, unmodified)",,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/31839
 Qwen/Qwen3.5-122B-A10B,Qwen3.5 122B A10B,4bit,Apple M3 Ultra,51.12,,,mlx,2026-07-05,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 Qwen/Qwen3.5-122B-A10B,Qwen3.5 122B A10B,4bit,Apple M3 Ultra,50.4,,,mlx,2026-07-05,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
@@ -1907,7 +1878,6 @@ Qwen/Qwen3.5-2B,Qwen3.5 2B,Q4,iPhone 17 Pro,60.67,,,mlx-swift,,john-rocky,MIT,ht
 Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,int4,Apple M4 Pro,26.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,int4,Apple M5 Max,44.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,IQ4_XS (16.95 GiB),Intel Arc 140V (built in),25.58,379.1,8192,llama.cpp 12377 Vulkan (Mesa ANV),,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/10879
-Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,ud-q4-k-xl,NVIDIA DGX Spark,60.3,,262144,llama.cpp,2026-04-26,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmof50ova0007l4044pi2ppeb
 Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,ud-q4-k-xl,RTX 3090,124.4,811.0,2048,llama.cpp,2026-04-26,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmof7ls5a0003l604jnromcue
 Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,ud-q4-k-xl,RTX 4090,157.4,,2048,llama.cpp,2026-04-26,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmof7f8y90002ju04kejdop3a
 Qwen/Qwen3.5-35B-A3B,Qwen3.5 35B A3B,q4-k-m,RTX 5090,209.3,569.6,2048,lmstudio,2026-08-17,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsxpuj590ceyms01jqomkxdx
@@ -2016,7 +1986,6 @@ Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 3060,54.23,1800.4,4608,llama.cpp,2026-10-1
 Qwen/Qwen3.5-9B,Qwen3.5 9B,q4-1,RTX 3060,52.52,1656.2,4608,llama.cpp,2026-07-24,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrz00osl05iho401rtyvto1u
 Qwen/Qwen3.5-9B,Qwen3.5 9B,q4-k-m,RTX 3060,51.89,1457.9,32768,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyvz8zx0docms01bah9z5zv
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 3060,50.98,1613.1,16896,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
-Qwen/Qwen3.5-9B,Qwen3.5 9B,q4-k-m,RTX 3080 Ti,109.3,,131072,llama.cpp,2026-09-03,Local AI Registry,MIT,
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 3090,122.08,4632.1,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 3090,120.15,4544.7,4608,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 3090,113.85,4027.0,16896,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -2032,9 +2001,6 @@ Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 4060 Ti,44.05,2533.1,16896,llama.cpp,2026-
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 4070,79.8,4236.7,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 4070,77.75,4108.6,4608,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 4070,72.08,3557.3,16896,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
-Qwen/Qwen3.5-9B,Qwen3.5 9B,q4-k-m,RTX 4070 Ti,75.6,,131072,llama.cpp,2026-09-03,Local AI Registry,MIT,
-Qwen/Qwen3.5-9B,Qwen3.5 9B,q4-k-m,RTX 4080,106.6,,262144,llama.cpp,2026-09-03,Local AI Registry,MIT,
-Qwen/Qwen3.5-9B,Qwen3.5 9B,q4-k-m,RTX 4080 Super,99.5,,262144,llama.cpp,2026-09-03,Local AI Registry,MIT,
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 4090,141.55,9761.8,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M,RTX 4090,138.77,10050.0,4608,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.5-9B,Qwen3.5 9B,Q4_K_M (5.7 GB),RTX 4090,137.6,8584.0,19000,llama.cpp b11669 (CUDA),,RigBase,CC BY 4.0,https://measuredlocally.com/rtx-4090-desktop.html
@@ -2181,7 +2147,6 @@ Qwen/Qwen3.6-27B,Qwen3.6 27B,Q4_K_M,RTX 3090,40.1,1276.3,16896,llama.cpp,2026-10
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Q4_K_M,RTX 3090,38.48,1081.0,33280,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Q4_K_M,RTX 3090,35.15,836.8,66048,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.6-27B,Qwen3.6 27B,q4-k-m,RTX 3090,27.03,1131.3,512,llama.cpp,2026-07-20,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrss1tjs06vflg01lukamoq5
-Qwen/Qwen3.6-27B,Qwen3.6 27B,q4-k-m,RTX 3090 Ti,36.37,,73728,llama.cpp,2026-04-25,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmoerh82s0001l404jm347jzo
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Q4_K_M,RTX 4090,48.38,2795.4,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Q4_K_M,RTX 4090,47.71,2752.4,4608,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Q4_K_M,RTX 4090,47.14,349.5,112,llama.cpp,2026-10-14,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_d_wda_rw62f
@@ -2463,7 +2428,6 @@ Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Q4_K_M,RTX 3060,39.76,328.8,16896,llama.cpp
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,q4-k-m,RTX 3060,35.0,,131072,llama.cpp,2026-05-02,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmooopbvw0006jo047l68qlux
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,UD-Q4_K_XL,RTX 3060,31.97,232.9,512,llama.cpp,2026-10-28,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,UD-Q4_K_XL,RTX 3060,27.16,193.2,33280,llama.cpp,2026-10-28,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
-Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,iq4-k-m,RTX 3080,35.58,409.3,184320,llama.cpp,2026-05-08,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmoxkh3j500esml01xhu99xca
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Q4_K_M,RTX 3090,172.4,2763.0,,llama.cpp CUDA b11804,,RigBase,CC BY 4.0,https://llm-benchmark.de/benchmark/run-20261024-084507-2c110a
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Q4_K_M,RTX 3090,162.24,4362.3,512,"llama.cpp v0.7.0 llama-bench (CUDA), fully on GPU",,RigBase,CC BY 4.0,https://insiderllm.com/guides/nemotron-3-5-bolt-24gb-rtx-3090/
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Q4_K_M,RTX 3090,158.97,4053.3,512,llama.cpp,2026-10-16,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
@@ -2616,7 +2580,6 @@ Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,"UD-Q4_K_XL, ~16K real-text context, q4_0 K
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,"UD-Q4_K_XL, ~64K context",RX 7900 XTX,66.0,1368.0,65536,llama.cpp ROCm (llama-server),,RigBase,CC BY 4.0,https://gist.github.com/AshyIsMe/ef9dc0e57d7af5626f3935f55c38543a
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,q4-k-s,RX 7900 XTX,57.6,,640,llama.cpp,2026-04-25,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmoeusq0f0007l804y0oofytc
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,"UD-Q4_K_XL, ~245K context, q4_0 KV",RX 7900 XTX,38.3,641.0,245760,llama.cpp ROCm (llama-server),,RigBase,CC BY 4.0,https://gist.github.com/AshyIsMe/ef9dc0e57d7af5626f3935f55c38543a
-Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,q4-k-xl,RX 9070 XT,47.0,399.0,131072,llama.cpp,2026-05-16,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmp7ymlnl00j1o401tduzlt7q
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Q4_K_M,Radeon AI PRO R9700,117.69,,,llama.cpp Vulkan,,RigBase,CC BY 4.0,https://amdai.net/
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,q4-k-xl,Radeon AI PRO R9700,109.32,2764.7,2048,llama.cpp,2026-07-14,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrk4mk2u030tmj014p9av7dj
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,q4-k-xl,Radeon AI PRO R9700,78.64,2883.3,2048,llama.cpp,2026-08-19,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmt0g7u1w0es9ms017xwo2pk0
@@ -2668,7 +2631,6 @@ Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,42.9,1506.7,512,llama.cpp,2026-10-2
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,42.61,,,llamacpp,2026-11-03,maluramichael,CC BY 4.0,https://github.com/maluramichael/llm-benchmarks
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,42.4,1437.6,4608,llama.cpp,2026-10-26,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,41.37,174.5,154,ollama,2026-11-04,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_sf9x2u7872j
-Qwen/Qwen3.8-27B,Qwen3.8 27B,q4-k-m,RTX 3090,40.8,325.0,32768,ollama,2026-08-15,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsurfonh06t1ms01sq2vmpx4
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,40.6,1234.1,16896,llama.cpp,2026-10-26,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,39.0,1226.0,8192,llama.cpp server,,RigBase,CC BY 4.0,https://joshuawarren.com/blog/qwen38-27b-on-an-rtx-3090-llama-cpp-server-speeds/
 Qwen/Qwen3.8-27B,Qwen3.8 27B,UD-Q4_K_XL (GGUF),RTX 3090,38.8,1027.0,512,"llama.cpp llama-bench, 1 GPU at 350 W",,RigBase,CC BY 4.0,https://alexander-ollman.github.io/qwen3.8-on-rtx3090/log.html
@@ -2677,8 +2639,6 @@ Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,38.6,482.7,154,llama.cpp build 1180
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,38.1,1208.6,3224,llama.cpp build 11803 (a37cc4610),,RigBase,CC BY 4.0,https://llm-speed.com/can-run/qwen3-8-27b/rtx-3090
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,37.65,368.5,154,llama.cpp,2026-10-14,llm-speed,CC BY 4.0,https://llm-speed.com/r/r_ptct8o01o5l
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Q4_K_M,RTX 3090,35.48,820.1,66048,llama.cpp,2026-10-26,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
-Qwen/Qwen3.8-27B,Qwen3.8 27B,int4-w4a16,RTX 3090,16.0,,,vllm,2026-08-23,Local AI Registry,MIT,
-Qwen/Qwen3.8-27B,Qwen3.8 27B,int4-w4a16,RTX 3090 Ti,54.5,,40960,vllm,2026-09-02,Local AI Registry,MIT,
 Qwen/Qwen3.8-27B,Qwen3.8 27B,UD-Q4_K_M,RTX 4050 Laptop,4.2,132.9,512,llama.cpp,2026-11-26,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 Qwen/Qwen3.8-27B,Qwen3.8 27B,UD-Q4_K_M,RTX 4050 Laptop,3.81,170.3,4608,llama.cpp,2026-11-26,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 Qwen/Qwen3.8-27B,Qwen3.8 27B,UD-Q4_K_M,RTX 4050 Laptop,1.83,20.2,512,llama.cpp,2026-11-26,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
@@ -2770,7 +2730,6 @@ Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,UD-Q4_K_M,RTX 5090,60.5,1230.3,4608,llama.cpp,2
 empero-ai/Qwythos-9B-Claude-Mythos-5-1M,Qwythos 9B,q4-k-m,RTX 3090,85.17,3418.4,512,llama.cpp,2026-07-21,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmru5152208v4lg01thfhs418
 empero-ai/Qwythos-9B-Claude-Mythos-5-1M,Qwythos 9B,q4-k-m,RTX 4070,74.5,3353.4,4096,llama.cpp,2026-08-03,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsdg3a7y008lpp012gjqgzor
 empero-ai/Qwythos-9B-v2,Qwythos 9B v2,q4-k-m,2x RTX 3060,55.43,1680.6,512,llama.cpp,2026-07-15,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrldhi5y070vmj01fj5of9e2
-empero-ai/Qwythos-9B-v2,Qwythos 9B v2,q4-k-m,RTX 3060,51.06,1446.7,32768,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyvz9uj0donms011f86emb7
 empero-ai/Qwythos-9B-v2,Qwythos 9B v2,q4-k-m,RTX 3090,85.2,3444.7,1024,llama.cpp,2026-07-21,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmru516ve08v7lg01rnk3hjw6
 empero-ai/Qwythos-9B-v2,Qwythos 9B v2,q4-k-m,RX 7700 XT,50.2,246.9,2048,vllm,2026-07-14,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrkv6elp05hbmj0177wfqg84
 KRAFTON/Raon-1-mini-preview,Raon 1 Mini Preview,IQ4_XS GGUF,RX 7900 XTX,75.46,,,llama.cpp KRAFTON fork + PR #1 kernel profile (ROCm 7.2.1),,RigBase,CC BY 4.0,https://github.com/krafton-ai/llama.cpp/pull/1
@@ -2806,7 +2765,6 @@ XHToken/Spark-X2.6-4B,Spark X2.6 4B,Q4_K_M,RTX 4050 Laptop,53.02,2974.4,4608,lla
 XHToken/Spark-X2.6-4B,Spark X2.6 4B,Q4_K_M,RTX 4050 Laptop,52.66,2396.4,512,ollama,2026-11-26,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 XHToken/Spark-X2.6-4B,Spark X2.6 4B,Q4_K_M,RTX 5090,353.78,20859.4,512,llama.cpp,2026-11-30,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 XHToken/Spark-X2.6-4B,Spark X2.6 4B,Q4_K_M,RTX 5090,328.02,20262.0,4608,llama.cpp,2026-11-30,Khadim Hussain,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
-stepfun-ai/Step-3.7-Flash,Step 3.7 Flash,q4-k-s,8x RTX 3090,52.7,,262144,llama.cpp,2026-06-03,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmpxu5n4x00fdr101qc0gdlrc
 stepfun-ai/Step-3.7-Flash,Step 3.7 Flash,IQ4_XS,Apple M3 Ultra,59.01,,,llama.cpp,2026-07-21,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 stepfun-ai/Step-3.7-Flash,Step 3.7 Flash,Q4_K_S,Apple M3 Ultra,57.7,,,llama.cpp,2026-07-23,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 stepfun-ai/Step-3.7-Flash,Step 3.7 Flash,iq4-xs,Apple M3 Ultra,51.51,,32832,llama.cpp,2026-07-21,Local AI Registry,MIT,
@@ -2837,16 +2795,8 @@ openai/gpt-oss-120b,gpt-oss 120B,"MXFP4, 32K context",AMD Ryzen AI Max+ 495 (Rad
 openai/gpt-oss-120b,gpt-oss 120B,MXFP4,Apple M2 Ultra,79.68,1101.3,8192,llama.cpp,,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/4167
 openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M3 Ultra,66.83,,,mlx,2026-07-05,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M3 Ultra,61.12,,,mlx,2026-08-24,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M3 Ultra,53.82,,32831,mlx,2026-07-05,Local AI Registry,MIT,
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M3 Ultra,48.84,,32832,mlx,2026-08-24,Local AI Registry,MIT,
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M3 Ultra,38.74,,65600,mlx,2026-08-24,Local AI Registry,MIT,
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M3 Ultra,30.47,,127039,mlx,2026-07-05,Local AI Registry,MIT,
 openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M4 Max,61.79,,,mlx,2026-07-09,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M4 Max,47.13,,32831,mlx,2026-07-09,Local AI Registry,MIT,
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M4 Max,21.22,,131007,mlx,2026-07-09,Local AI Registry,MIT,
 openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M5 Max,70.54,,,mlx,2026-07-04,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M5 Max,51.53,,32831,mlx,2026-07-04,Local AI Registry,MIT,
-openai/gpt-oss-120b,gpt-oss 120B,mxfp4-q8,Apple M5 Max,26.99,,127039,mlx,2026-07-04,Local AI Registry,MIT,
 openai/gpt-oss-120b,gpt-oss 120B,MXFP4-Q8 MLX (mlx-community),Apple M5 Ultra,121.4,5143.0,8192,mlx-lm 0.32.2 (MLX 0.32.4),,RigBase,CC BY 4.0,https://bohemiansilicon.com/blog/two-mac-studio-m5-ultra-same-local-ai-performance/
 openai/gpt-oss-120b,gpt-oss 120B,"MXFP4 (Ollama gpt-oss:120b, 65 GB)",Apple M5 Ultra,95.0,2588.0,15000,Ollama 0.40.13 (llamacpp runner),,RigBase,CC BY 4.0,https://www.reddit.com/r/LocalLLM/comments/1xlatgd/m5_ultra_96gb_64core_gpu_numbers_ollama_mlx/
 openai/gpt-oss-120b,gpt-oss 120B,mxfp4,NVIDIA DGX Spark,34.4,,32768,vllm,2026-08-02,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsb4ptw5004lqd01nmz8pz4c
@@ -2856,39 +2806,21 @@ openai/gpt-oss-120b,gpt-oss 120B,Q4_K_M,RTX PRO 6000,276.94,9016.9,512,llama.cpp
 openai/gpt-oss-120b,gpt-oss 120B,Q4_K_M,RTX PRO 6000,249.85,8761.2,4608,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 openai/gpt-oss-120b,gpt-oss 120B,Q4_K_M,RTX PRO 6000,242.46,7707.9,16896,llama.cpp,2026-10-18,LocalLLMAdvisor,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 openai/gpt-oss-120b,gpt-oss 120B,MXFP4,RTX PRO 6000,196.31,5315.6,8192,llama.cpp,,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/15396
-openai/gpt-oss-20b,gpt-oss 20B,q4-k-m,2x RTX 3060,93.44,895.4,65536,llama.cpp,2026-08-18,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmsyor53a0d4hms01cyj8vns9
 openai/gpt-oss-20b,gpt-oss 20B,"MXFP4 (12.1 GB GGUF), reasoning low",AMD Ryzen AI Max+ (Radeon 8060S),67.2,1220.0,15000,llama.cpp b11669 (Vulkan),,RigBase,CC BY 4.0,https://measuredlocally.com/strix-halo.html
 openai/gpt-oss-20b,gpt-oss 20B,MXFP4,Apple M1 Max,75.15,843.0,8192,llama.cpp,,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/15396
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4,Apple M1 Max,74.64,916.2,2048,llama.cpp,2026-08-21,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmt38y1zc0lprmv01ft85edfl
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4,Apple M1 Max,62.4,513.2,2048,ollama,2026-07-22,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmrwfvaao00benz01pmfari26
 openai/gpt-oss-20b,gpt-oss 20B,"Q4_K_M (unsloth GGUF, 11.6 GB)",Apple M2 Pro,59.7,547.9,512,"llama.cpp b11944 llama-bench (Metal, flash attention)",,RigBase,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
 openai/gpt-oss-20b,gpt-oss 20B,"MXFP4 (ggml-org GGUF, 12.1 GB)",Apple M2 Pro,56.3,559.7,512,"llama.cpp b11944 llama-bench (Metal, flash attention)",,RigBase,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
 openai/gpt-oss-20b,gpt-oss 20B,MXFP4,Apple M2 Ultra,116.08,1889.8,8192,llama.cpp,,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/4167
 openai/gpt-oss-20b,gpt-oss 20B,MXFP4,Apple M3 Ultra,115.52,2308.2,8192,"llama.cpp (Metal, llama-bench)",,RigBase,CC BY 4.0,https://github.com/geerlingguy/ai-benchmarks/issues/42
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M3 Ultra,106.98,,,mlx,2026-07-05,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M3 Ultra,102.96,,,mlx,2026-07-05,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M3 Ultra,79.43,,32831,mlx,2026-07-05,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M3 Ultra,73.26,,32831,mlx,2026-07-05,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M3 Ultra,45.85,,127039,mlx,2026-07-05,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M3 Ultra,40.33,,131007,mlx,2026-07-05,Local AI Registry,MIT,
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Max,101.21,,,mlx,2026-07-09,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
 openai/gpt-oss-20b,gpt-oss 20B,MXFP4,Apple M4 Max,92.36,1030.3,8192,llama.cpp,,RigBase,CC BY 4.0,https://github.com/ggml-org/llama.cpp/discussions/15396
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Max,86.12,,,mlx,2026-08-09,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Max,68.34,,32831,mlx,2026-07-09,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Max,57.27,,32831,mlx,2026-08-09,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Max,35.23,,131007,mlx,2026-07-09,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Max,29.26,,131007,mlx,2026-08-09,Local AI Registry,MIT,
 openai/gpt-oss-20b,gpt-oss 20B,int4,Apple M4 Pro,88.0,,,MLX,2026-07,mlx-coding-bench,MIT,https://github.com/weklund/mlx-coding-bench
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Pro,64.02,,,mlx,2026-07-04,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Pro,40.88,,32831,mlx,2026-07-04,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M4 Pro,19.08,,131007,mlx,2026-07-04,Local AI Registry,MIT,
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M5 Max,112.57,,,mlx,2026-07-04,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M5 Max,79.41,,32831,mlx,2026-07-04,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M5 Max,41.3,,127039,mlx,2026-07-04,Local AI Registry,MIT,
 openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M5 Pro,72.38,,,mlx,2026-07-04,Local AI Registry,MIT,https://github.com/0xSero/local-ai-registry
-openai/gpt-oss-20b,gpt-oss 20B,q4-k-m,Apple M5 Pro,69.45,1235.2,4224,llama.cpp,2026-07-01,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmr1zmvq601otld01prpkme22
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M5 Pro,48.04,,32831,mlx,2026-07-04,Local AI Registry,MIT,
-openai/gpt-oss-20b,gpt-oss 20B,mxfp4-q8,Apple M5 Pro,23.39,,127039,mlx,2026-07-04,Local AI Registry,MIT,
 openai/gpt-oss-20b,gpt-oss 20B,MXFP4,Arc Pro B70,134.2,1296.0,4096,llama.cpp b12128 (SYCL),,RigBase,CC BY 4.0,https://gearvn.com/blogs/danh-gia-tu-van/so-sanh-gpu-ai-local-b70-r9700-rtx-5070-ti
 openai/gpt-oss-20b,gpt-oss 20B,"MXFP4 (12.1 GB GGUF), reasoning low",NVIDIA RTX Spark N1X,80.4,4415.0,15000,"llama.cpp b11669 (CUDA, Windows on Arm)",,RigBase,CC BY 4.0,https://measuredlocally.com/rtx-spark.html
 openai/gpt-oss-20b,gpt-oss 20B,q4-k-m,RTX 3060,74.0,,2048,ollama,2026-05-13,Local AI Registry,MIT,https://www.localmaxxing.com/en/runs/cmp4l5mj4001pql012k5ewbek

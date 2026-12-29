@@ -1,12 +1,12 @@
 source,tests,licence,link
-oMLX users,3495,"CC BY 4.0 / not stated, linked only",https://omlx.ai/benchmarks
+oMLX users,3492,"CC BY 4.0 / not stated, linked only",https://omlx.ai/benchmarks
 llama.cpp community tests,1372,"CC BY 4.0 / not stated, linked only",https://github.com/ggml-org/llama.cpp/discussions/15013
-Local AI Registry,1079,MIT,https://github.com/0xSero/local-ai-registry
+Local AI Registry,1043,MIT,https://github.com/0xSero/local-ai-registry
 LocalScore,513,"not stated, linked only",https://www.localscore.ai
 LocalLLMAdvisor,431,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 john-rocky,353,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
-localmaxxing.com,303,MIT,https://www.localmaxxing.com/en/runs/cmrxhw662007do401l63khn34
 Hardware Corner,301,"not stated, linked only",https://www.hardware-corner.net/gpu-llm-benchmarks/
+localmaxxing.com,271,MIT,https://www.localmaxxing.com/en/runs/cmrxhw662007do401l63khn34
 Nitish Goud,164,CC BY 4.0,https://huggingface.co/datasets/Nitish-Goud/local-llm-8gb-vram-benchmark
 Hugging Face posts,101,"CC BY 4.0 / not stated, linked only",https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF
 Khadim Hussain,76,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
