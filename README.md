@@ -4,7 +4,7 @@ Which AI model runs best on your computer, how fast it writes, and how smart it 
 
 **[Pick your computer on the Index](https://greencube.app/local-ai-index)**
 
-This repository holds the numbers behind that page: 692 open models, 200 computers and 7,864 speed tests, with a link to where each one came from.
+This repository holds the numbers behind that page: 697 open models, 200 computers and 7,864 speed tests, with a link to where each one came from.
 
 ## Send your speed
 
@@ -34,7 +34,7 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 
 **Speed.** Tests of the 4-bit version of a model, one user, no draft model. We show the middle result and the range around it.
 
-**Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid 54 known results and worked them out again, half came within 3 points. A model gets a rank when at least two of its tests were run by somebody other than its maker. A model that only its maker has tested gets no score. Last updated on 25 December 2026.
+**Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid 54 known results and worked them out again, half came within 3 points. A model gets a rank when at least two of its tests were run by somebody other than its maker. A model that only its maker has tested gets no score. Last updated on 29 December 2026.
 
 **What we don't count.**
 
@@ -56,7 +56,7 @@ The scripts are in [method](method). They need the original files, which we can'
 
 ## Who makes this
 
-The team behind [GreenCube](https://greencube.app), an app that runs AI models on Windows. The 25 speeds we measured ourselves are marked `GreenCube` in the source column and follow the same rules as the rest.
+The team behind [GreenCube](https://greencube.app), an open-source app that runs AI models on Windows and Linux. The 25 speeds we measured ourselves are marked `GreenCube` in the source column and follow the same rules as the rest.
 
 ## Licence
 

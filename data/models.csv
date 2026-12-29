@@ -225,6 +225,7 @@ Gemma 3 270m,google/gemma-3-270m-it,Google,2025-07,gemma,0.3,no,0.3,no,11.9,2.7,
 SmolLM2 360M,HuggingFaceTB/SmolLM2-360M-Instruct,Hugging Face,2024-10,apache-2.0,0.36,no,0.3,no,10.3,2.8,224,"EuroEval, English; OpenWeights Bench",llama.cpp and apps built on it
 SmolLM2 135M,HuggingFaceTB/SmolLM2-135M-Instruct,Hugging Face,2024-10,apache-2.0,0.13,no,0.1,no,7.4,2.1,225,"EuroEval, English; OpenWeights Bench",llama.cpp and apps built on it
 A.X K2,skt/A.X-K2,SK Telecom,2026-07,apache-2.0,691.7,yes,415.0,yes,,,,AIME 2026 (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker),llama.cpp and apps built on it
+Agent Venus 125B A6B,inclusionAI/Agent-Venus-125BA6B,Ant Group,2026-12,other,180.0,yes,123.4,no,,,,,llama.cpp and apps built on it
 Agent Venus 35B A3B,inclusionAI/Agent-Venus-35BA3B,Ant Group,2026-12,apache-2.0,56.8,yes,36.1,no,,,,,llama.cpp and apps built on it
 AgentCPM Explore 4B,openbmb/AgentCPM-Explore,OpenBMB,2026-01,apache-2.0,4.0,no,2.7,no,,,,,llama.cpp and apps built on it
 AgentCPM Report 8B,openbmb/AgentCPM-Report,OpenBMB,2026-01,apache-2.0,8.2,no,5.0,no,,,,,llama.cpp and apps built on it
@@ -335,7 +336,7 @@ InternLM2.5 20B,internlm/internlm2_5-20b-chat,Shanghai AI Lab,2024-07,other,19.9
 Jamba v0.1,ai21labs/Jamba-v0.1,AI21 Labs,2024-03,apache-2.0,51.6,yes,31.2,no,,,,,llama.cpp and apps built on it
 Jan Nano 4B,Menlo/Jan-nano,Jan,2025-06,apache-2.0,4.0,no,2.5,no,,,,,llama.cpp and apps built on it
 Jan v1 4B,janhq/Jan-v1-4B,Jan,2025-08,apache-2.0,4.02,no,2.5,no,,,,,llama.cpp and apps built on it
-Janus Pro 1B,deepseek-ai/Janus-Pro-1B,DeepSeek,2025-01,mit,0.0,no,1.0,no,,,,,llama.cpp and apps built on it
+Janus Pro 1B,deepseek-ai/Janus-Pro-1B,DeepSeek,2025-01,mit,1.3,no,1.0,no,,,,,llama.cpp and apps built on it
 Janus Pro 7B,deepseek-ai/Janus-Pro-7B,DeepSeek,2025-01,mit,7,no,4.2,no,,,,,llama.cpp and apps built on it
 JoyAI LLM Flash,jdopensource/JoyAI-LLM-Flash,JD,2026-02,,49.3,no,29.6,yes,,,,GPQA Diamond (maker); MMLU-Pro (maker),llama.cpp and apps built on it
 K-EXAONE 236B A23B,LGAI-EXAONE/K-EXAONE-236B-A23B,LG,2025-12,other,237.1,yes,143.5,no,,,,GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker); MMLU-Pro (maker),llama.cpp and apps built on it
@@ -557,6 +558,7 @@ SmolVLM2 2.2B,HuggingFaceTB/SmolVLM2-2.2B-Instruct,Hugging Face,2025-02,apache-2
 Solar Open 100B,upstage/Solar-Open-100B,Upstage,2025-12,other,102.65,yes,62.3,no,,,,,llama.cpp and apps built on it
 Solar Open2 250B,upstage/Solar-Open2-250B,Upstage,2026-07,other,250.3,yes,150.2,yes,,,,AIME 2026 (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); MMLU-Pro (maker); SWE-bench Verified (maker),llama.cpp and apps built on it
 Soma 1X Lite 2B,AminiTech/Soma-1X-lite,Amini,2026-11,apache-2.0,2.2,no,1.2,no,,,,,llama.cpp and apps built on it
+Spark X2.5 1.7B,XHToken/Spark-X2.5-1.7B,XHToken,2026-08,apache-2.0,1.71,no,1.1,no,,,,,llama.cpp and apps built on it
 Spark X2.5 4B,XHToken/Spark-X2.5-4B,XHToken,2026-08,apache-2.0,4.1,no,2.6,no,,,,,llama.cpp and apps built on it
 Spark X2.6 4B,XHToken/Spark-X2.6-4B,XHToken,2026-10,apache-2.0,4.1,no,2.6,no,48.1,8.4,,OpenWeights Bench,llama.cpp and apps built on it
 Stable Code 3B,stabilityai/stable-code-3b,Stability AI,2024-01,other,2.8,no,1.7,no,,,,,llama.cpp and apps built on it
@@ -619,6 +621,7 @@ ERNIE 4.5 VL 28B A3B Thinking,baidu/ERNIE-4.5-VL-28B-A3B-Thinking,Baidu,2025-11,
 FLUNG 8B,black-forest-labs/flung-8b,Black Forest Labs,2026-12,cc-by-nc-4.0,9.0,,,,,,,,"A GGUF exists, but it needs a changed version of llama.cpp. Also runs with Transformers."
 FastVLM 0.5B,apple/FastVLM-0.5B,Apple,2025-08,apple-amlr,0.76,,,,,,,,Runs with Apple’s own code or Transformers.
 Fuyu 8B,adept/fuyu-8b,Adept,2023-10,cc-by-nc-4.0,9.4,,,,,,,,"No GGUF yet. Runs with Transformers, a Python toolkit."
+Gemma 4 E2B Skyfall,KamilPyc/gemma-4-E2B-skyfall-coreai,KamilPyc,2026-12,apache-2.0,,,,,,,,,"Runs only on Macs with an Apple chip and macOS 27, with LiteRT-LM, Google’s own program."
 GigaEdge 129M,ai-sage/GigaEdge-LLM,Sber,2026-11,mit,0.13,,,,,,,,Runs only with its maker’s own kit for smart homes.
 GroundAnything VLM,GroundingPI/GroundAnything-VLM,GroundingPI,2026-09,other,4.8,,,,,,,,"Runs with its maker’s version of SGLang, on servers."
 HRM Text 1B,sapientinc/HRM-Text-1B,Sapient Intelligence,2026-05,apache-2.0,1.18,,,,,,,,"Runs with Transformers, a Python toolkit. Nobody has made a 4-bit GGUF yet."
@@ -642,7 +645,9 @@ Llama 3.2 90B Vision,meta-llama/Llama-3.2-90B-Vision-Instruct,Meta,2024-09,llama
 LocateAnything 3B,nvidia/LocateAnything-3B,NVIDIA,2026-03,other,3.8,,,,,,,,"A GGUF exists, but it needs a changed version of llama.cpp. Also runs with Transformers."
 LongCat Flash Lite,meituan-longcat/LongCat-Flash-Lite,Meituan,2026-01,mit,69.1,,,,,,,,"A GGUF exists, but it needs a changed version of llama.cpp. Also runs with SGLang."
 LongCat Next,meituan-longcat/LongCat-Next,Meituan,2026-03,mit,74.3,,,,,,,,"No GGUF yet. Runs with Transformers or SGLang, on several big graphics cards."
+Loyal Puli 1.5 30B,LoyalAI/Loyal-Puli-1.5-30B,Loyal AI,2026-12,other,27.85,,,,,,,,"Runs with its maker’s own code on a Mac or an NVIDIA card. Its small GGUF needs a changed version of llama.cpp, and the normal GGUF is bigger."
 Loyal Puli 30B,LoyalAI/Loyal-Puli-30B,Loyal AI,2026-12,other,27.85,,,,,,,,"Runs with its maker’s own code, or with vLLM after unpacking it. The normal GGUF is much bigger than the original."
+Marin Mochi 535B A23B,open-athena/Marin-Mochi-535B-A23B,Marin,2026-11,other,535.5,,,,,,,,"No GGUF yet. Runs with its maker’s version of vLLM, on servers."
 Ming Flash Omni 2.0,inclusionAI/Ming-flash-omni-2.0,Ant Group,2026-02,mit,104.2,,,,,,,,No GGUF yet. Runs with its maker’s own code.
 MiniCPM SALA 9B,openbmb/MiniCPM-SALA,OpenBMB,2026-02,apache-2.0,9.5,,,,,,,,No GGUF yet. Runs with Transformers or its maker’s version of SGLang.
 MiniMax M1 80k,MiniMaxAI/MiniMax-M1-80k,MiniMax,2025-06,apache-2.0,456.1,,,,,,,,"No GGUF yet. Runs with vLLM, on servers."
