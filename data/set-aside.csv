@@ -10,11 +10,17 @@ about three times away from everything else known,Qwen2.5 3B,4-bit (MLX),Apple M
 about three times away from everything else known,Qwen2.5 3B,4-bit (MLX),Apple M1 Pro,see link,MLX,GitHub: devYRPauli/turboquant-m1pro-evaluation,https://github.com/devYRPauli/turboquant-m1pro-evaluation/blob/main/README.md
 about three times away from everything else known,Qwen2.5 3B,int4,Apple M5 Max,209.0,MLX,GitHub: weklund/mlx-coding-bench,https://github.com/weklund/mlx-coding-bench
 about three times away from everything else known,Qwen3.5 35B A3B,Q4_K - Medium,Apple M4,see link,llama.cpp,Hugging Face posts,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
+about three times away from everything else known,MiniMax M3,mxfp4,4x RTX PRO 6000,113.0,vllm,Local AI Registry,
 about three times away from everything else known,Llama 3.2 1B,Q4_K_M,RTX 5080 Laptop,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/3558
 about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,llama.cpp (ROCm),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-14807647
 about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,llama.cpp (ROCm),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-14807647
 about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,ROCm,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021
 about three times away from everything else known,Llama 2 7B,Q4_0,Radeon 880M (built in),see link,ROCm,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021
+about three times away from everything else known,MiniCPM5 1B,q4-k-m,2x RTX 3060,125.9,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmpq1ssmp0098pl0165kg4ifg
+about three times away from everything else known,Qwen3 0.6B,q4-k-m,2x RTX 3060,316.63,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmrh7c3fi00a4mj01qnlttipf
+about three times away from everything else known,Qwen3 30B A3B (2507),q4-k-m,RX 7900 XTX,47.8,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmoeufbnr000ql604wctafc0s
+about three times away from everything else known,Qwen3 Coder 30B A3B,q4-k-m,RX 7900 XTX,43.8,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmrlfrnz60bw6mj01g4ytl79y
+about three times away from everything else known,Qwen3 Coder 30B A3B,q4-k-m,RX 7900 XTX,46.9,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmoeu8m92000fl604nt2wtvkj
 about three times away from everything else known,DeepSeek R1 0528 Qwen3 8B,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nv42y8vk
 about three times away from everything else known,DeepSeek R1 Distill Qwen 7B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u8630pfx
 about three times away from everything else known,DeepSeek R1 Distill Qwen 7B,4bit,Apple M1,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/nyhmacvb
@@ -28,6 +34,32 @@ about three times away from everything else known,Qwen3 14B,4bit,Apple M4,see li
 about three times away from everything else known,Qwen3 14B,4bit,Apple M4,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/62jal4gp
 app not using the card properly,CodeLlama 34B,EXL2 4.0bpw H6,Tesla P40,see link,ExLlamaV2,GitHub: turboderp-org/exllamav2,https://github.com/turboderp-org/exllamav2/issues/40
 app not using the card properly,Llama 2 7B,EXL2 4bpw,RTX 3090,see link,ExLlamaV2,GitHub: turboderp-org/exllamav2,https://github.com/turboderp-org/exllamav2/discussions/119
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-IQ4_XS,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_M,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_XL,RTX 5090,see link,llama.cpp,Khadim Hussain,
+app not using the card properly,Qwen3.8 27B,UD-Q4_K_XL,RTX 5090,see link,llama.cpp,Khadim Hussain,
 app not using the card properly,Gemma 4 12B,q4km,RTX PRO 6000,132.85,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
 app not using the card properly,Gemma 4 12B,Q4_K_M,RTX PRO 6000,132.85,llama.cpp,Local AI Registry,https://github.com/0xSero/local-ai-registry
 app not using the card properly,Gemma 4 12B,4bit,RTX PRO 6000,109.57,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
@@ -162,6 +194,7 @@ app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,32.53,vllm,Local 
 app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,30.25,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
 app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,28.31,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
 app not using the card properly,Qwen3.8 27B,nvfp4,RTX PRO 6000,26.54,vllm,Local AI Registry,https://github.com/0xSero/local-ai-registry
+app not using the card properly,Qwen3.8 27B,q4-k-m,RTX 5090,82.0,ollama,Local AI Registry,
 app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/937
 app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX 5090,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/155
 app not using the card properly,Llama 3.1 8B,Q4_K_M,RTX PRO 6000,see link,llamafile,LocalScore,https://www.localscore.ai/accelerator/1344
@@ -251,7 +284,9 @@ app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (C
 app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-15095402
 app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,Vulkan,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879
 app not using the card properly,Llama 2 7B,Q4_0,Tesla P100,see link,Vulkan,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879
+app not using the card properly,Qwen3.8 27B,q4-k-s,RTX 5090,80.9,lmstudio,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmst8b1tv02wpms01tyncqz34
 faster than memory allows,qwen3.8:27b,Q4_K_M,RTX 3090,74.58,ollama,GitHub: maluramichael/llm-benchmarks,https://github.com/maluramichael/llm-benchmarks
+faster than memory allows,Qwen3.5 9B,q4-k-m,RTX 5090,2170.2,ollama,Local AI Registry,
 faster than memory allows,Qwen3.5 9B,Q8_0,RTX 4060 Ti,30.39,llama.cpp,LocalLLMAdvisor,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 faster than memory allows,Qwen3.5 9B,Q8_0,RTX 4060 Ti,29.94,llama.cpp,LocalLLMAdvisor,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 faster than memory allows,Qwen3.8 27B,"MXFP8 (Ollama qwen3.8:27b-mxfp8, 31 GB)",Apple M5 Ultra,47.2,Ollama 0.40.13 (MLX runner),Reddit posts,https://www.reddit.com/r/LocalLLM/comments/1xlatgd/m5_ultra_96gb_64core_gpu_numbers_ollama_mlx/
@@ -315,6 +350,19 @@ faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (
 faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
 faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
 faster than memory allows,qwen35 27B,Q5_K - Medium,RTX 3090,see link,llama.cpp (CUDA),llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013#discussioncomment-18332268
+faster than memory allows,Gemma 4 12B,ud-q4-k-xl,Apple M5 Pro,67.2,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmqss3g2900x4qr01vxd4girk
+faster than memory allows,Gemma 4 31B,ud-q4-k-xl,Apple M5 Pro,27.8,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmqssec6z00xiqr01mv2s8mpt
+faster than memory allows,Nemotron 3 Nano Omni 30B A3B,nvfp4,NVIDIA DGX Spark,609.39,vllm,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmqdzleqx00scmp011atncrcw
+faster than memory allows,Nemotron Nano 9B v2,q4-k-m,RTX 3060,101.01,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmryem34p030so401vx6bjiew
+faster than memory allows,Nemotron Nano 9B v2,q4-k-m,RTX 3060 Ti,121.7,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cms3gnh9x0110s201v8nai28s
+faster than memory allows,Nemotron Nano 9B v2,q4-k-m,RTX 3090,171.33,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmrsum279071qlg01dd565wom
+faster than memory allows,Qwen2.5 Coder 7B,q4-k-m,RTX 3060,119.0,ollama,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmp4kxrql000uql01gysfsyku
+faster than memory allows,Qwen3.6 27B,q4-k-m,2x RTX 3060,32.32,llama.cpp,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmrlkhwxu0x6umj01zqi0lk83
+faster than memory allows,Qwen3.6 27B,int4,2x RTX 5060 Ti,69.3,vllm,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmqfgaupj008omt01bmwo1sog
+faster than memory allows,Qwen3.6 27B,nvfp4,2x RTX PRO 6000,177.66,vllm,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmr0mqtow00kzld01joygdj0h
+faster than memory allows,Qwen3.6 27B,nvfp4,4x RTX PRO 6000,168.09,vllm,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmr0mgeui00kild01gn5eudjl
+faster than memory allows,Qwen3.6 27B,nvfp4,RTX PRO 6000,128.73,vllm,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmr0m5wcb00k5ld01syk1ywe8
+faster than memory allows,Qwen3.8 27B,sym-int4,Arc Pro B70,44.4,vllm,localmaxxing.com,https://www.localmaxxing.com/en/runs/cmswda93808o3ms01h5ilbypa
 faster than memory allows,AREX-2,5bit,Apple M4 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/8fj5rabv
 faster than memory allows,AREX-2,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lwcc79cg
 faster than memory allows,AREX-2,6bit,Apple M5 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/lwcc79cg
@@ -555,6 +603,7 @@ faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,
 faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/u4tn4uju
 faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/heyrhrkv
 faster than memory allows,Qwen3.8-3.6-27B-blend,4bit,Apple M3 Max,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/heyrhrkv
+faster than memory allows,Swift Qwen3.8 27B,4bit,Apple M2 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qijimft9
 faster than memory allows,Swift-1.5-Qwen3.8-27b,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ctuk7shx
 faster than memory allows,Swift-1.5-Qwen3.8-27b,4bit,Apple M5 Pro,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/ctuk7shx
 faster than memory allows,Swift-Qwen3.8-27B,4bit,Apple M2 Ultra,see link,oMLX,oMLX users,https://omlx.ai/benchmarks/performance/qijimft9

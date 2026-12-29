@@ -1,4 +1,12 @@
 model_id,model,computer,source,link,tests
+InternScience/Agents-A1,Agents-A1 35B,Apple M2 Max,oMLX users,https://omlx.ai/benchmarks/performance/l8zt9cr9,2
+InternScience/Agents-A1,Agents-A1 35B,Apple M2 Max,oMLX users,https://omlx.ai/benchmarks/performance/x1nckpob,2
+InternScience/Agents-A1,Agents-A1 35B,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/egt5q661,1
+InternScience/Agents-A1,Agents-A1 35B,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/kn7y6fhx,1
+NousResearch/DeepHermes-3-Llama-3-8B-Preview,DeepHermes 3 8B Preview,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/be7jqdno,2
+NousResearch/DeepHermes-3-Llama-3-8B-Preview,DeepHermes 3 8B Preview,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/83ccfqj1,2
+deepseek-ai/deepseek-coder-6.7b-instruct,DeepSeek Coder 6.7B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/k2uj9zed,2
+deepseek-ai/deepseek-coder-6.7b-instruct,DeepSeek Coder 6.7B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/gmfw9pqd,1
 deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,DeepSeek Coder V2 Lite,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/dmb24qz2,2
 deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,DeepSeek Coder V2 Lite,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/r1210zzd,2
 deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,DeepSeek Coder V2 Lite,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/zr5pq3d8,1
@@ -34,6 +42,7 @@ deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek V4 Flash (0731),Apple M3 Ultra,oMLX 
 deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek V4 Flash (0731),Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/fsgt1m6d,5
 deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek V4 Flash (0731),Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/4i40i1i7,1
 deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek V4 Flash (0731),Apple M5 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/0katq936,1
+deepseek-ai/DeepSeek-V4-Flash-Vision-Exp,DeepSeek V4 Flash Vision,Apple M5 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/yjt5pli2,2
 deepseek-ai/DeepSeek-V4.1-Flash,DeepSeek V4.1 Flash,RTX 5090,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/28766,4
 deepseek-ai/DeepSeek-V4.1-Flash-1017,DeepSeek V4.1 Flash (1017),2x Apple M5 Ultra,heretik.io,https://heretik.io/best-local-llm-512gb-m5-ultra-part-1/,1
 mistralai/Devstral-Small-2505,Devstral Small (2505),Apple M4 Max,oMLX users,https://omlx.ai/benchmarks/performance/zy3rgtxy,3
@@ -152,12 +161,12 @@ google/gemma-4-12B-it,Gemma 4 12B,Apple M6,oMLX users,https://omlx.ai/benchmarks
 google/gemma-4-12B-it,Gemma 4 12B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/j5191bus,2
 google/gemma-4-12B-it,Gemma 4 12B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/mliinmst,1
 google/gemma-4-12B-it,Gemma 4 12B,RTX 3060,Hugging Face posts,https://huggingface.co/superkuh/gemma-4-12b-Q4_K_M-GGUF,1
+google/gemma-4-12B-it,Gemma 4 12B,RTX 5070,Hugging Face posts,https://huggingface.co/unsloth/gemma-4-12b-it-GGUF/discussions/30,2
 google/gemma-4-12B-it,Gemma 4 12B,RX 6700 XT,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/26702,2
 google/gemma-4-12B-it,Gemma 4 12B,RX 6800,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-18706574,2
 google/gemma-4-12B-it,Gemma 4 12B,RX 9060 XT,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-18709094,1
 google/gemma-4-12B-it,Gemma 4 12B,RX 9060 XT,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-18709095,1
 google/gemma-4-12B-it,Gemma 4 12B,Snapdragon X2 laptop,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/pull/30247,5
-google/gemma-4-12B-it,Gemma 4 12B,RTX 5070,Hugging Face posts,https://huggingface.co/unsloth/gemma-4-12b-it-GGUF/discussions/30,2
 google/gemma-4-26B-A4B-it,Gemma 4 26B A4B,AMD Ryzen AI Max+ (Radeon 8060S),GitHub: vllm-project/vllm,https://github.com/vllm-project/vllm/pull/61421,8
 google/gemma-4-26B-A4B-it,Gemma 4 26B A4B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/6zl84jii,2
 google/gemma-4-26B-A4B-it,Gemma 4 26B A4B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/dgbnn70f,3
@@ -368,13 +377,13 @@ ibm-granite/granite-4.2-3b,Granite 4.2 3B,Apple M5 Pro,oMLX users,https://omlx.a
 ibm-granite/granite-4.2-8b,Granite 4.2 8B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/2dxo82wm,1
 ibm-granite/granite-4.2-8b,Granite 4.2 8B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/ai17yp03,1
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 3060,GitHub: jakejharris/jjh-inkling-2-mini-12gb,https://github.com/jakejharris/jjh-inkling-2-mini-12gb,1
+thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 3060,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
+thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 3090,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 3090,vramcalculator.com,https://vramcalculator.com/inkling-2-mini-vram/,1
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 4090,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
-thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 3090,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
-thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 5090,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 4090 Laptop,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,4
-thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 3060,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
 thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 5060 Ti,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/52,2
+thinkingmachines/Inkling-2-Mini,Inkling 2 Mini,RTX 5090,Hugging Face posts,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/discussions/7,1
 IFM/K2-Horizon-3.7B,K2 Horizon 3.7B,Apple M1 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/apa7thpy,4
 IFM/K2-Horizon-MoVA-36B-A4B,K2 Horizon 36B A4B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/k2ncez1x,2
 IFM/K2-Horizon-MoVA-36B-A4B,K2 Horizon 36B A4B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/13kqa4yp,2
@@ -397,6 +406,7 @@ moonshotai/Kimi-K2-Thinking,Kimi K2 Thinking,2x Apple M3 Ultra,jeffgeerling.com,
 moonshotai/Kimi-K2-Thinking,Kimi K2 Thinking,4x Apple M3 Ultra,jeffgeerling.com,https://www.jeffgeerling.com/blog/2025/15-tb-vram-on-mac-studio-rdma-over-thunderbolt-5/,1
 moonshotai/Kimi-Linear-48B-A3B-Instruct,Kimi Linear 48B A3B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/9ob53jld,1
 moonshotai/Kimi-Linear-48B-A3B-Instruct,Kimi Linear 48B A3B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/bxzn3tbu,1
+moonshotai/Kimi-VL-A3B-Thinking-2506,Kimi VL A3B Thinking,Apple M3 Max,oMLX users,https://omlx.ai/benchmarks/performance/zg5rxwsa,1
 LiquidAI/LFM2-24B-A2B,LFM2 24B A2B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/q96ubftn,4
 LiquidAI/LFM2-24B-A2B,LFM2 24B A2B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/dyc93m8r,1
 LiquidAI/LFM2-24B-A2B,LFM2 24B A2B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/ss5ytznw,1
@@ -506,6 +516,7 @@ LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Apple M5 Pro,oMLX users,https://omlx.ai/ben
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/m9yqhp7q,1
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/7moej305,1
 LiquidAI/LFM2.5-8B-A1B,LFM2.5 8B A1B,RTX 4080 Super,Hugging Face posts,https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-TAP-DPQ-v7-GGUF,1
+LiquidAI/LFM2.5-VL-3B,LFM2.5 VL 3B,Apple M4 Max,oMLX users,https://omlx.ai/benchmarks/performance/23qumohy,3
 poolside/Laguna-S-2.1,Laguna S 2.1,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/s3ry0d2e,1
 poolside/Laguna-S-2.1,Laguna S 2.1,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/7u6gfq1r,2
 poolside/Laguna-S-2.1,Laguna S 2.1,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/1f8z3g59,2
@@ -975,6 +986,11 @@ meta-llama/Llama-2-7b-hf,Llama 2 7B,Tesla T4,llama.cpp community tests,https://g
 meta-llama/Llama-2-7b-hf,Llama 2 7B,Tesla T4,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-13738518,2
 meta-llama/Llama-2-7b-hf,Llama 2 7B,Tesla V100 32 GB,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879,2
 meta-llama/Llama-2-7b-hf,Llama 2 7B,Tesla V100 32 GB,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15013,2
+Groq/Llama-3-Groq-8B-Tool-Use,Llama 3 Groq 8B Tool Use,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/7axq4iin,2
+Groq/Llama-3-Groq-8B-Tool-Use,Llama 3 Groq 8B Tool Use,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/llr9zaxe,2
+Groq/Llama-3-Groq-8B-Tool-Use,Llama 3 Groq 8B Tool Use,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/4lxzv69g,2
+Groq/Llama-3-Groq-8B-Tool-Use,Llama 3 Groq 8B Tool Use,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/mksp3zon,2
+Groq/Llama-3-Groq-8B-Tool-Use,Llama 3 Groq 8B Tool Use,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/78das9mf,2
 meta-llama/Llama-3.1-8B-Instruct,Llama 3.1 8B,AMD Ryzen laptop,LocalScore,https://www.localscore.ai/result/4484,1
 meta-llama/Llama-3.1-8B-Instruct,Llama 3.1 8B,AMD Ryzen laptop,LocalScore,https://www.localscore.ai/result/4498,1
 meta-llama/Llama-3.1-8B-Instruct,Llama 3.1 8B,Apple M1,LocalScore,https://www.localscore.ai/accelerator/17,2
@@ -1320,6 +1336,7 @@ meta-llama/Llama-3.3-70B-Instruct,Llama 3.3 70B,Apple M4 Pro,Reddit posts,https:
 meta-llama/Llama-3.3-70B-Instruct,Llama 3.3 70B,RTX 6000 Ada,Hardware Corner,https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-6000-ada/,2
 meta-llama/Llama-3.3-70B-Instruct,Llama 3.3 70B,RTX A6000,Hardware Corner,https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-a6000/,2
 meta-llama/Llama-3.3-70B-Instruct,Llama 3.3 70B,RTX PRO 5000,Hardware Corner,https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-pro-5000-blackwell/,2
+google/medgemma-4b-it,MedGemma 4B,Apple M5,oMLX users,https://omlx.ai/benchmarks/performance/3qoyqfpm,1
 JetBrains/Mellum2-12B-A2.5B-Instruct,Mellum2 12B A2.5B,Apple M3 Max,oMLX users,https://omlx.ai/benchmarks/performance/208vhlv0,7
 JetBrains/Mellum2-12B-A2.5B-Instruct,Mellum2 12B A2.5B,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/wsgz5vjy,2
 JetBrains/Mellum2-12B-A2.5B-Instruct,Mellum2 12B A2.5B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/sj4xgmgd,5
@@ -1341,6 +1358,20 @@ JetBrains/Mellum2.1-12B-A2.5B-Thinking,Mellum2.1 12B A2.5B Thinking,Apple M4,oML
 JetBrains/Mellum2.1-12B-A2.5B-Thinking,Mellum2.1 12B A2.5B Thinking,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/u458a6n6,2
 JetBrains/Mellum2.1-12B-A2.5B-Thinking,Mellum2.1 12B A2.5B Thinking,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/gkcqths0,2
 JetBrains/Mellum2.1-12B-A2.5B-Thinking,Mellum2.1 12B A2.5B Thinking,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/mumd4ume,2
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/5e9430d1,2
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/v30l8x1f,2
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/x929d10y,4
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/dziarxhu,5
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/t9wap4xq,1
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/jnemfkzv,1
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/mjpj0doa,1
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/n8br9jr6,2
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/taobtp50,1
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/suh0jwpr,1
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M4 Max,oMLX users,https://omlx.ai/benchmarks/performance/d5d6709m,3
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M4 Max,oMLX users,https://omlx.ai/benchmarks/performance/g387y1ft,3
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/puvzyw6b,2
+XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B,MiMo V2.6 Distill Qwen 9B,Apple M5,oMLX users,https://omlx.ai/benchmarks/performance/3wbvrwlk,1
 XiaomiMiMo/MiMo-V2.6-Flash-RL,MiMo V2.6 Flash,AMD Ryzen AI Max+ 495 (Radeon 8065S),Hugging Face posts,https://huggingface.co/cafonez/MiMo-V2.6-Flash-RL-UNCENSORED-Gorgon-GGUF,1
 XiaomiMiMo/MiMo-V2.6-Flash-RL,MiMo V2.6 Flash,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/i91132ln,8
 XiaomiMiMo/MiMo-V2.6-Flash-RL,MiMo V2.6 Flash,Apple M5 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/2uvmi29q,1
@@ -1854,6 +1885,11 @@ Qwen/Qwen2.5-Coder-7B-Instruct,Qwen2.5 Coder 7B,Apple M6,oMLX users,https://omlx
 Qwen/Qwen2.5-Coder-7B-Instruct,Qwen2.5 Coder 7B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/5bzgkiy6,2
 Qwen/Qwen2.5-Coder-7B-Instruct,Qwen2.5 Coder 7B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/socaytyx,2
 Qwen/Qwen2.5-Coder-7B-Instruct,Qwen2.5 Coder 7B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/ssgmdp3z,2
+Qwen/Qwen2.5-VL-3B-Instruct,Qwen2.5 VL 3B,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/vuf6xc2c,2
+Qwen/Qwen2.5-VL-3B-Instruct,Qwen2.5 VL 3B,Apple M5,oMLX users,https://omlx.ai/benchmarks/performance/p772qk22,2
+Qwen/Qwen2.5-VL-7B-Instruct,Qwen2.5 VL 7B,Apple M1,oMLX users,https://omlx.ai/benchmarks/performance/joazf6wb,2
+Qwen/Qwen2.5-VL-7B-Instruct,Qwen2.5 VL 7B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/hzssxo4q,2
+Qwen/Qwen2.5-VL-7B-Instruct,Qwen2.5 VL 7B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/ylkczjfd,2
 Qwen/Qwen3-0.6B,Qwen3 0.6B,Apple M3 Ultra,Reddit posts,https://www.reddit.com/r/LocalLLaMA/comments/1rkcvqa/benchmarked_11_mlx_models_on_m3_ultra_heres_which/,1
 Qwen/Qwen3-0.6B,Qwen3 0.6B,Apple M4 Max,GitHub: john-rocky/apple-silicon-llm-bench,https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md,1
 Qwen/Qwen3-0.6B,Qwen3 0.6B,Arc Pro B70,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/pull/29882,4
@@ -2020,6 +2056,18 @@ Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,Apple M5 Pro,oMLX users,https://omlx.ai/b
 Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,Apple M5 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/9lt7q2t5,1
 Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,NVIDIA DGX Spark,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/23010,1
 Qwen/Qwen3-Coder-Next,Qwen3 Coder Next,RTX 5080,GitHub: Lidenburg/llama.cpp,https://github.com/Lidenburg/llama.cpp/blob/moe-expert-caching/README.md,4
+Qwen/Qwen3-VL-2B-Instruct,Qwen3 VL 2B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/h418illo,4
+Qwen/Qwen3-VL-2B-Instruct,Qwen3 VL 2B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/0v2dujkg,1
+Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen3 VL 30B A3B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/4d1bkwjc,2
+Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen3 VL 30B A3B,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/jx961yx4,6
+Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen3 VL 30B A3B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/lr48dr1n,2
+Qwen/Qwen3-VL-4B-Instruct,Qwen3 VL 4B,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/hujj6zuv,2
+Qwen/Qwen3-VL-4B-Instruct,Qwen3 VL 4B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/rnv1ej50,2
+Qwen/Qwen3-VL-4B-Instruct,Qwen3 VL 4B,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/ed3qtbw9,2
+Qwen/Qwen3-VL-8B-Instruct,Qwen3 VL 8B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/8o90i1eq,2
+Qwen/Qwen3-VL-8B-Instruct,Qwen3 VL 8B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/m7pdu55p,2
+Qwen/Qwen3-VL-8B-Instruct,Qwen3 VL 8B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/jv7gu4bm,2
+Qwen/Qwen3-VL-8B-Instruct,Qwen3 VL 8B,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/u2fj1qlw,2
 Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,Apple M1,oMLX users,https://omlx.ai/benchmarks/performance/7qprrfgz,6
 Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,Apple M1 Pro,oMLX users,https://omlx.ai/benchmarks/performance/zov5piem,2
 Qwen/Qwen3.5-0.8B,Qwen3.5 0.8B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/8xl2lycg,2
@@ -2306,6 +2354,7 @@ Qwen/Qwen3.5-9B,Qwen3.5 9B,Arc Pro B70,GitHub: PMZFX/intel-arc-pro-b70-benchmark
 Qwen/Qwen3.5-9B,Qwen3.5 9B,RTX 3090,Hugging Face posts,https://huggingface.co/DuoNeural/Qwen3.5-9B-TAP-DPQ-v7-GGUF,1
 Qwen/Qwen3.5-9B,Qwen3.5 9B,RTX 5090,Hugging Face posts,https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF,1
 Qwen/Qwen3.5-9B,Qwen3.5 9B,RX 5700 XT,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/30039,2
+Qwen/Qwen3.6-27B,Qwen3.6 27B,2x RTX 4060 Ti,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-27B-GGUF/discussions/9,1
 Qwen/Qwen3.6-27B,Qwen3.6 27B,AMD Ryzen AI Max+ (Radeon 8060S),GitHub: vllm-project/vllm,https://github.com/vllm-project/vllm/pull/61421,9
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/1ccbfhr8,2
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Apple M2 Max,oMLX users,https://omlx.ai/benchmarks/performance/w9sp0t7k,2
@@ -2325,7 +2374,6 @@ Qwen/Qwen3.6-27B,Qwen3.6 27B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/ow3042bl,1
 Qwen/Qwen3.6-27B,Qwen3.6 27B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/1uwcfice,2
 Qwen/Qwen3.6-27B,Qwen3.6 27B,RTX 5090,Hugging Face posts,https://huggingface.co/DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF,1
-Qwen/Qwen3.6-27B,Qwen3.6 27B,2x RTX 4060 Ti,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-27B-GGUF/discussions/9,1
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,AMD Ryzen AI Max+ (Radeon 8060S),GitHub: hogeheer499-commits/strix-halo-guide,https://github.com/hogeheer499-commits/strix-halo-guide,2
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/cm5c3b2m,2
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/v2oosrr4,2
@@ -2590,12 +2638,13 @@ Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Arc Pro B70,GitHub: PMZFX/intel-arc-pro-b70
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,Arc Pro B70,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/pull/29882,4
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,NVIDIA DGX Spark,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/23010,1
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 3090,Hugging Face posts,https://huggingface.co/kueizen/Qwen3.6-35B-A3B-REAP-GGUF,6
+Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 3090,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/14,2
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 3090,insiderllm.com,https://insiderllm.com/guides/best-way-run-qwen-3-6-35b-moe-locally/,1
+Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 4080 Super,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/31,3
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 5070 Ti,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/27171,2
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 5080,GitHub: Lidenburg/llama.cpp,https://github.com/Lidenburg/llama.cpp/blob/moe-expert-caching/README.md,4
 Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 5090,Hugging Face posts,https://huggingface.co/Dargoth/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-Final-Experimental-GGUF,5
-Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 3090,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/14,2
-Qwen/Qwen3.6-35B-A3B,Qwen3.6 35B A3B,RTX 4080 Super,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/31,3
+Qwen/Qwen3.8-27B,Qwen3.8 27B,2x RTX 3060,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/discussions/77,2
 Qwen/Qwen3.8-27B,Qwen3.8 27B,2x RX 7900 XTX,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/28863,7
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/8kch9w38,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Apple M1 Max,oMLX users,https://omlx.ai/benchmarks/performance/crue30b3,1
@@ -2750,6 +2799,7 @@ Qwen/Qwen3.8-27B,Qwen3.8 27B,Apple M6,oMLX users,https://omlx.ai/benchmarks/perf
 Qwen/Qwen3.8-27B,Qwen3.8 27B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/ftii7j1l,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 3090,GitHub: changtimwu/vastai-exp,https://github.com/changtimwu/vastai-exp/issues/11#issuecomment-5340812305,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 3090,openclawdc.com,https://openclawdc.com/blog/qwen-3-8-27b-rtx-3090/,1
+Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 4070 Ti,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/discussions/65,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 4090,DEV posts,https://dev.to/tps_bench_ff02724955399bc/qwen38-27b-q4km-on-an-rtx-4090-489-toks-and-our-first-scored-run-4j4d,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 4090,computingforgeeks.com,https://computingforgeeks.com/run-qwen3-8-27b-locally/,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 4090,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/30087,2
@@ -2763,8 +2813,6 @@ Qwen/Qwen3.8-27B,Qwen3.8 27B,RX 7900 XTX,llama.cpp community tests,https://githu
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RX 7900 XTX,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/28863,3
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RX 9060 XT,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/10879#discussioncomment-18709094,1
 Qwen/Qwen3.8-27B,Qwen3.8 27B,RX 9060 XT,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/15021#discussioncomment-18709095,1
-Qwen/Qwen3.8-27B,Qwen3.8 27B,2x RTX 3060,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/discussions/77,2
-Qwen/Qwen3.8-27B,Qwen3.8 27B,RTX 4070 Ti,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/discussions/65,1
 Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,2x RTX 3090,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/discussions/24528,1
 Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,2x RTX 3090,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/29949,1
 Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,2x RTX 3090,raw.githubusercontent.com,https://raw.githubusercontent.com/neurall/llama.cpp/142568af7f/README.md,2
@@ -2800,11 +2848,21 @@ Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,RTX 5070 Ti,Hugging Face posts,https:
 Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,RX 7900 XTX,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/issues/29949,2
 Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,RX 9070 XT,Hugging Face posts,https://huggingface.co/SaturnHeaven/Qwen3.8-Flash-Next-RANMA-EXL3-GGUF,1
 Qwen/Qwen3.8-Flash-Next,Qwen3.8 Flash Next,Radeon AI PRO R9700,Hugging Face posts,https://huggingface.co/SaturnHeaven/Qwen3.8-Flash-Next-RANMA-EXL3-GGUF,2
+Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,Apple M5,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/31,1
+Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,RTX 4080 Super,Hugging Face posts,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/98,1
 Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,RTX 5060,Posts on X,https://x.com/hiwise_aigc/status/2130294794169807320,1
 Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,RTX 5060 Ti,Posts on X,https://x.com/AIPracticalNote/status/2130272968446226876,1
-Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,RTX 4080 Super,Hugging Face posts,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/98,1
-Qwen/Qwen4-35B-A3B,Qwen4 35B A3B,Apple M5,Hugging Face posts,https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/31,1
+empero-ai/Qwythos-9B-v2,Qwythos 9B v2,Apple M2 Max,oMLX users,https://omlx.ai/benchmarks/performance/pxn8dk7z,6
+empero-ai/Qwythos-9B-v2,Qwythos 9B v2,Apple M4 Max,oMLX users,https://omlx.ai/benchmarks/performance/iidys3dl,2
 HuggingFaceTB/SmolLM3-3B,SmolLM3 3B,Apple M4 Max,GitHub: john-rocky/apple-silicon-llm-bench,https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md,1
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M3 Max,oMLX users,https://omlx.ai/benchmarks/performance/vefvnqu9,2
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M3 Max,oMLX users,https://omlx.ai/benchmarks/performance/cowlhusn,2
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M3 Max,oMLX users,https://omlx.ai/benchmarks/performance/67ubf3dm,2
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M3 Pro,oMLX users,https://omlx.ai/benchmarks/performance/88kf9qjj,1
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/w4a8w8oa,2
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M4,oMLX users,https://omlx.ai/benchmarks/performance/qd0xwtls,1
+XHToken/Spark-X2.5-4B,Spark X2.5 4B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/yvufozpj,2
+ukisai/Swift-Qwen3.8-27b,Swift Qwen3.8 27B,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/03w4sgts,2
 openai/gpt-oss-120b,gpt-oss 120B,Apple M2 Max,oMLX users,https://omlx.ai/benchmarks/performance/w2lll5k0,5
 openai/gpt-oss-120b,gpt-oss 120B,Apple M2 Ultra,Khadim,https://khadim.tech/llm-benchmarks/data,6
 openai/gpt-oss-120b,gpt-oss 120B,Apple M2 Ultra,llama.cpp community tests,https://github.com/ggml-org/llama.cpp/blob/master/benches/mac-m2-ultra/mac-m2-ultra.md,1

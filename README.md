@@ -4,7 +4,7 @@ Which AI model runs best on your computer, how fast it writes, and how smart it 
 
 **[Pick your computer on the Index](https://greencube.app/local-ai-index)**
 
-This repository holds the numbers behind that page: 697 open models, 200 computers and 7,864 speed tests, with a link to where each one came from.
+This repository holds the numbers behind that page: 697 open models, 200 computers and 8,913 speed tests, with a link to where each one came from.
 
 ## Send your speed
 
@@ -24,9 +24,9 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 | [speeds.csv](data/speeds.csv) | The middle speed for each model on each computer, with the slowest and the fastest |
 | [models.csv](data/models.csv) | Size, licence, maker, score, which tests each model has taken and what it runs on |
 | [computers.csv](data/computers.csv) | Memory and memory speed of each computer |
-| [tests.csv](data/tests.csv) | 2,046 single tests whose sources allow copying |
-| [linked-tests.csv](data/linked-tests.csv) | The other 5,818 tests: the model, the computer and a link to the number |
-| [set-aside.csv](data/set-aside.csv) | 589 tests we don't count, and why |
+| [tests.csv](data/tests.csv) | 2,975 single tests whose sources allow copying |
+| [linked-tests.csv](data/linked-tests.csv) | The other 5,938 tests: the model, the computer and a link to the number |
+| [set-aside.csv](data/set-aside.csv) | 638 tests we don't count, and why |
 | [sources.csv](data/sources.csv) | The people and projects who ran the tests, with their licences |
 | [community/speeds.csv](community/speeds.csv) | Results sent through the form |
 
@@ -34,15 +34,15 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 
 **Speed.** Tests of the 4-bit version of a model, one user, no draft model. We show the middle result and the range around it.
 
-**Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid 54 known results and worked them out again, half came within 3 points. A model gets a rank when at least two of its tests were run by somebody other than its maker. A model that only its maker has tested gets no score. Last updated on 29 December 2026.
+**Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid the known results of 63 models and worked them out again, half came within 3 points. A model gets a rank once somebody other than its maker has tested it and the score is sure to within 5 points. If only its maker has tested it, the score is shown without a rank, and `tested_by` in models.csv says so. When a maker's numbers and other people's are more than 10 points apart, we use the other people's. Last updated on 29 December 2026.
 
 **What we don't count.**
 
 | Tests | Why |
 |---|---|
-| 318 | Faster than the computer's memory can deliver |
-| 225 | The app wasn't using the graphics card properly |
-| 27 | About three times away from everything else known about that model and computer (12 pairs) |
+| 333 | Faster than the computer's memory can deliver |
+| 253 | The app wasn't using the graphics card properly |
+| 33 | About three times away from everything else known about that model and computer (17 pairs) |
 | 18 | The model was running from the disk |
 | 1 | A 30,000-token chat was already open |
 

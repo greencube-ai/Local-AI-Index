@@ -1,31 +1,33 @@
 source,tests,licence,link
-oMLX users,3375,"CC BY 4.0 / not stated, linked only",https://omlx.ai/benchmarks
+oMLX users,3495,"CC BY 4.0 / not stated, linked only",https://omlx.ai/benchmarks
 llama.cpp community tests,1372,"CC BY 4.0 / not stated, linked only",https://github.com/ggml-org/llama.cpp/discussions/15013
-Local AI Registry,616,MIT,https://github.com/0xSero/local-ai-registry
+Local AI Registry,1079,MIT,https://github.com/0xSero/local-ai-registry
 LocalScore,513,"not stated, linked only",https://www.localscore.ai
-LocalLLMAdvisor,386,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
+LocalLLMAdvisor,431,CC BY 4.0,https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks
 john-rocky,353,MIT,https://github.com/john-rocky/apple-silicon-llm-bench
+localmaxxing.com,303,MIT,https://www.localmaxxing.com/en/runs/cmrxhw662007do401l63khn34
 Hardware Corner,301,"not stated, linked only",https://www.hardware-corner.net/gpu-llm-benchmarks/
-Nitish Goud,139,CC BY 4.0,https://huggingface.co/datasets/Nitish-Goud/local-llm-8gb-vram-benchmark
+Nitish Goud,164,CC BY 4.0,https://huggingface.co/datasets/Nitish-Goud/local-llm-8gb-vram-benchmark
+Hugging Face posts,101,"CC BY 4.0 / not stated, linked only",https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF
 Khadim Hussain,76,CC BY 4.0,https://huggingface.co/datasets/khadim-hussain/llama-bench-consumer-gpus
 GitHub: weklund/mlx-coding-bench,65,MIT,https://github.com/weklund/mlx-coding-bench
-Hugging Face posts,91,"CC BY 4.0 / not stated, linked only",https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF
-llm-speed,54,CC BY 4.0,https://llm-speed.com
+Elvatis,57,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
+llm-speed,55,CC BY 4.0,https://llm-speed.com
 Reddit posts,52,"CC BY 4.0 / not stated, linked only",https://www.reddit.com/r/LocalLLaMA/comments/1rdx2c7/ran_3_popular_30b_moe_models_on_my_apple_silicon/
-Elvatis,51,CC BY 4.0,https://huggingface.co/datasets/elvatis-com/rtx-2080-ti-llm-speeds
 Khadim,47,"not stated, linked only",https://khadim.tech/llm-benchmarks/data
+redai.pl,47,CC BY 4.0,https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/
 iBlessi,31,CC BY 4.0,https://huggingface.co/datasets/iBlessi/rtx-5080-llm-throughput
 GreenCube,25,CC BY 4.0,https://greencube.app/local-ai-index/methods
 measuredlocally.com,20,CC BY 4.0,https://measuredlocally.com/rtx-spark.html
 GitHub: vllm-project/vllm,17,"not stated, linked only",https://github.com/vllm-project/vllm/pull/61421
 Kextcache,16,CC BY 4.0,https://kextcache.com/local-llm-benchmarks/
-libre-software.net,14,"not stated, linked only",https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/
+libre-software.net,16,"CC BY 4.0 / not stated, linked only",https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/
 gist.github.com,12,"CC BY 4.0 / not stated, linked only",https://gist.github.com/awni/c1790e4c3a39be6e8f1c4afd42423d2d
 GitHub: PMZFX/intel-arc-pro-b70-benchmarks,12,"not stated, linked only",https://github.com/PMZFX/intel-arc-pro-b70-benchmarks/blob/master/data/llm/intel-arc-pro-b70-devstral-small-2-24b-q4-k-m-sycl.json
-quantdiff.com,10,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
-deivilsan,10,MIT,https://huggingface.co/datasets/deivilsan/llama-cpp-rx550-4gb-gguf-benchmarks
-mustafa.net,9,"CC BY 4.0 / not stated, linked only",https://mustafa.net/llm-tokens-per-second-benchmarks/
-DEV posts,9,"CC BY 4.0 / not stated, linked only",https://dev.to/kohei_wada/qwen38-27b-measured-on-an-rtx-5090-and-why-vllm-didnt-work-2m14
+quantdiff.com,11,CC BY 4.0,https://quantdiff.com/models/gpt-oss-20b/
+deivilsan,11,MIT,https://huggingface.co/datasets/deivilsan/llama-cpp-rx550-4gb-gguf-benchmarks
+mustafa.net,11,"CC BY 4.0 / not stated, linked only",https://mustafa.net/llm-tokens-per-second-benchmarks/
+DEV posts,11,"CC BY 4.0 / not stated, linked only",https://dev.to/kohei_wada/qwen38-27b-measured-on-an-rtx-5090-and-why-vllm-didnt-work-2m14
 GitHub: Lidenburg/llama.cpp,8,"not stated, linked only",https://github.com/Lidenburg/llama.cpp/blob/moe-expert-caching/README.md
 GitHub: john-rocky/apple-silicon-llm-bench,8,"not stated, linked only",https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md
 LewisAIStudio,8,CC BY 4.0,https://huggingface.co/datasets/LewisAIStudio/cpu-only-ollama-speed
@@ -36,6 +38,7 @@ localaimaster.com,5,CC BY 4.0,https://localaimaster.com/benchmarks
 bryanlurer.com,5,CC BY 4.0,https://bryanlurer.com/posts/llm-bench/
 blog.majid.info,5,"not stated, linked only",https://blog.majid.info/llama-bench/dgx1.txt
 heretik.io,5,"not stated, linked only",https://heretik.io/best-local-llm-512gb-m5-ultra-part-1/
+zenn.dev,5,CC BY 4.0,https://zenn.dev/phpmyadmin/articles/p40-24gb-llamacpp
 hommie.net,4,CC BY 4.0,https://www.hommie.net/posts/ai-box.html
 GitHub: othexmr/GLM-5.3-Flash-NVFP4-2x-4x-DGX-Sparks-RiNGSiDE,4,CC BY 4.0,https://github.com/othexmr/GLM-5.3-Flash-NVFP4-2x-4x-DGX-Sparks-RiNGSiDE
 llm-benchmark.de,4,CC BY 4.0,https://llm-benchmark.de/benchmark/run-20261024-084507-2c110a
@@ -50,6 +53,9 @@ note.com,3,CC BY 4.0,https://note.com/agentworkflowlab/n/nc4683f6203e9?hl=en
 insiderllm.com,3,"CC BY 4.0 / not stated, linked only",https://insiderllm.com/guides/nemotron-3-5-bolt-24gb-rtx-3090/
 GitHub: ml-explore/mlx-lm,3,"not stated, linked only",https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/BENCHMARKS.md
 GitHub: maluramichael/llm-benchmarks,3,CC BY 4.0,https://github.com/maluramichael/llm-benchmarks
+GitHub: nace-ai/kapitsa,3,CC BY 4.0,https://github.com/nace-ai/kapitsa/blob/main/bench/results/2026-10-22-flint-m4pro/README.md
+GitHub: bluehawana/qwen4-35b-a3b-m5max-eval,3,CC BY 4.0,https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval
+GitHub: eppser/qwen4-mac-bench,3,CC BY 4.0,https://github.com/eppser/qwen4-mac-bench
 raw.githubusercontent.com,2,"not stated, linked only",https://raw.githubusercontent.com/neurall/llama.cpp/142568af7f/README.md
 kingy.ai,2,"not stated, linked only",https://kingy.ai/blog/glm-5-2-256gb-mac-studio-local/
 bgr.com,2,"not stated, linked only",https://www.bgr.com/2264114/mac-studio-m5-ultra-review/
@@ -67,7 +73,6 @@ akougkas.io,2,CC BY 4.0,https://akougkas.io/journal/2026/serving-qwen38-27b-on-a
 ai-runner.blog.gcempire.net,2,CC BY 4.0,https://ai-runner.blog.gcempire.net/posts/qwen38-m5ultra-m4max-aimax395/
 valerian.dtdg.fr,2,CC BY 4.0,https://valerian.dtdg.fr/blog/2026/amd-strix-halo-llm-benchmark-follow-up/
 gruency.com,2,CC BY 4.0,https://gruency.com/research/local-ai-two-rtx-5090
-zenn.dev,2,CC BY 4.0,https://zenn.dev/phpmyadmin/articles/p40-24gb-llamacpp
 joshuawarren.com,2,CC BY 4.0,https://joshuawarren.com/blog/two-external-gpus-and-the-m1-max-gpu-llama-cpp-benchmarks/
 vramcalculator.com,2,"CC BY 4.0 / not stated, linked only",https://vramcalculator.com/qwen3-8-27b-dspine-tqllm/
 GitHub: tonyd2wild/Inkling-2-Mini-W4A16-RTX3090,2,CC BY 4.0,https://github.com/tonyd2wild/Inkling-2-Mini-W4A16-RTX3090
@@ -76,6 +81,8 @@ algollabs.com,2,"not stated, linked only",https://algollabs.com/blog/gemma4-bfcl
 GitHub: hogeheer499-commits/strix-halo-guide,2,"not stated, linked only",https://github.com/hogeheer499-commits/strix-halo-guide
 jeffgeerling.com,2,"not stated, linked only",https://www.jeffgeerling.com/blog/2025/15-tb-vram-on-mac-studio-rdma-over-thunderbolt-5/
 Posts on X,2,"not stated, linked only",https://x.com/hiwise_aigc/status/2130294794169807320
+doesitrunlocal.com,2,"CC BY 4.0 / not stated, linked only",https://doesitrunlocal.com/models/ifm-k2-horizon-mova-36b-a4b/
+GitHub: krafton-ai/llama.cpp,2,CC BY 4.0,https://github.com/krafton-ai/llama.cpp/pull/1
 liquid.ai,1,"not stated, linked only",https://www.liquid.ai/blog/lfm2-5-2-6b
 arxiv.org,1,"not stated, linked only",https://arxiv.org/abs/2601.19139
 gilesthomas.com,1,CC BY 4.0,https://www.gilesthomas.com/2026/07/benchmarking-qwen-3-6-35b-moe-rtx-3090
@@ -99,7 +106,12 @@ GitHub: MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark,1,CC BY 4.0,https://github
 GitHub: changtimwu/vastai-exp,1,"not stated, linked only",https://github.com/changtimwu/vastai-exp/issues/11#issuecomment-5340812305
 computingforgeeks.com,1,"not stated, linked only",https://computingforgeeks.com/run-qwen3-8-27b-locally/
 GitHub: Weschera/qwen38-flashnext-single-spark,1,"not stated, linked only",https://github.com/Weschera/qwen38-flashnext-single-spark
-doesitrunlocal.com,1,"not stated, linked only",https://doesitrunlocal.com/models/ifm-k2-horizon-mova-36b-a4b/
 ailone.io,1,"not stated, linked only",https://ailone.io/en/dgx-spark-cluster/
 GitHub: jakejharris/jjh-inkling-2-mini-12gb,1,"not stated, linked only",https://github.com/jakejharris/jjh-inkling-2-mini-12gb
 openclawdc.com,1,"not stated, linked only",https://openclawdc.com/blog/qwen-3-8-27b-rtx-3090/
+GitHub: MiaAI-Lab/MiMo-V2.6-Flash-2x-DGX-Sparks,1,CC BY 4.0,https://github.com/MiaAI-Lab/MiMo-V2.6-Flash-2x-DGX-Sparks
+GitHub: boomskats/gufochonk,1,CC BY 4.0,https://github.com/boomskats/gufochonk
+latencylabs.ai,1,CC BY 4.0,https://latencylabs.ai/news/nemotron-drafter/
+intelinside.ai,1,CC BY 4.0,https://www.intelinside.ai/results/335
+leanzero.net,1,CC BY 4.0,https://leanzero.net/blog/ripple-65b-preview-benchmark-lfm3-1-7b
+inferencekey.com,1,CC BY 4.0,https://inferencekey.com/research/ripple-65b-dense-coder-one-card
