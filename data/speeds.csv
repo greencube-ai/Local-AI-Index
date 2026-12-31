@@ -11,6 +11,7 @@ Agents-A1 35B,InternScience/Agents-A1,NVIDIA DGX Spark,61.1,60.2,62.0,2,
 Agents-A1 35B,InternScience/Agents-A1,Apple M4 Pro,59.7,53.6,65.8,2,832
 Agents-A1 4B,InternScience/Agents-A1-4B,RTX 3060,87.2,87.2,87.2,1,2519
 Agents-A1 4B,InternScience/Agents-A1-4B,RX 7700 XT,79.0,79.0,79.0,1,2443
+Agnes 3.1 Flash,Agnes-AI/Agnes-3.1-Flash,AMD Ryzen AI Max+ (Radeon 8060S),43.8,43.5,44.1,2,1101
 Apertus 8B,swiss-ai/Apertus-8B-Instruct-2509,RTX 5090,226.0,226.0,226.0,1,
 Aya Expanse 32B,CohereLabs/aya-expanse-32b,RTX 5090,68.0,68.0,68.0,1,
 Aya Expanse 8B,CohereLabs/aya-expanse-8b,RTX 5090,213.8,213.8,213.8,1,
@@ -819,6 +820,8 @@ MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M5,47.2,29.1,51.8,5,13
 MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M6,44.5,43.9,45.1,2,974
 MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M4 Pro,38.4,38.4,38.4,1,807
 MiniCPM V 4.7 35B A3B,openbmb/MiniCPM-V-4.7-35B-A3B,Apple M4,33.2,32.7,33.3,3,508
+MiniCPM o 5.5 35B A3B,openbmb/MiniCPM-o-5_5,2x RTX 3060,111.0,111.0,111.0,1,3326
+MiniCPM o 5.5 35B A3B,openbmb/MiniCPM-o-5_5,RTX 3060,42.3,37.1,47.5,2,308
 MiniCPM5 15B A2.5B,openbmb/MiniCPM5-15B-A2.5B,RTX 5090,387.6,363.6,411.7,2,16768
 MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M4 Max,382.5,231.6,527.1,6,
 MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M3 Ultra,143.9,122.9,164.8,2,2838

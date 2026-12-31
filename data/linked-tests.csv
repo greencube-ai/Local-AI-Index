@@ -3,6 +3,7 @@ InternScience/Agents-A1,Agents-A1 35B,Apple M2 Max,oMLX users,https://omlx.ai/be
 InternScience/Agents-A1,Agents-A1 35B,Apple M2 Max,oMLX users,https://omlx.ai/benchmarks/performance/x1nckpob,2
 InternScience/Agents-A1,Agents-A1 35B,Apple M4 Pro,oMLX users,https://omlx.ai/benchmarks/performance/egt5q661,1
 InternScience/Agents-A1,Agents-A1 35B,Apple M5 Max,oMLX users,https://omlx.ai/benchmarks/performance/kn7y6fhx,1
+Agnes-AI/Agnes-3.1-Flash,Agnes 3.1 Flash,AMD Ryzen AI Max+ (Radeon 8060S),Hugging Face posts,https://huggingface.co/Preyazz/Agnes-3.1-Flash-GGUF,2
 NousResearch/DeepHermes-3-Llama-3-8B-Preview,DeepHermes 3 8B Preview,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/be7jqdno,2
 NousResearch/DeepHermes-3-Llama-3-8B-Preview,DeepHermes 3 8B Preview,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/83ccfqj1,2
 deepseek-ai/deepseek-coder-6.7b-instruct,DeepSeek Coder 6.7B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/k2uj9zed,2
@@ -1404,6 +1405,8 @@ openbmb/MiniCPM-V-4.7-35B-A3B,MiniCPM V 4.7 35B A3B,Apple M5 Pro,oMLX users,http
 openbmb/MiniCPM-V-4.7-35B-A3B,MiniCPM V 4.7 35B A3B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/hrk8f4ah,1
 openbmb/MiniCPM-V-4.7-35B-A3B,MiniCPM V 4.7 35B A3B,Apple M5 Pro,oMLX users,https://omlx.ai/benchmarks/performance/7peongxy,1
 openbmb/MiniCPM-V-4.7-35B-A3B,MiniCPM V 4.7 35B A3B,Apple M6,oMLX users,https://omlx.ai/benchmarks/performance/d2uklc3b,2
+openbmb/MiniCPM-o-5_5,MiniCPM o 5.5 35B A3B,2x RTX 3060,Hugging Face posts,https://huggingface.co/openbmb/MiniCPM-o-5_5/discussions/4,1
+openbmb/MiniCPM-o-5_5,MiniCPM o 5.5 35B A3B,RTX 3060,Hugging Face posts,https://huggingface.co/openbmb/MiniCPM-o-5_5/discussions/4,2
 openbmb/MiniCPM5-1B,MiniCPM5 1B,Apple M1,oMLX users,https://omlx.ai/benchmarks/performance/m9mhmsgr,2
 openbmb/MiniCPM5-1B,MiniCPM5 1B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/006pf7l4,1
 openbmb/MiniCPM5-1B,MiniCPM5 1B,Apple M3 Ultra,oMLX users,https://omlx.ai/benchmarks/performance/if6x2wg6,1
