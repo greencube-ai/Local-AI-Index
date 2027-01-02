@@ -1,0 +1,315 @@
+model,model_id,computer,engine,guesses_ahead,writes_tokens_per_second,slowest,fastest,results,who_tested,newest,link
+Agents-A1 35B,InternScience/Agents-A1,Apple M4 Pro,MLX,no,65.8,65.8,65.8,1,other people,2026-10,https://omlx.ai/benchmarks/performance/egt5q661
+Agents-A1 35B,InternScience/Agents-A1,Apple M5 Max,MLX,no,127.8,127.8,127.8,1,other people,2026-10,https://omlx.ai/benchmarks/performance/kn7y6fhx
+Devstral Small 2 24B (2512),mistralai/Devstral-Small-2-24B-Instruct-2512,Apple M1 Ultra,MLX,no,29.7,29.7,29.7,1,other people,,https://www.reddit.com/r/LocalLLaMA/comments/1plbjqg/devstral_small_2_on_macos/
+Flint,RecursiveSI/flint,Apple M4 Pro,Kapitsa,no,127.9,127.9,127.9,1,other people,,https://github.com/nace-ai/kapitsa/blob/main/bench/results/2026-10-22-flint-m4pro/README.md
+Flint,RecursiveSI/flint,Apple M4 Pro,Rec,no,126.6,126.6,126.6,1,other people,,https://github.com/nace-ai/kapitsa/blob/main/bench/results/2026-10-22-flint-m4pro/README.md
+GLM 5.3 Flash,zai-org/GLM-5.3-Flash,RTX 5090,Basalt,no,25.7,25.7,25.7,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/glm-5.3-flash/61c0b4ec6fac.json
+Gemma 3 1B,google/gemma-3-1b-it,Apple M4 Max,LiteRT,no,181.3,177.1,182.1,4,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Gemma 3 1B,google/gemma-3-1b-it,iPhone 17 Pro,LiteRT,no,72.1,71.8,72.7,3,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Gemma 4 12B,google/gemma-4-12B-it,Apple M3 Ultra,MLX,no,65.1,64.5,65.9,3,other people,2026-10,https://omlx.ai/benchmarks/performance/vtohh97i
+Gemma 4 12B,google/gemma-4-12B-it,Apple M4,llama.cpp,no,13.1,13.1,13.1,1,other people,,https://mustafa.net/2026/10/13/local-llm-calculator-tested-four-machines/
+Gemma 4 12B,google/gemma-4-12B-it,Apple M4 Pro,MLX,no,31.2,31.0,31.5,2,other people,2026-10,https://omlx.ai/benchmarks/performance/wdy77w1z
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5,LM Studio,no,14.0,14.0,14.0,1,other people,,https://dev.to/ngirchev/can-local-llms-replace-opus-and-codex-i-tested-a-macbook-an-rtx-5080-a-dgx-spark-and-cheap-4hdb
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5 Max,llama.cpp,no,53.9,53.9,53.9,2,other people,2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 12B,google/gemma-4-12B-it,Apple M5 Pro,MLX,no,28.9,23.0,34.9,2,other people,2026-10,https://omlx.ai/benchmarks/performance/z67upt9p
+Gemma 4 12B,google/gemma-4-12B-it,NVIDIA DGX Spark,vLLM,no,17.8,15.4,23.4,7,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 12B,google/gemma-4-12B-it,RTX 3090,vLLM,no,67.7,67.7,67.7,1,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 12B,google/gemma-4-12B-it,RTX 4090,vLLM,no,78.2,78.2,78.2,1,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 12B,google/gemma-4-12B-it,RTX 5090,vLLM,no,56.9,52.5,105.4,3,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 12B,google/gemma-4-12B-it,RTX 6000 Ada,vLLM,no,45.0,39.1,75.6,7,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,AMD Ryzen AI Max+ (Radeon 8060S),vLLM,no,35.4,21.1,37.9,8,"other people, may count several chats",2026-10,https://github.com/vllm-project/vllm/pull/61421
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M1 Max,llama.cpp,no,64.6,52.7,76.4,2,other people,2026-07,https://www.localmaxxing.com/en/runs/cmrwfv9ue00banz01h4v9vlxd
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,Apple M5 Pro,llama.cpp,no,88.3,55.0,121.6,2,other people,2026-07,https://www.localmaxxing.com/en/runs/cmqss5ixa00x7qr019rg1geyr
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,NVIDIA DGX Spark,vLLM,no,22.7,16.4,31.2,19,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 3080,Basalt-Ampere,yes,123.2,123.2,123.2,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/gemma-4-26b-a4b/7c7dfc27bc59.json
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 3090,vLLM,no,134.1,134.1,134.1,1,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 4070 Ti Super,Basalt-Ada,yes,148.7,148.7,148.7,1,other people,2027-01,https://github.com/KurrynDev13/Basalt-Ada/pull/401
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 4090,vLLM,no,136.9,124.5,149.2,2,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5050,Basalt,yes,69.9,69.9,69.9,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-26b-a4b/ce8302ed5bf1.json
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5060,Basalt,yes,26.7,26.7,26.7,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-26b-a4b/dd65e0d96129.json
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5060 Ti,Basalt,yes,128.4,126.0,154.3,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/gemma-4-26b-a4b
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5070,Basalt,yes,158.5,101.4,189.2,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/gemma-4-26b-a4b
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5070 Laptop,Basalt,yes,61.0,61.0,61.0,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-26b-a4b/c6c89ec1c6f5.json
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5070 Ti,Basalt,yes,237.9,235.2,238.0,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/gemma-4-26b-a4b
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5070 Ti Laptop,Basalt,yes,134.1,134.1,134.1,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-26b-a4b/e15ad069d772.json
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5080,Basalt,yes,252.4,223.4,261.2,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/gemma-4-26b-a4b
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5090,Basalt,yes,428.0,420.9,435.2,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/gemma-4-26b-a4b
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX 5090,vLLM,no,82.1,71.9,97.8,22,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 26B A4B,google/gemma-4-26B-A4B-it,RTX PRO 6000,Basalt,yes,363.3,363.3,363.3,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-26b-a4b/c33885d82a96.json
+Gemma 4 31B,google/gemma-4-31B-it,Apple M3 Ultra,llama.cpp,no,26.2,26.2,26.2,1,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,Apple M4 Max,llama.cpp,no,17.0,16.9,20.6,3,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,Apple M4 Pro,llama.cpp,no,11.2,11.2,11.2,1,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5 Max,llama.cpp,no,25.4,24.5,26.3,2,other people,2026-07,https://www.localmaxxing.com/en/runs/cmqljepo301b7nv01emylv5si
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5 Max,LM Studio,no,17.8,17.8,17.8,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmoq5g8sn000bl704qxyf8ayx
+Gemma 4 31B,google/gemma-4-31B-it,Apple M5 Pro,llama.cpp,no,13.1,13.1,13.1,1,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,NVIDIA DGX Spark,vLLM,no,8.5,8.0,10.0,6,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,RTX 5090,Basalt,yes,134.7,122.7,135.3,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/gemma-4-31b
+Gemma 4 31B,google/gemma-4-31B-it,RTX 5090,vLLM,no,45.2,27.9,65.3,7,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,RTX 6000 Ada,vLLM,no,29.1,27.4,38.3,6,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 31B,google/gemma-4-31B-it,RTX PRO 4500,Basalt,yes,68.2,68.2,68.2,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-31b/3d9b965ac71d.json
+Gemma 4 31B,google/gemma-4-31B-it,RTX PRO 6000,Basalt,yes,122.3,122.3,122.3,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/gemma-4-31b/416691fa430b.json
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M3 Ultra,MLX,no,123.2,117.9,128.5,2,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M4 Max,llama.cpp,no,110.7,88.9,136.6,4,other people,2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M4 Max,CoreML-LLM,no,32.5,30.7,32.9,3,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M4 Pro,MLX,no,109.5,97.9,121.0,2,other people,2026-07,https://github.com/weklund/mlx-coding-bench
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M5 Max,MLX,no,179.8,154.5,205.0,2,other people,2026-07,https://github.com/weklund/mlx-coding-bench
+Gemma 4 E2B,google/gemma-4-E2B-it,Apple M5 Pro,llama.cpp,no,90.8,75.9,105.6,2,other people,2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M3 Ultra,MLX,no,87.4,85.6,89.3,2,other people,2026-10,https://omlx.ai/benchmarks/performance/xg99biei
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M4 Max,MLX,no,112.5,64.7,113.8,4,other people,2026-10,https://omlx.ai/benchmarks/performance/8phfggcu
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M4 Pro,llama.cpp,no,45.6,36.6,54.7,2,other people,2026-08,https://github.com/0xSero/local-ai-registry
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5 Max,MLX,no,130.0,130.0,130.0,1,other people,2026-07,https://github.com/weklund/mlx-coding-bench
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5 Max,LM Studio,no,91.4,91.4,91.4,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmoq4madp000pk1047c2723wj
+Gemma 4 E4B,google/gemma-4-E4B-it,Apple M5 Pro,MLX,no,78.2,78.2,78.2,1,other people,2026-10,https://omlx.ai/benchmarks/performance/0rrl7273
+Hy4 Flash,tencent/Hy4-flash,NVIDIA DGX Spark,Basalt,yes,27.5,27.4,27.7,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/hy4-flash
+Hy4 Flash,tencent/Hy4-flash,RTX 5060 Ti,Basalt,yes,23.9,23.9,23.9,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4-flash/b74efd7ba827.json
+Hy4 Flash,tencent/Hy4-flash,RTX 5080,Basalt,yes,47.8,47.8,47.8,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4-flash/f8e1583a03d8.json
+Hy4 Flash,tencent/Hy4-flash,RTX 5090,Basalt,yes,82.5,76.0,89.0,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/hy4-flash
+Hy4 Flash,tencent/Hy4-flash,RTX 5090 Laptop,Basalt,yes,50.7,50.7,50.7,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4-flash/20f6a5269c4c.json
+Hy4 Flash,tencent/Hy4-flash,RTX PRO 4500,Basalt,yes,61.9,61.9,61.9,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4-flash/a274baba11c8.json
+Hy4 Flash,tencent/Hy4-flash,RTX PRO 5000,Basalt,yes,88.4,88.4,88.4,1,other people,2026-11,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4-flash/187f4ef83306.json
+Hy4 Flash,tencent/Hy4-flash,RTX PRO 6000,Basalt,yes,120.8,120.8,120.8,1,other people,2026-11,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4-flash/c8f3aa0be54d.json
+Hy4.1 Flash,tencent/Hy4.1-flash,2x RTX 5090,Basalt,yes,134.0,133.9,134.1,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/hy4.1-flash
+Hy4.1 Flash,tencent/Hy4.1-flash,RTX 5080,Basalt,yes,49.4,49.4,49.4,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/hy4.1-flash/e7f4445184e6.json
+Hy4.1 Flash,tencent/Hy4.1-flash,RTX 5090,Basalt,yes,103.7,93.5,113.9,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/hy4.1-flash
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,2x RTX 5060 Ti,Basalt,yes,93.5,90.9,109.9,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,NVIDIA DGX Spark,Basalt,yes,51.5,51.5,51.5,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/inkling-2-mini/81dbc6913198.json
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 3090,vLLM,no,73.5,73.5,73.5,1,"other people, may count several chats",,https://github.com/tonyd2wild/Inkling-2-Mini-W4A16-RTX3090
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 4070 Ti Super,Basalt-Ada,yes,103.0,103.0,103.0,1,other people,2027-01,https://github.com/KurrynDev13/Basalt-Ada/pull/400
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5050,Basalt,yes,39.9,39.9,39.9,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/inkling-2-mini/a8d67653cb22.json
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5060 Ti,Basalt,yes,90.4,71.6,106.2,8,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5070,Basalt,yes,51.8,48.4,95.9,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5070 Ti,Basalt,yes,161.4,154.4,167.0,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5070 Ti Laptop,Basalt,yes,86.3,86.3,86.3,1,other people,2026-11,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/inkling-2-mini/f2ce22756f33.json
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5080,Basalt,yes,166.3,157.5,207.8,8,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX 5090,Basalt,yes,293.5,264.8,351.2,6,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX PRO 4500,Basalt,yes,162.9,162.7,163.2,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,RTX PRO 6000,Basalt,yes,262.7,256.8,293.6,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/inkling-2-mini
+LFM2.5 2.6B,LiquidAI/LFM2.5-2.6B,Apple M5 Max,MLX,no,220.0,220.0,220.0,1,other people,2026-08,https://www.liquid.ai/blog/lfm2-5-2-6b
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M3 Ultra,MLX,no,175.1,171.5,178.7,2,other people,2026-07,https://github.com/0xSero/local-ai-registry
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M4 Max,llama.cpp,no,181.2,143.8,221.6,4,other people,2026-08,https://github.com/0xSero/local-ai-registry
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M4 Pro,MLX,no,146.4,127.8,165.0,4,other people,2026-10,https://omlx.ai/benchmarks/performance/y18rgjg0
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M5 Max,MLX,no,223.6,223.6,223.6,1,other people,2026-07,https://github.com/0xSero/local-ai-registry
+LFM2.5 8B A1B,LiquidAI/LFM2.5-8B-A1B,Apple M5 Pro,llama.cpp,no,148.7,122.8,174.7,2,other people,2026-08,https://github.com/0xSero/local-ai-registry
+Llama 3 70B,meta-llama/Meta-Llama-3-70B-Instruct,2x RTX 3090,vLLM,no,21.2,21.2,21.2,1,"other people, may count several chats",,https://www.reddit.com/r/LocalLLaMA/comments/1d5vxe7/so_i_bought_second_3090_here_are_my_results_llama/
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M2 Max,MLX,no,66.1,61.9,70.3,2,other people,2026-10,https://omlx.ai/benchmarks/performance/hdb7l6i5
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M4 Pro,MLX,no,51.1,47.6,54.2,4,other people,2026-10,https://omlx.ai/benchmarks/performance/td5i5otv
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M5 Max,MLX,no,87.1,87.1,87.1,1,other people,2026-10,https://omlx.ai/benchmarks/performance/nqwz82rj
+Llama 3.1 8B,meta-llama/Llama-3.1-8B-Instruct,Apple M6,llama.cpp,no,25.2,25.2,25.2,1,other people,2026-10,https://www.localscore.ai/accelerator/4201
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,Apple M4 Max,LiteRT,no,93.2,92.9,93.8,5,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Llama 3.2 3B,meta-llama/Llama-3.2-3B-Instruct,iPhone 17 Pro,LiteRT,no,18.7,17.8,19.3,4,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+MiniCPM5 1B,openbmb/MiniCPM5-1B,Apple M4 Max,LiteRT,no,239.2,231.6,239.3,3,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,2x RTX 3090,Basalt-Ampere,yes,148.3,148.3,148.3,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/mistral-5-nano/0517b9eb517a.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,2x RTX 5060 Ti,Basalt,yes,142.6,103.1,234.5,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,2x RTX 5070 Ti,Basalt,yes,192.6,70.4,314.9,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,2x RTX 5090,Basalt,yes,593.5,388.5,609.0,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Apple M5 Ultra,MLX,no,100.0,63,100,4,other people,2026-12,https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Apple M5 Ultra,DwarfStar,no,92,92,92,1,other people,2026-12,https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,NVIDIA DGX Spark,Basalt,yes,64.4,45.2,68.0,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,NVIDIA RTX Spark N1X,Basalt,yes,55.7,55.7,55.7,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/mistral-5-nano/a4a01f293677.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 3060,Basalt-Ampere,yes,73.5,73.5,73.5,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/mistral-5-nano/971cd4ff4ebc.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 3090,Basalt-Ampere,yes,174.3,174.3,174.3,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/mistral-5-nano/6fbd8c2e16af.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5050,Basalt,yes,79.2,79.2,79.2,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/mistral-5-nano/11e2b40e52c5.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5060 Ti,Basalt,yes,96.3,53.8,123.3,12,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5070,Basalt,yes,74.3,52.2,102.2,3,other people,2027-01,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5070 Ti,Basalt,yes,176.1,75.7,203.1,8,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5080,Basalt,yes,151.1,90.1,228.3,6,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5090,Basalt,yes,386.0,202.9,471.5,12,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX 5090 Laptop,Basalt,yes,153.2,153.2,153.2,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/mistral-5-nano/26f2c8da94c9.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX PRO 4500,Basalt,yes,214.2,166.5,252.6,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX PRO 5000,Basalt,yes,321.7,321.7,321.7,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/mistral-5-nano/ec29d67ee710.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,RTX PRO 6000,Basalt,yes,367.1,301.6,398.0,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/mistral-5-nano
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,Radeon AI PRO R9700,Caldera,yes,51.8,51.8,51.8,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/mistral-5-nano/f0ae496d486a.json
+Mistral 5 Nano (Preview),mistralai/NemoChonk-Nano-95B-A7B-Preview,TITAN RTX,Strata,no,48.5,48.5,48.5,1,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-24-community-titan-rtx-nemochonk-nano-95b-a7b-ultra/README.md
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,2x RTX 3090,Basalt-Ampere,yes,93.4,93.4,93.4,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/muse-glimmer-1.5-30b/f5d31e3cbf85.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,2x RTX 5060 Ti,Basalt,yes,48.3,44.9,51.7,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/muse-glimmer-1.5-30b
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,2x RTX 5070 Ti,Basalt,yes,97.6,94.9,100.2,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/muse-glimmer-1.5-30b
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,Apple M5 Pro,MLX,no,15.0,15.0,15.0,1,other people,,https://huggingface.co/datasets/pratikgx/muse-glimmer-15-30b-m5-pro-mac-mini-bench
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,Apple M5 Ultra,MLX,no,52.0,52.0,52.0,1,other people,,https://libre-software.net/ai/muse-glimmer-1-5-mac-studio-m5-ultra/
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,NVIDIA DGX Spark,Basalt,yes,35.2,33.6,36.8,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/muse-glimmer-1.5-30b
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 3080,Basalt-Ampere,yes,66.2,58.1,74.3,2,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/muse-glimmer-1.5-30b/b50b438f06dc.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 3090,Basalt-Ampere,yes,84.0,84.0,84.0,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/muse-glimmer-1.5-30b/4d43411ab79a.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 4090,Basalt-Ada,yes,119.7,119.7,119.7,1,its maker,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/ada-ref/runs/muse-glimmer-1.5-30b/90dc9f86948c.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 5090,Basalt,yes,245.8,206.3,263.2,18,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/muse-glimmer-1.5-30b
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX 5090 Laptop,Basalt,yes,115.2,115.2,115.2,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/muse-glimmer-1.5-30b/7dc0ec2bfb44.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX A5000,Basalt-Ampere,yes,67.3,67.3,67.3,1,other people,2027-01,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/muse-glimmer-1.5-30b/781c0b4de0d0.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX PRO 4000,Basalt,yes,84.5,49.7,87.6,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/muse-glimmer-1.5-30b
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX PRO 4500,Basalt,yes,133.2,133.2,133.2,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/muse-glimmer-1.5-30b/d368b55983a7.json
+Muse Glimmer 1.5 30B,meta-models/Muse-Glimmer-1.5-30B,RTX PRO 6000,Basalt,yes,225.9,179.7,257.5,6,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/muse-glimmer-1.5-30b
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M4 Pro,llama.cpp,no,10.0,10.0,10.0,1,other people,2026-08,https://kingy.ai/blog/muse-glimmer-private-offline-ai-agent/
+Muse Glimmer 30B,meta-models/Muse-Glimmer-30B,Apple M5 Max,llama.cpp,no,11.4,9.2,13.6,2,other people,2026-09,https://github.com/ggml-org/llama.cpp/pull/29784
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA DGX Spark,vLLM,no,60.2,60.2,60.2,1,"other people, may count several chats",2026-07,https://github.com/0xSero/local-ai-registry
+Nemotron 3 Nano 30B A3B,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RTX 5090,vLLM,no,534.7,534.7,534.7,1,"other people, may count several chats",2026-07,https://github.com/0xSero/local-ai-registry
+Nemotron 3 Nano Omni 30B A3B,nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16,RTX 5090,vLLM,no,408.3,408.3,408.3,1,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Nemotron 3 Super 120B A12B,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,NVIDIA DGX Spark,vLLM,no,15.6,15.6,15.6,1,"other people, may count several chats",2026-07,https://github.com/0xSero/local-ai-registry
+Nemotron 3.5 Bolt E4B,nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16,AMD Ryzen AI Max+ (Radeon 8060S),Strix-Halo-Engine-Lab,no,53.0,50.2,55.8,2,other people,,https://huggingface.co/hyukudan/Nemotron-3.5-Bolt-E4B-EXL3
+Nemotron Cascade 2 30B A3B,nvidia/Nemotron-Cascade-2-30B-A3B,Apple M1 Max,llama.cpp,no,57.5,57.5,57.5,1,other people,2026-07,https://www.localmaxxing.com/en/runs/cmrwh62u000clnz01z5xtctyx
+Nex N2 mini,nex-agi/Nex-N2-mini,NVIDIA DGX Spark,vLLM,no,37.1,37.1,37.2,2,"other people, may count several chats",2026-07,https://github.com/0xSero/local-ai-registry
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M3 Ultra,llama.cpp,no,87.7,85.7,89.6,2,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M4 Pro,llama.cpp,no,57.1,57.1,57.1,1,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,Apple M5 Pro,llama.cpp,no,71.1,71.1,71.1,1,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,NVIDIA DGX Spark,vLLM,no,61.9,61.9,61.9,1,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Ornith 1.0 35B,ornith-ai/Ornith-1.0-35B,RTX 6000 Ada,vLLM,no,180.5,180.5,180.5,1,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M1 Pro,llama.cpp,no,32.2,32.2,32.2,1,other people,2026-08,https://www.localmaxxing.com/en/runs/cmt5x6l9h03q6pu01mu2jk7xy
+Ornith 1.5 35B A3B,ornith-ai/Ornith-1.5-35B-A3B,Apple M6,llama.cpp,no,37.6,37.6,37.6,1,other people,,https://github.com/HDZucht/Mac-Mini-M6-LLM-benchmarks
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M3 Pro,MLX,no,14.4,14.4,14.4,1,other people,2026-04,https://llm-speed.com/r/r_ia73dzeue0b
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M3 Ultra,MLX,no,70.9,70.9,70.9,1,other people,2026-04,https://llm-speed.com/r/r_v4bq1sviz4o
+Qwen2.5 14B,Qwen/Qwen2.5-14B-Instruct,Apple M4,MLX,no,11.8,11.5,12.2,2,other people,2026-10,https://omlx.ai/benchmarks/performance/m5gz1vsy
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Apple M4 Max,LiteRT,no,290.3,269.1,311.9,8,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 0.6B,Qwen/Qwen3-0.6B,Galaxy S26,LiteRT,no,40.2,27.7,54.4,6,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 0.6B,Qwen/Qwen3-0.6B,iPhone 17 Pro,LiteRT,no,120.5,118.7,123.0,22,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 1.7B,Qwen/Qwen3-1.7B,Apple M4 Max,LiteRT,no,170.5,94.9,171.8,5,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 1.7B,Qwen/Qwen3-1.7B,iPhone 17 Pro,LiteRT,no,48.1,46.8,50.2,15,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 235B A22B,Qwen/Qwen3-235B-A22B,Apple M3 Ultra,LM Studio,no,27.4,27.4,27.4,1,other people,,https://www.reddit.com/r/LocalLLaMA/comments/1lumsd2/mac_studio_512gb_online/
+Qwen3 30B A3B,Qwen/Qwen3-30B-A3B,Apple M4 Max,llama.cpp,no,70.2,70.2,70.2,1,other people,2026-10,https://github.com/ggml-org/llama.cpp/pull/30728
+Qwen3 4B,Qwen/Qwen3-4B,Apple M4 Max,LiteRT,no,111.1,109.1,111.4,5,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 4B,Qwen/Qwen3-4B,iPhone 17 Pro,LiteRT,no,20.8,14.0,24.5,29,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 8B,Qwen/Qwen3-8B,Apple M4 Max,LiteRT,no,65.2,62.4,67.5,3,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+Qwen3 8B,Qwen/Qwen3-8B,Apple M4 Max,llama.cpp,no,63.1,63.1,63.1,1,other people,,https://gist.github.com/estsauver/a70c929398479f3166f3d69bcededac3
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M1 Max,llama.cpp,no,65.4,58.5,72.3,2,other people,2026-07,https://www.reddit.com/r/LocalLLaMA/comments/1rdx2c7/ran_3_popular_30b_moe_models_on_my_apple_silicon/
+Qwen3 Coder 30B A3B,Qwen/Qwen3-Coder-30B-A3B-Instruct,Apple M3 Ultra,llama.cpp,no,100.0,100.0,100.0,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmoqlsqkp0009jm04fxywoea3
+Qwen3 Coder Next,Qwen/Qwen3-Coder-Next,Apple M5 Max,LM Studio,no,85.2,85.2,85.2,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmoq5mt94000iky04gpzs449x
+Qwen3 VL 30B A3B,Qwen/Qwen3-VL-30B-A3B-Instruct,Apple M5 Max,MLX,no,114.9,114.9,114.9,1,other people,2026-10,https://omlx.ai/benchmarks/performance/jx961yx4
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M1 Max,llama.cpp,no,11.5,11.5,11.5,1,other people,,https://www.reddit.com/r/LocalLLaMA/comments/1s0xmq0/question_llamacpp_performance_on_m1_max_qwen_27b/
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M4 Max,llama.cpp,no,16.4,16.1,16.7,2,other people,,https://www.reddit.com/r/LocalLLaMA/comments/1rlyukb/m4_max_llamacpp_benchmarks_of_qwen35_35b_and_27b/
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M5 Max,llama.cpp,no,23.7,23.7,23.7,1,other people,,https://www.reddit.com/r/LocalLLaMA/comments/1s4bggo/benchmarked_qwen35_35b_moe_27b_dense_122b_moe/
+Qwen3.5 27B,Qwen/Qwen3.5-27B,Apple M5 Pro,llama.cpp,no,10.0,10.0,10.0,1,other people,,https://www.sharpai.org/benchmark/
+Qwen3.5 27B,Qwen/Qwen3.5-27B,NVIDIA DGX Spark,vLLM,no,11.5,11.5,11.5,1,"other people, may count several chats",2026-05,https://www.localmaxxing.com/en/runs/cmouqgx9q00jtld01ajgiran7
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M1 Max,llama.cpp,no,29.0,29.0,29.0,1,other people,,https://famstack.dev/guides/mlx-vs-gguf-apple-silicon/
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M5 Max,llama.cpp,no,89.4,89.4,89.4,1,other people,,https://www.reddit.com/r/LocalLLaMA/comments/1s4bggo/benchmarked_qwen35_35b_moe_27b_dense_122b_moe/
+Qwen3.5 35B A3B,Qwen/Qwen3.5-35B-A3B,Apple M5 Pro,llama.cpp,no,41.9,41.9,41.9,1,other people,,https://www.sharpai.org/benchmark/
+Qwen3.5 4B,Qwen/Qwen3.5-4B,Apple M4,llama.cpp,no,29.7,29.7,29.7,1,other people,,https://mustafa.net/2026/10/13/local-llm-calculator-tested-four-machines/
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M4,llama.cpp,no,4.1,3.1,17.7,3,other people,,https://huggingface.co/Manojb/macmini-16gb-bench-gguf-mlx/raw/main/SUMMARY.md
+Qwen3.5 9B,Qwen/Qwen3.5-9B,Apple M5 Pro,llama.cpp,no,25.0,25.0,25.0,1,other people,,https://www.sharpai.org/benchmark/
+Qwen3.6 27B,Qwen/Qwen3.6-27B,2x RTX 3060,vLLM,no,6.8,6.8,6.8,1,"other people, may count several chats",2026-07,https://www.localmaxxing.com/en/runs/cmr8nahgf00f7qr0168h7yf95
+Qwen3.6 27B,Qwen/Qwen3.6-27B,2x RTX 5060 Ti,vLLM,no,69.3,69.3,69.3,1,"other people, may count several chats",2026-06,https://www.localmaxxing.com/en/runs/cmqfgaupj008omt01bmwo1sog
+Qwen3.6 27B,Qwen/Qwen3.6-27B,AMD Ryzen AI Max+ (Radeon 8060S),vLLM,no,10.6,4.8,11.0,9,"other people, may count several chats",2026-10,https://github.com/vllm-project/vllm/pull/61421
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M3 Ultra,llama.cpp,no,27.4,27.4,27.4,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmosdf7mh0001jv04b7msa20p
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M4 Max,LM Studio,no,21.8,21.8,21.8,1,other people,2026-04,https://www.localmaxxing.com/en/runs/cmoj30q1i000al704r6kdoz7d
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M4 Max,llama.cpp,no,16.6,16.6,16.6,1,other people,,https://huggingface.co/batiai/Qwen3.6-27B-GGUF
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M4 Pro,llama.cpp,no,12.0,12.0,12.0,1,other people,2026-06,https://www.localmaxxing.com/en/runs/cmqw1n3wx0360qr0199fgmgv1
+Qwen3.6 27B,Qwen/Qwen3.6-27B,Apple M5 Max,LM Studio,no,19.0,19.0,19.0,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmoq4v7j3000ejr04wz59pvy0
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX 5090,vLLM,no,68.6,37.9,109.4,6,"other people, may count several chats",2026-08,https://www.localmaxxing.com/en/runs/cmrc1591e0066o201mly0g8a6
+Qwen3.6 27B,Qwen/Qwen3.6-27B,RTX PRO 6000,vLLM,no,39.0,31.1,65.2,13,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,2x RTX 3090,vLLM,no,203.3,169.5,237.1,2,"other people, may count several chats",2026-08,https://www.localmaxxing.com/en/runs/cmof1zrjo0003h204re6e99ao
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,4x RTX 3090,vLLM,no,149.0,149.0,149.0,1,"other people, may count several chats",,https://github.com/tfriedel/qwen3.6-rtx3090-lab
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M1 Max,llama.cpp,no,59.3,59.3,59.3,1,other people,2026-07,https://www.localmaxxing.com/en/runs/cmrwfvcp400bxnz01n694rdki
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M2 Max,llama.cpp,no,58.6,58.6,58.6,1,other people,2026-09,https://github.com/ggml-org/llama.cpp/discussions/4167#discussioncomment-18555918
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M3 Ultra,llama.cpp,no,82.3,77.3,95.1,11,other people,2026-10,https://github.com/ggml-org/llama.cpp/pull/30047
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M4 Max,llama.cpp,no,71.5,66.0,77.7,4,other people,2026-08,https://github.com/0xSero/local-ai-registry
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M4 Pro,llama.cpp,no,46.7,45.3,50.1,6,other people,2026-08,https://www.localmaxxing.com/en/runs/cmqw1kxb7035xqr01hjd6ubdf
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Max,LM Studio,no,105.2,105.2,105.2,1,other people,2026-05,https://www.localmaxxing.com/en/runs/cmoq51rug0003jf0402a0dvha
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Max,llama.cpp,no,96.2,94.2,98.8,4,other people,2026-07,https://www.localmaxxing.com/en/runs/cmqljeojc01apnv01z59lq1qa
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Pro,llama.cpp,no,59.5,58.1,62.3,3,other people,2026-07,https://github.com/0xSero/local-ai-registry
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,Apple M5 Ultra,llama.cpp,no,134.0,134.0,134.0,1,other people,,https://ure.us/articles/m5-ultra-vs-rtx-pro-6000/
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,NVIDIA DGX Spark,vLLM,no,30.6,19.3,49.2,55,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5090,Basalt,yes,594.3,552.0,628.0,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.6-35b-a3b
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 5090,vLLM,no,74.5,64.8,233.3,26,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX 6000 Ada,vLLM,no,65.6,54.4,134.2,49,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RTX PRO 6000,vLLM,no,261.0,261.0,261.0,1,"other people, may count several chats",,https://ure.us/articles/m5-ultra-vs-rtx-pro-6000/
+Qwen3.6 35B A3B,Qwen/Qwen3.6-35B-A3B,RX 7900 XTX,Hipfire,no,134.7,134.0,135.3,2,other people,2026-04,https://www.localmaxxing.com/en/runs/cmofgd9iz000ml4055xsdgvuy
+Qwen3.8 27B,Qwen/Qwen3.8-27B,2x RTX 5070 Ti,Basalt,yes,113.1,113.1,113.1,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/qwen3.8-27b/baf89b81db3d.json
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M1 Pro,llama.cpp,no,4.9,4.9,4.9,1,other people,2026-11,https://zenn.dev/anikuma/articles/local-llm-8gb-vram-overflow-logs
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M2 Pro,MLX,no,9.4,9.4,9.4,1,other people,2026-10,https://omlx.ai/benchmarks/performance/w0cagj3j
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M3 Ultra,llama.cpp,no,40.0,40.0,40.0,1,other people,2026-09,https://www.bgr.com/2264114/mac-studio-m5-ultra-review/
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5,LM Studio,no,5.4,5.4,5.4,1,other people,,https://dev.to/ngirchev/can-local-llms-replace-opus-and-codex-i-tested-a-macbook-an-rtx-5080-a-dgx-spark-and-cheap-4hdb
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Apple M5 Ultra,llama.cpp,no,55.0,55.0,55.0,1,other people,2026-09,https://www.bgr.com/2264114/mac-studio-m5-ultra-review/
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Arc Pro B70,vLLM,no,44.4,44.4,44.4,1,"other people, may count several chats",2026-08,https://www.localmaxxing.com/en/runs/cmswda93808o3ms01h5ilbypa
+Qwen3.8 27B,Qwen/Qwen3.8-27B,NVIDIA DGX Spark,Basalt,yes,27.1,27.1,27.1,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/qwen3.8-27b/0cdf975e4d23.json
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5090,Basalt,yes,223.8,206.3,242.5,8,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-27b
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX 5090,vLLM,no,40.8,40.8,40.8,9,"other people, may count several chats",2026-08,https://github.com/0xSero/local-ai-registry
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX PRO 4500,Basalt,yes,102.0,95.4,108.6,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-27b
+Qwen3.8 27B,Qwen/Qwen3.8-27B,RTX PRO 6000,Basalt,yes,204.4,195.7,223.0,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-27b
+Qwen3.8 27B,Qwen/Qwen3.8-27B,Radeon AI PRO R9700,vLLM,no,22.0,22.0,22.0,1,"other people, may count several chats",,https://www.vaditaslim.com/blog/ai/qwen3.8-27b-two-rigs
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 3090,Basalt-Ampere,yes,95.2,95.2,95.2,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/community/runs/qwen3.8-flash-next/cf6bb9fe68ea.json
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 5060 Ti,Basalt,yes,72.5,48.7,110.5,6,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 5070 Ti,Basalt,yes,130.4,124.9,136.0,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 5080,Basalt,yes,178.6,147.6,209.7,2,other people,2026-11,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RTX 5090,Basalt,yes,329.9,299.3,372.2,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,2x RX 9070 XT,Caldera,yes,60.6,60.6,60.6,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/qwen3.8-flash-next/72443b4ba9f8.json
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,NVIDIA DGX Spark,Basalt,yes,59.0,57.2,61.4,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,NVIDIA DGX Spark,vLLM,no,48.7,48.7,48.7,1,"other people, may count several chats",,https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 3090,Strata,yes,80.1,68.7,91.4,2,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-06-standard-rtx-3090-qwen4-ultra/README.md
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5060 Ti,Basalt,yes,75.8,46.4,82.0,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5070,Basalt,yes,53.5,53.5,53.5,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/qwen3.8-flash-next/b171466c9daa.json
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5070 Ti,Basalt,yes,101.9,64.0,132.0,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5080,Basalt,yes,101.8,55.6,124.5,7,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5090,Basalt,yes,237.4,154.7,271.0,11,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX 5090 Laptop,Basalt,yes,129.0,70.1,138.9,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX PRO 4000,Basalt,yes,125.5,122.2,128.8,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX PRO 4500,Basalt,yes,175.9,164.5,187.4,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX PRO 5000,Basalt,yes,225.2,216.7,233.8,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RTX PRO 6000,Basalt,yes,307.8,258.3,326.3,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen3.8-flash-next
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,RX 9070 XT,Caldera,yes,41.6,41.6,41.6,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/qwen3.8-flash-next/32b038ce2d18.json
+Qwen3.8 Flash Next,Qwen/Qwen3.8-Flash-Next,Radeon AI PRO R9700,Strixpro,no,76.5,71.0,82.0,2,other people,,https://vuln.dev/flash-engine/
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 3060,Basalt-Ampere,yes,110.4,110.4,110.4,1,other people,2027-01,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/qwen4-35b-a3b/0df916fc3bfe.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 5060 Ti,Basalt,yes,262.3,129.7,332.9,13,other people,2027-01,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 5060 Ti,Strata,yes,122.9,122.9,122.9,1,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-26-community-2x-rtx-5060-ti-qwen4-ud-iq4-xs/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 5070 Ti,Basalt,yes,261.1,204.1,310.7,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 5080,Basalt,yes,275.5,268.6,481.9,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX 5090,Basalt,yes,619.4,589.2,721.5,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RTX PRO 6000,Basalt,yes,390.1,390.1,390.1,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/qwen4-35b-a3b/fa61f7ad25e8.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,2x RX 9070 XT,Caldera,yes,145.6,145.6,145.6,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/qwen4-35b-a3b/1f6a14393979.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,AMD Ryzen AI Max+ (Radeon 8060S),Strata,no,107.9,107.9,107.9,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,AMD Ryzen AI Max+ (Radeon 8060S),Strata,yes,95.3,95.3,95.3,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Apple M5 Max,MLX,no,76.2,74.5,78.0,2,other people,,https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Apple M5 Max,Strata,yes,161.0,161.0,161.0,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Apple M5 Max,Strata,no,126.3,126.3,126.3,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Intel Arc B390 (built in),Strata,yes,30.8,30.8,30.8,1,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-06-community-arc-b390-igpu-qwen4-ud-q4-k-xl/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,NVIDIA DGX Spark,Basalt,yes,100.5,77.6,123.3,8,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,NVIDIA DGX Spark,Strata,yes,90.8,90.8,90.8,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,NVIDIA DGX Spark,Strata,no,60.6,60.6,60.6,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 2080 Ti,Strata,yes,97.6,90.4,104.8,2,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-23-standard-rtx-2080-ti-30d5f04f/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 3060,Basalt-Ampere,yes,103.9,103.3,104.5,2,other people,2027-01,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/qwen4-35b-a3b/94060a03d2b8.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 3080,Basalt-Ampere,yes,185.9,185.9,185.9,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/qwen4-35b-a3b/daa76f9a382d.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 3080 Ti,Basalt-Ampere,yes,180.4,180.4,180.4,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/qwen4-35b-a3b/50232eefaa02.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 3090,Basalt-Ampere,yes,235.2,235.2,235.2,1,other people,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/runs/qwen4-35b-a3b/f12422b0ba67.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 3090,Strata,yes,154.3,143.7,165.0,2,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-04-community-rtx-3090-qwen4-35b-a3b-ud-q4-k-xl/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070,Strata,yes,132.6,132.6,132.6,1,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-06-community-rtx-4070-qwen4-35b-a3b-ud-q4-k-xl/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Laptop,Strata,yes,77.7,77.7,77.7,1,other people,2026-12,https://github.com/KurrynDev13/Basalt-Ada/issues/73
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Laptop,Basalt-Ada,yes,74.8,74.8,74.8,1,other people,2026-12,https://github.com/KurrynDev13/Basalt-Ada/issues/73
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Laptop,Basalt-Ada,no,69.0,69.0,69.0,1,other people,2026-12,https://github.com/KurrynDev13/Basalt-Ada/issues/73
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Laptop,llama.cpp,no,32.3,32.3,32.3,1,other people,2026-12,https://github.com/KurrynDev13/Basalt-Ada/issues/73
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Super,Basalt-Ada,yes,140.3,140.3,140.3,1,its maker,2026-12,https://github.com/KurrynDev13/Basalt-Ada/releases/tag/v0.7.3-ada.3
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Super,Basalt-Ada,no,107.1,107.1,107.1,1,its maker,2026-12,https://github.com/KurrynDev13/Basalt-Ada/releases/tag/v0.7.3-ada.3
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4070 Ti,Strata,yes,157.0,157.0,157.0,1,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-06-standard-rtx-4070-ti-20261206T084831Z-8a415bcd/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 4090,Basalt-Ada,yes,303.3,303.3,303.3,1,its maker,2026-12,https://github.com/dunkman/Basalt-Ampere/blob/ampere-sm86/docs/ampere-community/ada-ref/runs/qwen4-35b-a3b/df8f7bb4b53d.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5050,Basalt,yes,134.9,132.1,137.8,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5050 Laptop,Basalt,yes,108.8,108.8,108.8,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/qwen4-35b-a3b/2a5c2414868d.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060,Basalt,yes,93.3,81.0,112.9,4,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060 Laptop,Basalt,yes,121.6,48.1,151.7,5,other people,2027-01,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5060 Ti,Basalt,yes,158.8,110.7,205.9,35,other people,2027-01,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5070,Basalt,yes,193.8,116.4,282.1,14,other people,2027-01,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5070 Laptop,Basalt,yes,133.6,117.5,173.8,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5070 Ti,Basalt,yes,265.3,176.3,372.3,47,other people,2027-01,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5070 Ti Laptop,Basalt,yes,164.4,150.5,204.7,6,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5080,Basalt,yes,290.8,199.7,376.2,35,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5080 Laptop,Basalt,yes,215.8,214.7,216.8,2,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,Basalt,yes,420.1,308.7,634.1,34,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,SGLang,yes,254.0,254.0,254.0,1,other people,2026-12,https://lab.modernrpgsolutions.com/articles/qwen4-six-engines-rtx-5090/
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,vLLM,no,218.0,218.0,218.0,1,other people,2026-12,https://lab.modernrpgsolutions.com/articles/qwen4-six-engines-rtx-5090/
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,Strata NVFP4,yes,564.0,564.0,564.0,1,its maker,,https://github.com/sergqwer/strata-nvfp4
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,Strata,yes,470.0,470.0,470.0,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,Basalt,no,313.0,313.0,313.0,1,its maker,,https://github.com/jesdga95/basalt/blob/main/docs/models/qwen4-35b-a3b.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090,Strata,no,240.4,240.4,240.4,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX 5090 Laptop,Basalt,yes,246.2,214.0,262.6,5,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX PRO 4000,Basalt,yes,228.2,165.1,255.9,6,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX PRO 4500,Basalt,yes,318.2,296.1,321.7,3,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX PRO 5000,Basalt,yes,343.8,343.8,343.8,1,other people,2026-12,https://github.com/jesdga95/basalt/blob/main/docs/community/runs/qwen4-35b-a3b/64afef969dc8.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RTX PRO 6000,Basalt,yes,439.2,288.3,560.6,9,other people,2026-12,https://github.com/jesdga95/basalt/tree/main/docs/community/runs/qwen4-35b-a3b
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RX 6700 XT,Strata,no,53.8,53.8,53.8,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RX 7900 XT,Strata,no,145.8,145.8,145.8,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RX 7900 XT,Strata,yes,143.6,143.6,143.6,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RX 7900 XTX,Caldera,yes,190.7,190.7,190.7,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/qwen4-35b-a3b/18ce5199ec8c.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RX 9070 XT,Caldera,yes,158.1,158.1,158.1,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/qwen4-35b-a3b/1d120febb321.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,RX 9070 XT,Strata,yes,104.9,104.9,104.9,1,other people,2026-12,https://github.com/Niko1221/Strata/blob/main/docs/bench-results/2026-12-30-community-rx-9070-xt-win-qwen4-35b-a3b-ud-iq4-xs/README.md
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Radeon AI PRO R9700,Caldera,yes,150.0,150.0,150.0,1,other people,2026-12,https://github.com/yassinsolim/caldera/blob/main/docs/community/runs/qwen4-35b-a3b/a69cbbb3ace4.json
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Radeon AI PRO R9700,Strata,yes,229.4,229.4,229.4,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+Qwen4 35B A3B,Qwen/Qwen4-35B-A3B,Radeon AI PRO R9700,Strata,no,95.6,95.6,95.6,1,its maker,2026-12,https://github.com/Niko1221/Strata/releases/tag/v0.2.47
+SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,Apple M4 Max,LiteRT,no,90.9,90.9,90.9,1,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+SmolLM3 3B,HuggingFaceTB/SmolLM3-3B,iPhone 17 Pro,LiteRT,no,22.8,20.6,23.1,4,other people,,https://github.com/john-rocky/apple-silicon-llm-bench
+ThinkingCap Qwen4 35B A3B,bottlecapai/ThinkingCap-Qwen4-35B-A3B,RTX 4070,Basalt-Ada,yes,64.7,64.7,64.7,1,other people,2027-01,https://github.com/KurrynDev13/Basalt-Ada/issues/404
+gpt-oss 120B,openai/gpt-oss-120b,Apple M2 Ultra,MLX,no,60.1,60.1,60.1,3,other people,2026-03,https://omlx.ai/benchmarks
+gpt-oss 20B,openai/gpt-oss-20b,Apple M1 Max,llama.cpp,no,75.2,75.2,75.2,1,other people,,https://github.com/ggml-org/llama.cpp/discussions/15396
+gpt-oss 20B,openai/gpt-oss-20b,Apple M3 Ultra,llama.cpp,no,115.5,115.5,115.5,1,other people,,https://github.com/geerlingguy/ai-benchmarks/issues/42
+gpt-oss 20B,openai/gpt-oss-20b,Apple M4 Max,llama.cpp,no,92.4,92.4,92.4,1,other people,2026-10,https://github.com/ggml-org/llama.cpp/pull/30728

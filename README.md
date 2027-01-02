@@ -21,7 +21,8 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 
 | File | What it holds |
 |---|---|
-| [speeds.csv](data/speeds.csv) | The middle speed for each model on each computer, with the slowest and the fastest |
+| [speeds.csv](data/speeds.csv) | The middle speed for each model on each computer, with the slowest, the fastest and the engine it was tested with |
+| [other-engines.csv](data/other-engines.csv) | Speeds with Basalt, Strata, vLLM and other engines, with and without guessing ahead (a draft model) |
 | [models.csv](data/models.csv) | Size, licence, maker, score, which tests each model has taken and what it runs on |
 | [computers.csv](data/computers.csv) | Memory and memory speed of each computer |
 | [tests.csv](data/tests.csv) | 2,907 single tests whose sources allow copying |
@@ -32,7 +33,7 @@ What we need most: AMD and Intel cards, 8 and 12 GB cards, and models that sit p
 
 ## How it works
 
-**Speed.** Tests of the 4-bit version of a model, one user, no draft model. We show the middle result and the range around it.
+**Speed.** Tests of the 4-bit version of a model, one user, no draft model. We show the middle result and the range around it, always from one engine. Other engines, and speeds with a draft model, are in `other-engines.csv`.
 
 **Score.** The share of questions a model gets right, averaged over six public tests: GPQA Diamond, OTIS Mock AIME, MMLU-Pro, SWE-bench Verified, BFCL and IFBench. No model has taken all six, so missing ones are worked out from the tests it did take. When we hid the known results of 63 models and worked them out again, half came within 3 points. A model gets a rank once two testers other than its maker have tested it, or one has and that tester’s results alone pin the score to within 5 points. If only its maker has tested it, the score is shown without a rank, and `tested_by` in models.csv says so. When a maker's numbers and other people's are more than 10 points apart, we use the other people's. Last updated on 29 December 2026.
 
