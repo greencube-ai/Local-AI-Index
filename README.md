@@ -4,7 +4,7 @@ Which AI model runs best on your computer, how fast it writes, and how smart it 
 
 **[Pick your computer on the Index](https://greencube.app/local-ai-index)**
 
-This repository holds the numbers behind that page: 703 open models, 200 computers and 8,847 speed tests, with a link to where each one came from.
+This repository holds the numbers behind that page: 708 open models, 200 computers and 8,847 speed tests, with a link to where each one came from.
 
 ## Send your speed
 

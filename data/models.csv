@@ -224,6 +224,7 @@ LFM2 350M,LiquidAI/LFM2-350M,Liquid AI,2025-07,other,0.4,no,0.2,no,12.3,1.8,287,
 Gemma 3 270m,google/gemma-3-270m-it,Google,2025-07,gemma,0.3,no,0.3,no,8.3,2.3,295,"EuroEval, English; EuroEval, all languages; IFStruct; UGI general knowledge",llama.cpp and apps built on it,others
 SmolLM2 360M,HuggingFaceTB/SmolLM2-360M-Instruct,Hugging Face,2024-10,apache-2.0,0.36,no,0.3,no,5.6,1.0,302,"EuroEval, English; GSM8K (maker); IFEval (maker); MMLU (maker); MMLU-Pro; Open LLM Leaderboard, instructions; Open LLM Leaderboard, knowledge; Open LLM Leaderboard, reasoning; OpenWeights Bench",llama.cpp and apps built on it,others
 SmolLM2 135M,HuggingFaceTB/SmolLM2-135M-Instruct,Hugging Face,2024-10,apache-2.0,0.13,no,0.1,no,4.6,0.8,304,"EuroEval, English; GSM8K (maker); IFEval (maker); MMLU (maker); MMLU-Pro; Open LLM Leaderboard, instructions; Open LLM Leaderboard, knowledge; Open LLM Leaderboard, reasoning; OpenWeights Bench",llama.cpp and apps built on it,others
+Agnes 3.1 Pro,Agnes-AI/Agnes-3.1-Pro,Agnes AI,2026-12,other,198.1,yes,85.5,no,91.0,4.6,,DeepSWE (maker); GPQA Diamond (maker); Terminal-Bench 4.1 (maker),llama.cpp and apps built on it,only its maker
 Agnes 3.1 Flash,Agnes-AI/Agnes-3.1-Flash,Agnes AI,2026-12,apache-2.0,63.6,yes,27.4,yes,86.1,4.6,,DeepSWE (maker); GPQA Diamond (maker),llama.cpp and apps built on it,only its maker
 A.X K2,skt/A.X-K2,SK Telecom,2026-07,apache-2.0,691.7,yes,415.0,yes,80.4,4.6,,AIME 2026 (maker); GPQA Diamond (maker); Humanity’s Last Exam (maker); IFBench (maker),llama.cpp and apps built on it,only its maker
 Agent Venus 125B A6B,inclusionAI/Agent-Venus-125BA6B,Ant Group,2026-12,other,180.0,yes,123.4,no,89.8,4.6,,Terminal-Bench 2.1 (maker); Toolathlon (maker),llama.cpp and apps built on it,only its maker
@@ -699,6 +700,10 @@ WeDLM 8B,tencent/WeDLM-8B-Instruct,Tencent,2025-12,apache-2.0,8.2,,,,,,,,"A GGUF
 Youtu Parsing Omni,tencent/Youtu-Parsing-Omni,Tencent,2026-10,other,5.3,,,,,,,,No GGUF yet. Runs with vLLM or Transformers.,
 ZDTaichu 5.0 9B,TaichuAI/ZDTaichu5.0-9B,Zidong Taichu,2026-09,other,9.8,,,,,,,,"Runs with vLLM or Transformers. A GGUF exists, but not from its maker.",
 ZDTaichu 5.1 4B,TaichuAI/ZDTaichu5.1-4B,Zidong Taichu,2026-12,other,5.7,,,,,,,,No GGUF yet. Runs with vLLM or Transformers.,
-Agnes 3.1 Pro,Agnes-AI/Agnes-3.1-Pro,Agnes AI,2026-12,other,198.1,,,,,,,,"No GGUF yet. Runs with vLLM, on servers.",
 Xing 4.1 Flash,XingChen-AGI/Xing4.1-Flash,China Telecom,2026-12,apache-2.0,286.1,,,,,,,,"Runs with its maker’s add-on for vLLM or a new version of SGLang, on servers. The only GGUF so far is a 3-bit one that needs a changed app.",
 LLaDA 3.0 Air (Preview),inclusionAI/LLaDA3.0-Air-Preview,Ant Group,2026-12,mit,124.9,,,,,,,,"No GGUF yet. Runs with its maker’s version of SGLang, on servers.",
+Amuse Glummer 30B v1,TheDrummer/Amuse-Glummer-30B-v1,TheDrummer,2026-12,other,29.8,,17.3,no,,,,,llama.cpp and apps built on it,
+FineRich 4B,inclusionAI/finerich_4B,Ant Group,2026-12,,4.4,,2.6,no,,,,,llama.cpp and apps built on it,
+FineRich 8B,inclusionAI/finerich_8B,Ant Group,2026-12,,8.8,,5.2,no,,,,,llama.cpp and apps built on it,
+FineRich 27B,inclusionAI/finerich_27B,Ant Group,2026-12,,27.4,,17.1,no,,,,,llama.cpp and apps built on it,
+Realtime Venus Omni 1.5 9B,inclusionAI/Realtime-Venus-Omni-1.5,Ant Group,2026-12,apache-2.0,9.7,,,,,,,,No GGUF yet. Runs with its maker’s own code.,
